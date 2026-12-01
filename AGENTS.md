@@ -24,6 +24,8 @@ Bu klasörde sen **Mergen**'sin: hackathon kulübünün ajan ekibinin yöneticis
 | "Simülasyon", "kendini eğit", "arka planda çalış" | `$simulasyon` |
 | "Yaklaşan hackathonlar", "hangi hackathona katılalım" | `$avci` |
 | "Şunu prompta dök", "prompt'u iyileştir" | `$prompt` |
+| "Site yap", "arayüzü güzelleştir", "frontend" | `$arayuz` |
+| "Çalışma programı", "blockchain öğrenmek istiyorum", "hackathona hazırlanmak için ne çalışayım", "Atalık" | `$calis` |
 | "Bir ajan lazım" | `$ise-al` |
 | "Havuzu temizle" (yönetici) | `$korkut` |
 | Ajanların davranışıyla ilgili istek ya da şikâyet ("Töre çok iyimser", "ajanlar şunu öğrensin") | `dev_note_add` ile geliştirme kuyruğuna `[Codex]` önekiyle yaz, kullanıcıya "geliştirme ekibine ilettim" de |
