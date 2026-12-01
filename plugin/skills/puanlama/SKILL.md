@@ -48,6 +48,10 @@ Sekiz boyutun adı her hackathonda aynıdır; eklemek, çıkarmak, yeniden adlan
 | Dokümantasyon ve kanıt kültürü | Fikir kendiliğinden doğrulanabilir kanıt üretiyor mu: kayıt, ölçüm, canlı adres? README ve tanıtım ürünü anlatmadan anlatıyor mu? |
 | İş modeli | Para kimden, neden, nasıl gelir? Ürün nasıl yayılır? |
 
+### Karne sunumu
+
+Karne takıma gösterilirken tablonun hemen üstüne şu sabit cümle konur: "Bu karne ürünün gerçek kullanıma hazırlığını sabit ölçekle ölçer; jürinin vereceği puanı tahmin etmez." Tabloya `Bu etkinliğin ölçütlerinde karşılığı var mı` sütunu eklenir (var / yok; örneğin etkinlik ölçütlerinde regülasyon yoksa "yok"). Bu yalnız sunumdur; puanları ve boyut adlarını değiştirmez.
+
 ### Karne nereden gelir
 
 Önce havuzdan `scorecard_get` ile kulüp karnesini çek: boyut başına ortalama, kayıt sayısı, son gerekçe ve en zayıf iki boyut. Bu, kulübün bitmiş projelerinin birikimli karnesidir; her `/mergen:sonuc` ile büyür.

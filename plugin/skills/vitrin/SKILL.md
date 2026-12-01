@@ -27,6 +27,10 @@ Kulüp bir hackathonu ön elemede kaybetti: jüri "ürün, siz onu anlatmadan an
 
 **Elçi**'yi (`mergen:elci`) çağır. Brifinge şunları ver: repo, README, görseller, demo videosu ve canlı adres, sunum, değer önerisi, Yabancı'nın çıktısı, teslim şartları, Şema 1 ölçütleri, havuzdan `readme`, `demo`, `pitch`, `submission` aşamasındaki ilgili dersler ve itirazlar (kendi cümlelerinle), çıktı yolu `pano/vitrin-elci.md`.
 
+## 3.1. Cümle–kod tablosu
+
+Demo videosunun seslendirme metni, teslim açıklaması ve README ilk ekranı kilitlenmeden (seslendirme kaydı yapılmadan) önce her olgu cümlesi için tablo çıkar: `cümle | kodda ya da ölçümde nerede | şimdiki zaman mı`. Karşılığı olmayan cümle gelecek zamanla ("will") ya da yol haritası başlığında söylenir; sayılar (mod, emir, kullanıcı sayısı) ölçümle yeniden sayılır. Tablo dosyada durur ve rapora girer. Etkinlik yapay zekâyla puanlasın ya da puanlamasın uygulanır; "videoda söylediğiniz her şey kodda da olmalı" kuralı yaygındır.
+
 ## 4. Sonuç
 
 Elçi'nin raporunu oku, kritik bulguları (canlı adres çalışıyor mu, teslim şartı eksik mi) kendin doğrula ve kullanıcıya şu biçimde ver:
@@ -34,7 +38,7 @@ Elçi'nin raporunu oku, kritik bulguları (canlı adres çalışıyor mu, teslim
 1. **Karar:** Teslime hazır / Düzeltmeyle hazır / Hazır değil.
 2. **Yabancı testi:** Yabancı'nın anlatımı ve değer önerisiyle uyuşma derecesi (tam / kısmen / uyuşmuyor) — en kritik bulgu bu.
 3. **Öncelikli düzeltmeler:** en çok 7 madde, etki sırasıyla; her biri için somut metin ya da adım (örneğin README ilk ekranının yeniden yazılmış hali).
-4. **Teslim şartları kontrolü:** `şart | durum | not`.
+4. **Teslim şartları kontrolü:** `şart | durum | not`; ayrıca README, teslim formu ve platform profillerindeki takım üyesi adları aynı yazımla mı (doğrulanmış yazım `durum.md`'nin "Takım" bölümünde) ve cümle–kod tablosu (bölüm 3.1).
 5. **Ölçüt eşleşmesi:** her Şema 1 ölçütü için "jüri bunu nerede görecek".
 
 Düzeltmeler yapılınca kullanıcı isterse Yabancı testini tekrarla. Denetimde yeni bir ders çıktıysa `tecrube-karti` skill'ine göre kart öner.

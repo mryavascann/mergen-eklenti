@@ -35,7 +35,7 @@ Hazır paketle ulaşılan bölümleri ilgili pano kayıtlarına özetle. Adım 1
 Kaynaklardan bulunabilecek şeyi sorma. Tek mesajda, kısa bir liste olarak yalnız şunları iste; bildiklerini "bildiğim" diye yanına yaz:
 
 - Etkinlik linkleri ve bildiği kaynaklar, öncelik sırasıyla (varsa yanına hangi adımda kullanılacağı)
-- Takım: kişi sayısı, roller, nasıl geliştiriyorlar, ülke, elindeki hesaplar ve erişimler (şifre ve anahtar değil), etkinlikten önce yapabilecekleri testler, iyi bildikleri platformlar
+- Takım: kişi sayısı, üyelerin adları (yazılı ve harf harf teyitle; sesle yazdırmada bozulur; doğrulanmış yazımı `durum.md`'nin "Takım" bölümüne yaz), roller, nasıl geliştiriyorlar, ülke, elindeki hesaplar ve erişimler (şifre ve anahtar değil), etkinlikten önce yapabilecekleri testler, iyi bildikleri platformlar
 - Bu hackathona özel tercihler (ŞART / TERCİH), ikincil hedef, bilerek girmedikleri alanlar, akıllarındaki yönler
 - Platform etkinliğinde: bu platformu ya da bu türden ürünleri kullanırken kendi başlarına gelen takılmalar, "keşke şu olsa" dedikleri şeyler (`durum.md`'ye "Takımın kendi dertleri" diye yaz; fikir kaynağıdır)
 - Gerçek etkinlikte: takımın ölçüsü, yani önerilecek fikirde hangi özelliklerin şart olduğu (`${CLAUDE_PLUGIN_ROOT}/skills/fikir/arena.md` bölüm 5). Bu makinedeki önceki etkinlik klasörlerinde yazılıysa onu öner ve onaylat. Takımın beğeni defteri varsa yolunu `durum.md`'ye yaz
@@ -85,7 +85,7 @@ Bilge (`mergen:bilge`) ve Kam'ı (`mergen:kam`, Adım 1 modu) **paralel** çağ�
 
 Gerçek etkinlikte Kam, `${CLAUDE_PLUGIN_ROOT}/skills/fikir/arena.md` bölüm 2 uyarınca her aşamanın teslimini, katılım biçimini ve kaynağını araştırır. Sonucu oturum kaydına ve sonraki brifinglere sen geçirirsin.
 
-Gerçek platform etkinliğinde Bilge'den yetenek tablosunu, Kam'dan organizatörün ölçüsünü iste (bölüm 2.1). Kam'dan resmî ölçütün tam ifadesini ve jüri açıklamasını ayırmasını iste.
+Gerçek platform etkinliğinde Bilge'den yetenek tablosunu, Kam'dan organizatörün ölçüsünü iste (bölüm 2.1). Kam'dan resmî ölçütün tam ifadesini ve jüri açıklamasını ayırmasını iste. Bilge'den ayrıca ön elemeyi ya da puanı yapay zekânın verip vermediğini, neyi okuduğunu ve teslim formunun alanlarını ve sınırlarını aratın (`arena.md` bölüm 2); bulunamazsa organizatöre sorulacak soru olarak yaz ve `durum.md`'de "soruldu" işaretle.
 
 Ajanlar bitince:
 

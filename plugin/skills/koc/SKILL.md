@@ -18,9 +18,16 @@ Gerçek etkinlikte her aşamanın `durum.md` kaydındaki değerlendirme biçimin
 
 Atabey'i (`mergen:atabey`) çağır. Brifinge şunları ver: final fikir kartı, Adım 5–6 çıktıları (demo akışı, pitch, zor sorular — yeniden üretilmez, son hali kullanılır), iki şemadaki son durum, primitif tablosu, organizatör ve karar veren vurguları, talep sinyalleri, `pano/personalar.md`, havuzdan ilgili jüri notları ve dersler (kendi cümlelerinle), takımın iyi bildiği platformlar (`durum.md`), çıktı yolu `mergen/<kisa-ad>/calisma-karti.html`.
 
+Kart iki katmanlıdır ve iki çıktı verir:
+
+- **Sahnede söylenenler:** güçlü yan ve sayı. Zayıflık burada tekrarlanmaz.
+- **"Sorulursa":** tek bir bölüm; zor soruların cevabı bir kez burada verilir, kartın başka yerinde "bağlanan yok", "denenmedi" gibi tekrarlanmaz. "Neden bu platform" cevabı güçlü yanla başlar.
+- **Çıktılar:** tam çalışma kartı ve ikincisi tek sayfalık, telefon öncelikli sunum günü kartı (`mergen/<kisa-ad>/sunum-gunu-karti.html`): yalnız ezberlenecekleri taşır.
+- **Sınır:** yanlış söylenmez; başkasının ölçümü kendi ölçümü gibi sunulmaz; takımla iç konuşmada açıklık sürer. Zayıflık saklanmaz, yalnız sahne metnine konmaz: jüri sormadan jürinin aklına kötü düşünce sokulmaz.
+
 Atabey'in kartı şunları içerir:
 
-**A. Klasik hackathon soruları** (her biri şeytanın avukatlığıyla; en zayıf nokta saklanmaz)
+**A. Klasik hackathon soruları** (her biri şeytanın avukatlığıyla; en zayıf nokta "sorulursa" bölümünde bir kez ve açıkça yazılır)
 1. Bu neden bu platformda olmak zorunda? Onsuz aynı iş yapılamaz mı?
 2. Neden bu platform, neden rakibi değil? Kullanıcı nereden gelecek?
 3. Çekirdek aksiyon nasıl gerçekleşiyor: kim, ne sıklıkla, neden? Organik mi?

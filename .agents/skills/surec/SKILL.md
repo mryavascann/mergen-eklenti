@@ -109,6 +109,7 @@ Ajanlar birbirine serbest mesaj atmaz. Bulgular panoya yazılır, Mergen panodan
 | doğrulanmadı | Bir kaynakta geçiyor ama teyit edilemedi |
 | erişilemedi | Kaynak açılamadı |
 
+- **Kendi çağrım** ya da **kendi hesabım** etiketli her ölçüm bulgusu iki satır taşır: `neyle kıyaslandı` ve `bu ölçüm neyi göremez`. Ölçümün göremediği bir şey için "düştü" yazılmaz; "bu ölçüm doğrulamıyor, çürütmüyor da" yazılır. Fırsat maliyeti ya da bir üst sınır farkı kazanç gibi sunulmaz. Panodaki ve durak mesajındaki ölçüm sonuçlarında iki satır da görünür.
 - Bir ajan işi bırakırken `devir/<tarih>-<ajan>.md` yazar: **ne biliyorum** (kaynaklarıyla), **ne bilmiyorum**, **açık kalanlar**, **sıradaki iş için öneri**.
 - Bir ajan başka bir ajanın bilgisine ihtiyaç duyarsa panoya `SORU (→ ajan adı): ...` satırı yazar; Mergen yönlendirir.
 
@@ -162,6 +163,10 @@ Havuz, kulüp üyelerinin tecrübe kartlarıdır; Mergen sunucusunda durur ve `m
 - **İtiraz:** Kullanıcı bir puana ya da öneriye itiraz ederse `puanlama` skill'inin yeniden puanlama kuralları geçerlidir. Katılmıyorsan katılmadığını söyle.
 - **Yön değişikliği:** Bırakılan fikir rafa kalkar; beğenilen kenarda tutulur; bir yanı beğenildiyse o yanı koruyan varyantlar üretilir.
 - **Kullanıcının notları:** Karar verenler, salon ya da takım hakkında kullanıcının söylediklerini çalışma dosyasının "Önce bunlar" bölümüne işle ve sonraki adımlarda kullan.
+- **Dosya yolu:** Kullanıcıya verilen her dosya yolu, vermeden önce doğrulanmış tam yoldur (çalışma klasörü alt klasöre kayabilir; göreli yol bağlantıyı açtırmaz).
+- **Süre:** Uzun sürecek iş başlarken tahmini süre söylenir ve ara bildirim verilir; "sorun olma ihtimali var mı" diye sordurma.
+- **Deneme tarifi:** Takıma verilen her deneme tarifi önce parasız ve en kısa yolu arar (okuma yolu, test ağı, simülatör); maliyeti ve süreyi ilk satırda yazar. Para ya da emek isteyen yol ancak parasız yol yoksa önerilir.
+- **Çalışma düzeni:** Derle-dene döngüleri, tarayıcı denetimleri ve uzun komut dizileri alt ajana gider: art arda beşten fazla araç çağrısı isteyen iş alt ajana verilir. Ana oturum her kilometre taşında devir notu yazar; bağlamı yaklaşık 150 bin token'ı geçince devir notu yazılıp yeni oturuma geçilir. Mergen çağrıldığında bu düzenle başlar, ayrıca istenmesi gerekmez. Kalite kısılmaz: aynı modeller, daha küçük bağlam; çünkü harcamanın asıl kaynağı büyük bağlamın her küçük adımda yeniden okunmasıdır. Devir prompt'u bu kurala başvurur (`devir` skill'i).
 - **Araştırmayı bölmek:** Kaynak taramayı paralel alt ajanlara verebilirsin; görev biçimi "şu kaynakları oku, şu soruların cevabını kaynaklarıyla getir" olur. Fikir üretimini ve çıktı listesini alt ajana verme. Alt ajan notlarını kendin oku; kural, ölçüt ve sayı gibi kritik iddiaları kaynağından kendin de aç.
 
 ## 8. Durak mesajı

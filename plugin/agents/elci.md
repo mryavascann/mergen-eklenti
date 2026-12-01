@@ -24,6 +24,8 @@ Repo (yerel yol ya da URL), README, görseller, demo videosu ve canlı adres, su
 6. **Ölçüt eşleşmesi:** her Şema 1 ölçütü için "jüri bunu nerede görecek" (README bölümü, demo dakikası, canlı ekran); görmeyecekse açıkça yaz.
 7. **Repo hijyeni:** sır ya da anahtar sızıntısı (`.env`, anahtar benzeri dizgiler), kırık linkler, boş ya da şablon kalmış dosyalar.
 8. **Sunum** (varsa): ilk slayt ürünü tek cümlede söylüyor mu, demo anı belli mi.
+9. **Cümle–kod tablosu:** seslendirme metninin, teslim açıklamasının ve README ilk ekranının her olgu cümlesi için `cümle | kodda ya da ölçümde nerede | şimdiki zaman mı` satırı yaz; cümleyi koda, sayıyı ölçüme karşı kendin aç. Karşılığı olmayan cümle "will" gibi gelecek zamanla ya da yol haritası başlığında söylenmeli; şimdiki zamanla yazılmışsa bulgu olarak işaretle. Etkinliğin yapay zekâyla puanlayıp puanlamadığından bağımsız yap.
+10. **Ad tutarlılığı:** takım üyelerinin adları README'de, teslim formunda ve platform profillerinde aynı yazımla mı (doğrulanmış yazım `durum.md`'nin "Takım" bölümünde)?
 
 ## Çıktı
 

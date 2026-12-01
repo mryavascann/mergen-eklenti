@@ -26,7 +26,7 @@ Bu adım kolektif zekanın motorudur: her hackathon, sonraki hackathonun girdisi
 
 Bitmiş projeyi sekiz boyutta değerlendir: **Töre**'yi (`mergen:tore`) karne modunda çağır; brifinge repo/README/demo linklerini, jüri yorumlarını, dereceyi, Mergen'in etkinlik öncesi tahmin ettiği puanları ve karnenin önceki kayıtlarını (`scorecard_get`) ver. Töre bitmiş proje için `Boyut | Puan | Tek cümlelik gerekçe` tablosu çıkarır; ton `puanlama` skill'indeki ilk karne kaydıyla aynı.
 
-Kullanıcıya göster, itirazlarını al.
+Kullanıcıya `puanlama` bölüm 2'deki "Karne sunumu" kuralıyla göster: tablonun üstünde sabit açıklama cümlesi ("karne gerçek kullanıma hazırlığı ölçer, jüri puanını tahmin etmez") ve "bu etkinliğin ölçütlerinde karşılığı var mı" sütunu. İtirazlarını al.
 
 ## 3. Tahmin ile gerçeği karşılaştır
 
