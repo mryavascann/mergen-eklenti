@@ -22,7 +22,7 @@ Havuzdaki her bilgi bir karttır. Kart serbest metin değildir; başka bir üyen
 | `phase` | ✓ | `idea` fikir · `mvp` kapsam · `build` geliştirme · `demo` · `pitch` sunum · `readme` · `submission` teslim · `judging` değerlendirme · `team` ekip · `other` |
 | `effect` | | `won` kazandırdı · `lost` kaybettirdi · `neutral` · `unknown` |
 | `confidence` | | `single` tek gözlem · `repeated` birden çok etkinlikte tekrarlandı · `rule` kural haline geldi. Yeni kart neredeyse her zaman `single`'dır; `repeated` ve `rule`'a Korkut yükseltir. |
-| `tags` | | En çok 10 kısa etiket: platform adı, kategori, jüri türü. Ders bir ajanın işini iyileştiriyorsa `ajan:<ad>` etiketi de ekle, en çok iki tane. Adlar: `mergen`, `bilge`, `kam`, `bitigci`, `boru`, `yanki`, `kayra`, `tore`, `kurultay`, `yabanci`, `atabey`, `elci`, `kalemsor`, `tulpar`, `ulgen`. Mergen o ajanı çağırırken bu kartları brifingine koyar (`surec` §9). |
+| `tags` | | En çok 10 kısa etiket: platform adı, kategori, jüri türü. Ders bir ajanın işini iyileştiriyorsa `ajan:<ad>` etiketi de ekle, en çok iki tane. Adlar: `mergen`, `bilge`, `kam`, `bitigci`, `boru`, `yanki`, `kayra`, `tore`, `kurultay`, `yabanci`, `atabey`, `elci`, `kalemsor`, `nakkas`, `tulpar`, `ulgen`. Mergen o ajanı çağırırken bu kartları brifingine koyar (`surec` §9). |
 
 ## 2. Kart türleri
 
