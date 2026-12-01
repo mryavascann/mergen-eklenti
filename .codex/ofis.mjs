@@ -5,7 +5,7 @@ import { mkdirSync, readFileSync, readdirSync, unlinkSync, writeFileSync, openSy
 import { homedir } from 'node:os'
 import { join } from 'node:path'
 
-const agents = new Set('atabey bilge bitigci boru elci kalemsor kam kayra korkut kurultay nakkas tamga tore tulpar ulgen yabanci yanki'.split(' '))
+const agents = new Set('atabey atalik bilge bitigci boru elci kalemsor kam kayra korkut kurultay nakkas tamga tore tulpar ulgen yabanci yanki'.split(' '))
 const day = 86_400_000
 
 // A terminal signal may beat its start to the local filesystem, or the same
