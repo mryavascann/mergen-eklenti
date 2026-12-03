@@ -35,6 +35,8 @@ Kullanıcıya `puanlama` bölüm 2'deki "Karne sunumu" kuralıyla göster: tablo
 - Jüri personaları gerçek jürinin sorularını tahmin edebildi mi? (Kurultay'ın soruları ile jürinin soruları)
 - Hangi itiraz ya da ders işe yaradı, hangisi yanılttı?
 
+Gerçek etkinlikse (simülasyon değil) `durum.md`'nin "Sonuç" bölümüne **gerçek etkinlik kalibrasyonu** satırı ekle: `tarih | etkinlik | tahmin (puan ve derece aralığı) | gerçek sonuç | sapma yönü`. Derece aralığı teslimden önce yazılmış tarihli satırdan alınır, sonradan düzeltilmez; yazılmamışsa "yazılmamıştı" de. Ölçek ya da ton bu kayıtla yalnız `puanlama` bölüm 8'deki şartla (en az beş gerçek etkinlik, aynı yönde sapma) değişir; tek etkinlik eğilim sayılmaz.
+
 Bu bölüm ölçeğin kalibrasyonudur; `outcome_submit`'in `went_well` / `went_wrong` alanlarına kısa özetini koy.
 
 ## 4. Kart taslakları

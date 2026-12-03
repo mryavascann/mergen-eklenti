@@ -37,6 +37,8 @@ Her fikir için:
 16. **Geç aşama itirazları.** `demo`, `pitch`, `readme`, `submission`, `judging` aşamalı itirazları demo akışına, README ilk ekranına ve teslim planına uygula; Kurultay'ı itiraz modunda bu metinlerle çağır. Takılan yeri düzelt.
 17. **İki şemada tam tablo.** Töre ile üç paralel, bağımsız turda (`puanlar/derin-tur1.md`, `-tur2.md`, `-tur3.md`); her boyut için orta değer, aralık ve gerekçe; en düşük iki boyut için yükseltme önerisi ve "önce → sonra".
 
+Gerçek etkinlikte seçilen fikre yeni ölçüm ya da kanıt gelirse yeniden puanla ve teslimden önce tarihli derece aralığını yaz (`puanlama` bölüm 8, gerçek etkinlik kalibrasyonu).
+
 Her fikrin analizi bitince dosyanın 15. bölümüne ekle; hepsi bitmeden yayınlamayı bekletme.
 
 ### İkili karşılaştırma
