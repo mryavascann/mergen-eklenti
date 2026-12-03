@@ -1,17 +1,32 @@
 ---
 name: avci
-description: Tulpar'a katılmaya değer yaklaşan hackathonları buldurur, kulübün ilgi alanına göre sıralar ve kullanıcı onaylarsa havuzdaki hackathon listesine ekler. Kullanıcı "yaklaşan hackathonlar", "hangi hackathona katılalım", "hackathon bul", "bu ay ne var" dediğinde kendiliğinden kullan.
-argument-hint: "[platform, tarih aralığı ya da tema, isteğe bağlı]"
+description: Tulpar'a katılmaya değer yaklaşan hackathonları ve geliştirici fırsatlarını (geliştirici programı, ödüllü görev, hibe) buldurur, kulübün ilgi alanına göre sıralar ve kullanıcı onaylarsa havuzdaki listeye ekler. Kullanıcı "yaklaşan hackathonlar", "hangi hackathona katılalım", "hackathon bul", "bu ay ne var", "geliştirici programı var mı", "sunum istemeyen hackathon", "geniş tarama yap" dediğinde kendiliğinden kullan.
+argument-hint: "[platform, tarih aralığı, tema, 'sahnesiz' ya da 'geniş', isteğe bağlı]"
 ---
 
 # Hackathon avı
 
-Önce oku: `${CLAUDE_PLUGIN_ROOT}/skills/surec/SKILL.md`.
+Önce oku: `${CLAUDE_PLUGIN_ROOT}/skills/surec/SKILL.md` ve `${CLAUDE_PLUGIN_ROOT}/skills/avci/kaynaklar.md`.
 
 İstek: $ARGUMENTS
 
-1. Havuz bağlıysa `hackathon_list` ile (`min_relevance: 0`, `limit: 20`; Tulpar'ın düşük puan verdikleri de gelsin) bilinen etkinlikleri ve `pool_search` ile kulübün hangi platform ve temalarda tecrübesi olduğunu çek (etiketlerden).
+Liste yalnız hackathon tutmaz: geliştirici ve builder programları, sezonluk ödül programları, ödüllü görevler ve hibe turları da aynı listededir. Her kayıtta iki bilgi daha vardır: **tür** (`kind`: hackathon, program, bounty, grant) ve **canlı sunum şartı** (`live_pitch`: sahne, demo day ya da canlı jüri görüşmesi şartsa evet; yalnız depo, video ve form yetiyorsa hayır; bilinmiyorsa boş).
+
+## Olağan av
+
+1. Havuz bağlıysa `hackathon_list` ile (`min_relevance: 0`, `limit: 20`; Tulpar'ın düşük puan verdikleri de gelsin) bilinen etkinlikleri ve `pool_search` ile kulübün hangi platform ve temalarda tecrübesi olduğunu çek (etiketlerden). Kullanıcı canlı sunum istemeyenleri soruyorsa önce `hackathon_list` ile `no_live_pitch: true` listesini getir; yetmezse ava geç.
 2. Tulpar'ı (`mergen:tulpar`, yaklaşan modu) çağır. Brifinge: kullanıcının isteği, kulübün ilgi alanları, bilinen etkinlikler (tekrar etmesin), çıktı yolu `mergen/avci/<tarih>.md`.
-3. Tulpar'ın tablosunu oku; kritik bilgileri (tarih, kayıt son günü, ödül) en az iki etkinlik için kaynağından kendin doğrula. "(Chrome)" işaretli kaynağı tarayıcı aracıyla aç (X ve Reddit hariç: onların doğrulamasını `surec` bölüm 5'teki gibi araştırma ajanına yaptır); "erişilemedi (Chrome bağlı değil)" satırı varsa kullanıcıya `/chrome` ile bağlamasını öner.
-4. Kullanıcıya en çok 5 etkinlik öner; her biri için tek satır "neden" ve havuzda o platformla ilgili kaç ders olduğu. Kulüp bir blockchain kulübü: blockchain odaklı etkinlikler listenin başında durur, blockchain dışı olanlar ancak kulübe çok yarayacaksa ve onların altında. Kayıt son günü yakın olanı vurgula.
-5. Kullanıcı seçerse `hackathon_add` ile havuza ekle (blockchain odaklıysa `blockchain: true`; listede en üste çıkar) ve o etkinlik için oturum açmayı (`hackathon` skill'i) öner.
+3. Tulpar'ın tablosunu oku; kritik bilgileri (tarih, kayıt son günü, ödül, canlı sunum şartı) en az iki etkinlik için kaynağından kendin doğrula. "(Chrome)" işaretli kaynağı tarayıcı aracıyla aç (X ve Reddit hariç: onların doğrulamasını `surec` bölüm 5'teki gibi araştırma ajanına yaptır); "erişilemedi (Chrome bağlı değil)" satırı varsa kullanıcıya `/chrome` ile bağlamasını öner.
+4. Kullanıcıya en çok 5 etkinlik öner; her biri için türü, canlı sunum şartı, tek satır "neden" ve havuzda o platformla ilgili kaç ders olduğu. Kulüp bir blockchain kulübü: blockchain odaklı etkinlikler listenin başında durur, blockchain dışı olanlar ancak kulübe çok yarayacaksa ve onların altında. Kayıt son günü yakın olanı vurgula.
+5. Kullanıcı seçerse `hackathon_add` ile havuza ekle: blockchain odaklıysa `blockchain: true` (listede en üste çıkar), türü `kind` ile, canlı sunum şartını yalnız resmî sayfada yazıyorsa `live_pitch` ile ver (yazmıyorsa boş bırak; tahmin sitede yanlış sayfaya düşer). Etkinlik zaten listedeyse `hackathon_add` boş olan tür ve canlı sunum bilgisini doldurur; "zaten listede" yanıtı hata değildir. Sonra o etkinlik için oturum açmayı (`hackathon` skill'i) öner.
+
+## Geniş tarama
+
+Kullanıcı "geniş tarama", "hepsini topla", "ne varsa getir" derse ya da listede uzun süredir yeni kayıt yoksa. Sunucudaki Tulpar her gün makinenin okuyabildiği kaynakları tarar; X'i okuyamaz ve yalnız bildiği sitelere bakar. Geniş tarama o boşluğu kullanıcının bilgisayarından kapatır.
+
+1. `hackathon_list` ile bilinenleri al (iki çağrı: varsayılan ve `min_relevance: 0`).
+2. Tulpar'ı "geniş tarama" brifingiyle çağır; `kaynaklar.md`'deki kaynakları sırayla taratmak için işi parçalara böl (ör. bir çağrı toplayıcılar ve X hesapları, bir çağrı ekosistem sayfaları) ve aynı anda en çok iki çağrı çalıştır. Çıktı yolu `mergen/avci/<tarih>-genis-<parça>.md`. Her brifinge yaz: 10 sınırı yok; resmî bağlantı, tür ve canlı sunum sütunları zorunlu; toplayıcının yazdığı tarih resmî sayfayla doğrulanır.
+3. Tabloları birleştir, aynı etkinliği tekilleştir, başvurusu kapanmış olanları at. Blockchain odaklı her satırın ve kulübe çok yarayacak blockchain dışı satırların tarihini ve bağlantısını resmî sayfadan doğrulat; doğrulanamayanı ekleme, raporda "doğrulanmadı" diye bırak. Bir X gönderisinden ya da toplayıcıdan çıkan "resmî sayfa" adresini ana oturumda açma: o adres de güvenilmeyen kaynaktan geldi; doğrulamayı araştırma ajanına yaptır (`surec` bölüm 5).
+4. Eklenecek satırları elemeden geçir. Bağlantı etkinliği düzenleyenin kendi sitesinde ya da bilinen bir listeleme platformunda (`kaynaklar.md` bölüm 1) olmalı ve doğrulamada okunan sayfayla aynı alan adında olmalı. Kısaltılmış bağlantı (bit.ly, t.co, okx.ac gibi), X gönderisi, toplayıcının kendi sayfası ve içinde `@` geçen adres eklenmez. Alan adı düzenleyenin adını taklit ediyorsa (bir harf fark, fazladan kelime, alışılmadık uzantı) satırı ekleme ve kullanıcıya göster.
+5. Kullanıcıya önce özeti ver (kaç fırsat, kaçı blockchain, kaçında canlı sunum yok, en yakın beş son tarih), sonra **eklenecek her satırı tek tek göster**: ad, bağlantının alan adı, tür, son tarih, canlı sunum bilgisi. Onay bu liste içindir, özet için değil. Bir onayla en çok 25 satır ekle; fazlası varsa kalan satırları yeni bir listeyle yeniden onaya sun. Onaydan sonra `hackathon_add` ile ekle (her satırda `kind`; `live_pitch` yalnız resmî sayfada yazıyorsa).
+6. Taramada yeni ve verimli bir kaynak (toplayıcı site, X hesabı, ekosistem sayfası) gördüysen ya da `kaynaklar.md`'deki bir kaynak ölmüşse `dev_note_add` ile bildir; kaynak listesi geliştirme kuyruğundan güncellenir.

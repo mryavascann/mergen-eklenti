@@ -22,7 +22,7 @@ Bu işte kod yazılmaz ve proje fikri önerilmez. İş: araştırmak, bulguları
    - `veto_list` ile itiraz kütüphanesini, `scorecard_get` ile kulüp karnesini çek.
    - `sim_stats` ile simülasyon karnesine bak: Mergen'in jüri tahminleri geçmişte ne kadar isabetliydi? Puanların ne kadar güvenilir olduğunu kullanıcıya söylerken bunu kullan.
    - Bunları `pano/havuz.md`'ye kart numarası ve kendi cümlelerinle özet olarak yaz. Etkileyen kartları `durum.md`'deki listeye ekle.
-   - Etkinliği `hackathon_add` ile listeye ekle; blockchain odaklıysa `blockchain: true` ver. "Zaten listede" yanıtı etkinliğin kayıtlı olduğunu söyler, hata değildir. (`hackathon_list` en çok 20 etkinlik döner ve Tulpar'ın düşük puan verdiklerini varsayılan olarak gizler; kayıt denetimi için ona güvenme.)
+   - Etkinliği `hackathon_add` ile listeye ekle; blockchain odaklıysa `blockchain: true` ver. Türünü (`kind`) ve resmî sayfada yazıyorsa canlı sunum şartını (`live_pitch`) da ver; etkinlik zaten listedeyse bu ikisi boş olan bilgiyi doldurur. "Zaten listede" yanıtı etkinliğin kayıtlı olduğunu söyler, hata değildir. (`hackathon_list` en çok 20 etkinlik döner ve Tulpar'ın düşük puan verdiklerini varsayılan olarak gizler; kayıt denetimi için ona güvenme.)
 
 ### Gerçek etkinlikte ortak başlangıç araştırması
 
