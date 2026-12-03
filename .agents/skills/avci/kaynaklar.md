@@ -15,10 +15,10 @@ Sunucudaki Tulpar bunların makinece okunabilenlerini her gün kendisi tarar (a�
 | TAIKAI | taikai.network | sunucu tarıyor |
 | Luma | lu.ma (yalnız "hackathon" araması) | sunucu tarıyor; ekosistem takvimleri ayrı (aşağıda) |
 | AKINDO | app.akindo.io/wave-hacks | sunucu tarıyor; dalga dalga süren çevrim içi programlar |
-| HackQuest | hackquest.io/hackathons | Web3 ağırlıklı; BUIDLBOX da artık burada |
-| Superteam Earn | superteam.fun/earn | Solana; çoğu içerik işi, geliştirici olanları ayır |
-| Solana hackathonları | hackathons.solana.com | topluluk fonlu tematik hackathonlar |
-| BNB Chain | bnbchain.org/en/hackathons | |
+| HackQuest | hackquest.io/hackathons | sunucu tarıyor; Web3 ağırlıklı; BUIDLBOX da artık burada |
+| Superteam Earn | superteam.fun/earn | sunucu tarıyor (yalnız geliştirici bounty ve hackathonları); Solana |
+| Solana hackathonları | hackathons.solana.com | sunucu tarıyor (teslim tarihi açıklananlar); topluluk fonlu tematik hackathonlar |
+| BNB Chain | bnbchain.org/en/hackathons | sunucu tarıyor |
 | Encode Club | encodeclub.com/programmes | sayfa tarayıcıda doluyor; Chrome ile aç |
 | Starfield Labs (eski lablab.ai) | starfieldlabs.ai/ai-hackathons | yapay zekâ |
 | AngelHack | angelhack.com/events | |
