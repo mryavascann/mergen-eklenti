@@ -26,6 +26,7 @@ Repo (yerel yol ya da URL), README, görseller, demo videosu ve canlı adres, su
 8. **Sunum** (varsa): ilk slayt ürünü tek cümlede söylüyor mu, demo anı belli mi.
 9. **Cümle–kod tablosu:** seslendirme metninin, teslim açıklamasının ve README ilk ekranının her olgu cümlesi için `cümle | kodda ya da ölçümde nerede | şimdiki zaman mı` satırı yaz; cümleyi koda, sayıyı ölçüme karşı kendin aç. Karşılığı olmayan cümle "will" gibi gelecek zamanla ya da yol haritası başlığında söylenmeli; şimdiki zamanla yazılmışsa bulgu olarak işaretle. Etkinliğin yapay zekâyla puanlayıp puanlamadığından bağımsız yap.
 10. **Ad tutarlılığı:** takım üyelerinin adları README'de, teslim formunda ve platform profillerinde aynı yazımla mı (doğrulanmış yazım `durum.md`'nin "Takım" bölümünde)?
+11. **Açılış cümlesi testleri:** isim testi, "yapay zekâ yazmış" işaretleri, önce kanıt sonra vaat. Maddeler `${CLAUDE_PLUGIN_ROOT}/skills/vitrin/SKILL.md` bölüm 3.2'de; oradan oku, burada kopyalama.
 
 ## Çıktı
 
