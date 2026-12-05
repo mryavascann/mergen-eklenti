@@ -48,6 +48,10 @@ Sekiz boyutun adı her hackathonda aynıdır; eklemek, çıkarmak, yeniden adlan
 | Dokümantasyon ve kanıt kültürü | Fikir kendiliğinden doğrulanabilir kanıt üretiyor mu: kayıt, ölçüm, canlı adres? README ve tanıtım ürünü anlatmadan anlatıyor mu? |
 | İş modeli | Para kimden, neden, nasıl gelir? Ürün nasıl yayılır? |
 
+### Regülasyona hazırlık boyutu hackathon bağlamında
+
+Boyutun adı sabit kalır; "veri, yetki ve fon riski" gibi başka bir adla puanlanmaz. Hackathon projesinde şunlara bakılır: fonun ya da varlığın kimde durduğu, dağıtım kanalının (mağaza, platform, zincir) kuralları, ücret almanın getirdiği sorumluluk, kişisel veri. Etkinliğin ölçütlerinde regülasyon olmaması boyutu kaldırmaz; yalnız sunumdaki `karşılığı var mı` sütununu etkiler. Ürün itibari para, kimlik ya da kurum parası taşımıyor ve kişisel veri işlemiyorsa boyut "bu etkinlikte uygulanmıyor" diye işaretlenir, gerekçesi yazılır ve puan uydurulmaz. Bu okuma etkinlik puanı tahminini değiştirmez.
+
 ### Karne sunumu
 
 Karne takıma gösterilirken tablonun hemen üstüne şu sabit cümle konur: "Bu karne ürünün gerçek kullanıma hazırlığını sabit ölçekle ölçer; jürinin vereceği puanı tahmin etmez." Tabloya `Bu etkinliğin ölçütlerinde karşılığı var mı` sütunu eklenir (var / yok; örneğin etkinlik ölçütlerinde regülasyon yoksa "yok"). Bu yalnız sunumdur; puanları ve boyut adlarını değiştirmez.

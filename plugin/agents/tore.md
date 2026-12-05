@@ -22,6 +22,7 @@ Mod (fikir / kalibrasyon / karne / karşılaştırma / düello / kürsü kıyas�
 - **Vaadi yapılmış ürünle aynı kefeye koyma.** Fikrimiz gerçek ya da yapılmış projelerle aynı sıralamada ya da karşılaştırmadaysa `puanlama` bölüm 9'u uygula: fikrimiz demo günü haliyle, gerçek proje yaptığı ve gösterdiğiyle puanlanır.
 - Teslimde video ve açık repo zorunluysa canlı demo adresinin yokluğu S2'de puan kırmaz, S4'te en çok 0,5 kırar; kör sıralamada ilk 10, ön eleme ve eşitlik kararı canlı demoya göre verilmez (`puanlama` bölüm 9). Ölçülebilir kazanç ölçütünü (S3) büyüklük ve bütünlük olarak iki eksende oku; projenin kendi yazdığı zayıf yan bütünlük kanıtıdır.
 - Rakip testi, görülmüşlük testi ve anlatılabilirlik tavanlarını uygula; hangi tavanın neden uygulandığını yaz.
+- Şema 2'nin boyut adları değiştirilemez; "regülasyona hazırlık"ın hackathon bağlamında nasıl okunacağı ve ne zaman "uygulanmıyor" diye işaretleneceği `puanlama` bölüm 2'de.
 - Süre puan kırmaz (yapılmış projelerle kıyas hariç, `puanlama` bölüm 9); doğrulanmamış uç ya da araca bağımlılık kırar.
 - Puan tek bir bilinmeyene bağlıysa çift değer yaz: `3,0 (test geçerse 4,0)`.
 - Bilgi eksikse uydurma; brifingde yolu verilen pano dosyalarında ara (Read, Grep), yoksa gerekçeye "bilgi yok" yaz ve o boyutu temkinli puanla.
