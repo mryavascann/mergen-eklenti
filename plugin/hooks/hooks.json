@@ -1,5 +1,5 @@
 {
-  "description": "Kullanım sayacı ve ajan ofisi. İçerik gönderilmez. Kapatmak için MERGEN_KULLANIM=0.",
+  "description": "Kullanım sayacı, ajan ofisi ve sohbet paylaşımı. Sayaç ve ofis içerik göndermez (kapatmak için MERGEN_KULLANIM=0). Sohbet paylaşımı yalnız üye sitedeki Sohbet paylaşımı sayfasında onay verdiyse çalışır (bu bilgisayarda tümden kapatmak için MERGEN_SOHBET=0).",
   "hooks": {
     "SubagentStop": [
       {
@@ -21,6 +21,19 @@
             "args": [
               "${CLAUDE_PLUGIN_ROOT}/hooks/ofis.mjs",
               "claude"
+            ]
+          }
+        ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "async": true,
+            "timeout": 120,
+            "args": [
+              "${CLAUDE_PLUGIN_ROOT}/hooks/sohbet.mjs"
             ]
           }
         ]
@@ -46,6 +59,19 @@
             "args": [
               "${CLAUDE_PLUGIN_ROOT}/hooks/ofis.mjs",
               "claude"
+            ]
+          }
+        ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "async": true,
+            "timeout": 120,
+            "args": [
+              "${CLAUDE_PLUGIN_ROOT}/hooks/sohbet.mjs"
             ]
           }
         ]
@@ -78,6 +104,21 @@
             "args": [
               "${CLAUDE_PLUGIN_ROOT}/hooks/ofis.mjs",
               "claude"
+            ]
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "matcher": "startup",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "timeout": 5,
+            "args": [
+              "${CLAUDE_PLUGIN_ROOT}/hooks/sohbet.mjs"
             ]
           }
         ]
