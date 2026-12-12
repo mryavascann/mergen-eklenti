@@ -132,6 +132,8 @@ Dosyanın 9–12. bölümlerini doldur; durak.
 
 **Durakta istenecekler:** Alan profilinin onayı; iki şemanın tanımlarının ve Şema 2 ağırlıklarının onayı; fren eşiklerinin onayı; persona seçimine itiraz; boşluk tablolarında kullanıcıyı en çok çeken satırlar (girdi olarak, sınır olarak değil); görmek istemediği kalıplar; takım ve test bilgisinde değişen bir şey var mı. Tanımlar değişirse kalibrasyonu yenile. Onaylar gelince `durum.md`'ye işle ve fikir hunisine geçilebileceğini söyle.
 
+**Duyuru:** Bu durakta bir kez sor: "Bu hackathon kulüp topluluğunun Genel Hackathon grubuna duyurulsun mu?" Kullanıcı evet derse ya da oturumun herhangi bir yerinde kendisi isterse `${CLAUDE_PLUGIN_ROOT}/skills/duyuru/SKILL.md`'yi uygula. Kendiliğinden duyurma.
+
 ## 6. Önceki çalışma dosyası
 
 Kullanıcı daha önce hazırlanmış bir çalışma dosyası verdiyse:
