@@ -11,6 +11,8 @@ Her fikir önce kısa kartla yazılır. Kısa kart, Töre'nin iki şemayla puanl
 | Alan dışından birine | Gerçek etkinlikte. Derdi gündelik bir benzetmeyle ve bugünkü en sıradan alternatifle (banka, nakit, elle yapılan iş) iki cümlede anlatır; "kimin acelesi var, neden şimdi" sorusunu da cevaplar. Yazılamıyorsa "yazılamadı" diye işaretlenir; tek başına elemez. Jürinin çoğu alan dışındaysa sunumda kartın ilk satırlarına çıkar. |
 | Çekirdek döngü | Kullanıcının tekrar tekrar yaptığı ana eylem: kim, ne sıklıkla, neden. |
 | Ne inşa ediyoruz | Bir iki satır: ana parçalar, neyi hazır kullanıyoruz, motor hangi içerikte çalışıyor (ekibin hazırlamadığı içerik mi, önceden tanıtılmış örnekler mi). |
+| MVP ve yol haritası | Gerçek etkinlikte. MVP: bir iki kişiyle ya da hazır hesaplarla çalışan en küçük tam akış. Yol haritası: kalabalıkla büyüyen hali (`arena.md` bölüm 4). |
+| İlk gün | Gerçek etkinlikte. Aynı anda kaç kişi gerekir; tek gelen ne yapar. |
 | Primitif ve "neden burada" | Yaslandığı platform yetenekleri; rakipte de var mı. |
 | Tek sahne | Karar verenlerin demoda ilk 30 saniyede gördüğü şey. Alan profilinin "Sahne" satırına göre: arayüzlü üründe tek ekran; ajan, araç ya da altyapı ürününde terminal çıktısı, kayıt, pano ya da öncesi-sonrası görüntüsü. |
 | Demo anı | Akılda kalacak tek an. |
@@ -25,7 +27,7 @@ Her fikir önce kısa kartla yazılır. Kısa kart, Töre'nin iki şemayla puanl
 | En yakın benzer | Yankı'nın bulduğu; kaç kez yapıldığı; görülmüşlük hükmü. Gerçek etkinlikte her kaynak için "bakılmadı", "arandı, bulunmadı" ya da "bulundu" ayrı yazılır; bakılmayan kaynak adıyla açık kalır. |
 | En yakın güncel rakip | Gerçek etkinlikte, işaretli fikirde. Aynı etkinlikte bugün yapılan en yakın proje, durumu (geliştiriliyor / demosu açık / resmî teslim) ve somut fark (`arena.md` bölüm 3, Güncel etkinlik taraması). |
 | Ayakta kalması gereken tek sayı | Gerçek etkinlikte. Fikri taşıyan ölçü, kaynağı ve nasıl ölçüleceği; ölçülmediyse kararı değiştirecek tek gözlem. |
-| Önerilen takım | Gerçek etkinlikte. Kişi sayısı, roller ve resmî teslim tarihine yetişip yetişmediği. Takım büyüklüğü yalnız takım açıkça şart koyduysa eler. |
+| Önerilen takım | Gerçek etkinlikte. Kişi sayısı ve roller; süre tahmini yazılmaz. Takım büyüklüğü yalnız takım açıkça şart koyduysa eler. |
 | İki puan | Hackathon puanı ve Karne puanı, orta değer ve aralıkla; frenliyse belirt, jokerse bayrağını yaz (`fikir` bölüm 3, adım 7). En yüksek ve en düşük boyut için birer cümle gerekçe. |
 | Neden geride kaldı | Tam karta genişletilmediyse. |
 

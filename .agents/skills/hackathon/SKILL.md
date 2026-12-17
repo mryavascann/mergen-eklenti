@@ -119,7 +119,7 @@ Börü'yü (`boru`) çağır → `pano/adim3-boru.md`.
 
 Gerçek platform etkinliğinde Börü'den kullanıcı tablosunu iste (bölüm 2.1).
 
-Börü bitince gerçek platform etkinliğinde haritayı tamamla ve `arena.md` bölüm 3'teki denetimi yap; eksik tabloyu ilgili ajana geri gönder. Ardından skor kartını sen hazırla:
+Börü bitince gerçek platform etkinliğinde haritayı tamamla ve `arena.md` bölüm 3'teki denetimi yap; eksik tabloyu ilgili ajana geri gönder. Her gerçek etkinlikte `pano/olcutler.md`'yi yaz (`arena.md` bölüm 3, Etkinliğin ölçütleri): fikirler onlara göre yazılır ve sıralanır. Ardından skor kartını sen hazırla:
 
 1. **Alan profili:** altı satır, kaynaklarıyla.
 2. **Şema 1:** ölçütler, ağırlıklar, resmi ölçüt eşleme tablosu (`puanlama` bölüm 1; hiçbir ölçüt düşmez), her ölçüt için fikir aşaması sorusu, "5 puan" ve "1 puan" tanımı, tavanların eşlendiği ölçütler (rakip, görülmüşlük, anlatılabilirlik), bonus sütunları.

@@ -75,13 +75,14 @@ Fikri yazan Kayra'dır; fikirleri itiraz kütüphanesinden geçirme işi ondan b
 **Gerçek etkinlikte** (simülasyonun yolu yukarıdaki gibi kalır; `docs/mimari.md` §36 ve §48):
 
 - **Yedi sabit soru.** Havuzdan ve oturumdan gelen itirazlara ek olarak her kısa karta şu yedi soru sorulur; Kurultay her birine `+` (lehte), `-` (aleyhte) ya da `?` (belirsiz) ve tek cümle gerekçe yazar. Havuz itirazı yok ya da havuz bağlı değil diye sorular azaltılmaz.
-  1. Aynı iş platform olmadan (başka zincirde ya da sıradan bir sunucuyla) aynı şekilde yapılabilir mi? Platforma bağlı olmayan etkinlikte: bugünkü en güçlü hazır çözümle yapılınca ne eksik kalır?
-  2. Kullanıcı ilk gün ne kazanır?
+  1. Aynı iş platform olmadan (başka zincirde ya da sıradan bir sunucuyla) aynı şekilde yapılabilir mi? Başka zincir, kullanılan yeteneği en iyi sunandır (gizlilik işinde gizlilik zincirleri). Platforma bağlı olmayan etkinlikte: bugünkü en güçlü hazır çözümle yapılınca ne eksik kalır?
+  2. Kullanıcı ilk gün, kalabalık toplanmadan, ne kazanır? Aynı anda çok kişi gerekiyorsa tek gelen ne yapar?
   3. Kullanıcı bu işi bugün hangi bedelle (para, zaman, risk) yapıyor?
   4. Bu işi bugün yapan kullanıcı kim, nerede; kaynağı ne?
   5. Fark hangi ölçülebilir sonuçta görünür (bugünkü çözüme ve en yakın rakibe göre)?
   6. İddiayı çürütecek en ucuz karşı örnek ne?
   7. Kullanıcı, mekanizma, sonuç ve ödeme birbiriyle tutarlı mı?
+- **Süre itiraz değildir.** "Bu sürede yetişmez", "kapsam ağır", "yarım kalır" ne itirazda ne jüri sorgusunda yazılır; okur fikrin MVP'sini çalışıyor kabul eder. Doğrulanmamış teknik parça ayrı bir itirazdır (`fikir/arena.md` bölüm 4).
 - **İkinci kontrolün üç sonucu.** `-` ya da `?` alan fikir düzeltilir ve ikinci kez okunur. İkinci okur ilk okurdan ve fikri yazandan bağımsızdır (taze çağrı); ilk açığı ve düzeltilmiş kartı görür. İlk açık kapanmadıysa fikir **ayrılır**; kapandı ama düzeltilebilir yeni bir açık çıktıysa fikir geçer ve yeni açık kartın "en büyük açık" satırına yazılır; açık kalmadıysa **geçti**.
 
 ## 4. İtiraz kütüphanesine besleme

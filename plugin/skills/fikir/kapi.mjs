@@ -6,11 +6,11 @@
 // boş olmadığını, oturum içinde kaldığını ve okumaların birbirinden ayrı olduğunu sınar;
 // içeriğin doğruluğunu ana oturum okur. Çıkış: 0 tam, 1 eksik var, 2 kayıt bozuk.
 // Örnek kayıt (alanların anlamı arena.md, "Kapı kaydı"):
-//   {"tur": 1, "guncelTarama": "pano/rakipler-guncel.md", "havuz": "pano/havuz.md", "begeniDefteri": {"atlandi": "takımın defteri yok"},
+//   {"tur": 1, "olcutler": "pano/olcutler.md", "guncelTarama": "pano/rakipler-guncel.md", "havuz": "pano/havuz.md", "begeniDefteri": {"atlandi": "takımın defteri yok"},
 //    "fikirler": [{"id": "f4", "ad": "…", "uretici": "kayra-1", "karar": "geçti", "kullanici": "pano/kapilar.md",
 //      "itiraz": {"okur": "kurultay-i1", "dosya": "pano/huni1-itiraz-a.md", "sorular": "++-++++", "havuz": 5, "acik": {"havuz": 0, "oturum": 1}},
 //      "duzeltme": {"dosya": "fikirler.md", "okur": "kurultay-i2", "ikinci": "pano/huni1-itiraz-b.md", "sonuc": "kapandı"},
-//      "isaretli": true, "yabanci": "pano/huni1-yabanci.md", "yanki": "pano/huni1-yanki-a.md", "emsal": "pano/huni1-emsal.md",
+//      "isaretli": true, "olcut": {"okur": "codex-o1", "dosya": "pano/huni1-olcut.md"}, "yabanci": "pano/huni1-yabanci.md", "yanki": "pano/huni1-yanki-a.md", "emsal": "pano/huni1-emsal.md",
 //      "begeni": {"atlandi": "takımın defteri yok"}, "tore": ["puanlar/huni1-tur1.md", "puanlar/huni1-tur2.md", "puanlar/huni1-tur3.md"],
 //      "persona": ["pano/kurultay-huni1-p1.md", "pano/kurultay-huni1-p2.md", "pano/kurultay-huni1-p3.md"],
 //      "rakip": {"ad": "…", "fark": "…", "dosya": "pano/rakipler-tazeleme.md"}, "iddia": "pano/huni1-iddia.md"}]}
@@ -97,11 +97,12 @@ export function check(root, turns) {
   let marked = 0, passed = 0
   for (const { turn, record } of records) {
     const tur = `tur ${turn}`
-    let scan = null, noBook = false
-    for (const [key, label] of [['guncelTarama', 'güncel rakip taraması'], ['havuz', 'havuz sorgusu'], ['begeniDefteri', 'beğeni defteri okuması']]) {
+    let scan = null, criteria = null, noBook = false
+    for (const [key, label] of [['olcutler', 'etkinliğin ölçütleri'], ['guncelTarama', 'güncel rakip taraması'], ['havuz', 'havuz sorgusu'], ['begeniDefteri', 'beğeni defteri okuması']]) {
       const real = evidence(tur, label, record[key])
       if (real) done.push(`${tur}: ${label}`)
       if (key === 'guncelTarama') scan = real
+      if (key === 'olcutler') criteria = real
       if (key === 'begeniDefteri') noBook = skipped(record[key]) && text(record[key].atlandi)
     }
     if (!record.fikirler.length) {
@@ -165,6 +166,12 @@ export function check(root, turns) {
 
       if (karar === 'gecti') {
         passed++
+        const olcut = idea.olcut
+        const measured = evidence(who, 'ölçüt okuması', skipped(olcut) ? olcut : olcut?.dosya)
+        if (measured && !text(olcut.okur)) missing.push(`${who}: ölçüt okurunun kimliği yok`)
+        else if (measured && fold(olcut.okur) === fold(idea.uretici)) missing.push(`${who}: ölçüt okuru fikri yazanla aynı; okur bağımsız olmalı`)
+        if (measured && criteria && same(measured) === same(criteria)) missing.push(`${who}: ölçüt okuması ölçüt dosyasının kendisi; okuma ayrı dosyada durur`)
+        reads.push(['ölçüt okuması', measured])
         reads.push(['Yabancı', evidence(who, 'Yabancı', idea.yabanci)], ['Yankı', evidence(who, 'Yankı', idea.yanki)])
         // Tur düzeyinde "defter yok" denmişse fikir başına yeniden atlama istenmez.
         if (!(noBook && idea.begeni === undefined)) several(who, 'beğeni', idea.begeni, reads)
