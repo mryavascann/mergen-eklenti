@@ -6,6 +6,7 @@ Kullanıcı yeni sohbete geçmek istediğinde, kullanım sınırı bittiğinde y
 2. **Notu yaz.** Hackathon oturumunda `durum.md`'nin en üstüne `## Devir` bölümü; başka işte çalışma klasöründe `devir.md`. Bölüm varsa yenile, altına yenisini ekleme. Yalnız şunlar, her biri dosya yoluyla:
    - **Nerede kaldık:** aşama, biten son adım ve kanıt dosyası, sıradaki tek adım.
    - **Kararlar:** kullanıcının verdiği kararlar ve reddettikleri, kendi sözüyle ve nedeniyle.
+   - **Kalan aşamalar:** yöntemin sırasıyla, sona kadar (seçimden sonra derin analiz gibi). Bir aşama bilerek çıkarılıyorsa adı ve kimin kararı olduğu yazılır; notta adı geçmeyen aşama çıkarılmış sayılmaz. Simülasyonda bu ayrıntı `durum.md`'ye değil yalnız `dongu.md`'ye yazılır.
    - **Açık işler:** bekleyen onay, doğrulanamayan bilgi, bilerek atlanan adım ve nedeni.
    - **Önce okunacaklar:** yeni sohbetin sırayla açacağı dosyalar; ilk sırada o aşamanın skill dosyası.
    - **Dokunma:** kullanıcının dokunulmasını istemediği yerler.

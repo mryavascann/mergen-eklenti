@@ -180,6 +180,16 @@ Gerçek etkinlikte fikir aramasının iç turları tek bir adımdır. Mergen ele
 
 **Durum satırı.** Gerçek etkinlikte, arkada iş çalışırken ya da uzun bir yanıtın sonunda, durak olmasa da tek satır: `Çalışan: … · Bilgisayarı kapatabilir misin: evet / hayır, neden · Senden beklediğim: … (yoksa "bir şey yok")`. Kanıtı açık ve geri alınabilir adım için "devam edeyim mi" diye sorma; yap ve bildir. Açıklamada her sayının neyin sayısı olduğunu yaz; kullanıcının görmediği bir ad ya da kısaltmayı ilk geçtiği yerde açıkla.
 
+**Kullanıcının sözü nereye yazılır.** Fikir, ölçüt ve yöntem hakkındaki sözü durak beklenmeden yazılır; kişisel ayrıntı, üçüncü kişi ve sır ayıklanır.
+
+- Sözü ve kararı: kendi beğeni defterine (`${CLAUDE_PLUGIN_ROOT}/skills/fikir/arena.md` bölüm 5; üye "tutma" dediyse yazılmaz) ve etkinlikle ilgiliyse `durum.md`'ye.
+- Sözünden çıkan, başka etkinliklerde de işe yarayacak yöntem dersi: alıntısız ve genel cümleyle `dev_note_add` ile Mergen'e. Notta üyenin adı görünür ve öteki üyeler okuyabilir; bu yüzden göndermeden önce cümleyi göster ve izin al. Üyenin genel talimatında bu izin yazılıysa sorma.
+- Yazdığını tek satırla söyle; yazmadıysan "yazdım" deme.
+
+**Çelişen söz.** Kullanıcının yeni sözü eski bir sözüyle aynı konuda ve aynı koşulda çelişiyor ve iki cevap sıradaki işi farklı yöne götürüyorsa bu bir karar sorusudur (`${CLAUDE_PLUGIN_ROOT}/skills/fikir/arena.md` bölüm 4): ikisini kendi cümleleriyle ve tarihiyle, kişisel ayrıntıyı ayıklayarak yan yana koy, tek soru sor: hangisi geçerli? Beklerken öteki işler sürer. Cevabı "geçerli" diye yaz, eskisini silme, aynı konuyu yeniden sorma. Yeni bilgiyle değişen hüküm, açıkça değiştirilmiş karar ve başka etkinliğe özel şart çelişki değildir; sorulmaz.
+
+**Soru, adım atlama izni değildir.** Kullanıcı ilerideki bir aşamayı sorduğunda ("sonuçlar nasıl açılacak", "bunu yapacak mısın") yalnız anlat; sırayı değiştirme, o aşamayı başlatma.
+
 Durmadan önce kendini denetle:
 
 - Her iddianın yanında kaynak ya da etiket var mı?
