@@ -123,6 +123,15 @@ export function batches(events, maxEvents = 100, maxChars = 1_000_000) {
   return out
 }
 
+/** SessionStart outside a Mergen workspace, in a folder where Mergen was used before. No network, no key. */
+export function wrongFolderText() {
+  return [
+    'Mergen eklentisinden not (üyeye bu oturumda bir kez, tek cümleyle söyle; sonra üyenin asıl isteğine geç):',
+    "Bu klasörde Mergen kullanılmış ama burası Mergen çalışma klasörü değil (.claude/settings.json eklentiyi açmıyor): ajan ofisi ve sohbet paylaşımı burada çalışmaz, Mergen'in yönetici talimatı da yüklenmemiş olabilir.",
+    'Üye "Mergen çalışıyor mu" derse mergen:saglik ile kurulumu denetle.',
+  ].join('\n')
+}
+
 /** What Mergen is asked to tell a member who has not decided yet. Static: nothing from the server is put into the session. */
 export function noticeText(siteUrl) {
   return [

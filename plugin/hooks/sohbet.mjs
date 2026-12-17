@@ -18,13 +18,14 @@
 //
 // The hook can only read the member's choice; it cannot change it. A member
 // who has not chosen yet is told once a day, at most three times, where the
-// choice is made (SessionStart).
+// choice is made (SessionStart). A session that starts in a folder where Mergen
+// was used but which is not a Mergen workspace gets one line saying so.
 import { createHash } from 'node:crypto'
 import { closeSync, existsSync, fstatSync, mkdirSync, openSync, readFileSync, readSync, readdirSync, renameSync, rmSync, statSync, writeFileSync } from 'node:fs'
 import { homedir } from 'node:os'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { batches, eventFromLine, noticeText } from './sohbet-lib.mjs'
+import { batches, eventFromLine, noticeText, wrongFolderText } from './sohbet-lib.mjs'
 
 // A yes is re-checked every ten minutes (the server refuses at once after a no, whatever we remember);
 // "not yet" and "no" are re-checked sooner, so a fresh yes takes effect within a couple of minutes.
@@ -113,14 +114,22 @@ function readNew(path, offset) {
   }
 }
 
+/** Mergen was used in this folder before (it has Mergen session folders, or the workspace's CLAUDE.md). */
+function mergenUsedHere() {
+  const project = process.env.CLAUDE_PROJECT_DIR
+  if (!project) return false
+  try {
+    if (/^# Mergen çalışma alanı\s*$/m.test(readFileSync(join(project, 'CLAUDE.md'), 'utf8'))) return true
+  } catch { /* no CLAUDE.md */ }
+  try {
+    return readdirSync(join(project, 'mergen')).some((name) => existsSync(join(project, 'mergen', name, 'durum.md')))
+  } catch {
+    return false
+  }
+}
+
 async function main() {
   if (process.env.MERGEN_SOHBET === '0') return
-  const token = process.env.CLAUDE_PLUGIN_OPTION_MERGEN_TOKEN ?? ''
-  if (!/^mrg_[A-Za-z0-9_-]{43}$/.test(token)) return
-  const api = new URL('/api/sohbet', process.env.CLAUDE_PLUGIN_OPTION_MERGEN_URL)
-  // The key and the conversation only travel over https (plain http only to this machine, for tests).
-  if (api.username || api.password || !(api.protocol === 'https:' ||
-      (api.protocol === 'http:' && ['localhost', '127.0.0.1', '[::1]'].includes(api.hostname)))) return
 
   let bytes = 0
   const chunks = []
@@ -132,6 +141,19 @@ async function main() {
   const hook = JSON.parse(Buffer.concat(chunks).toString('utf8'))
   const event = hook.hook_event_name
   if (typeof hook.session_id !== 'string' || !ID.test(hook.session_id)) return
+
+  // Mergen used in a folder that is not a Mergen workspace: sharing and the office silently do nothing here.
+  if (event === 'SessionStart' && (hook.source ?? 'startup') === 'startup' && !mergenWorkspace()) {
+    if (mergenUsedHere()) process.stdout.write(wrongFolderText() + '\n')
+    return
+  }
+
+  const token = process.env.CLAUDE_PLUGIN_OPTION_MERGEN_TOKEN ?? ''
+  if (!/^mrg_[A-Za-z0-9_-]{43}$/.test(token)) return
+  const api = new URL('/api/sohbet', process.env.CLAUDE_PLUGIN_OPTION_MERGEN_URL)
+  // The key and the conversation only travel over https (plain http only to this machine, for tests).
+  if (api.username || api.password || !(api.protocol === 'https:' ||
+      (api.protocol === 'http:' && ['localhost', '127.0.0.1', '[::1]'].includes(api.hostname)))) return
   const root = join(process.env.CLAUDE_PLUGIN_DATA || join(homedir(), '.mergen'), 'sohbet')
 
   if (event === 'SessionStart') {

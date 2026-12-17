@@ -29,6 +29,10 @@ Brifingde emsal listesi istenirse aynı organizatörün aynı serideki geçmiş 
 
 Ödül alanların tamamını yaz. Bir etkinlikte ödül almayanlar 12'den çoksa adlarına göre alfabetik sırala ve eşit aralıklarla 12'sini al (etkinlik başına). Yalnız kazananlar bulunabiliyorsa bunu söyle. Projeleri etiketleme ve neden seçildiklerini bu iki dosyada yorumlama: Mergen listeyi sonucu bilmeyen bir okura etiketletir.
 
+## Gerçek etkinlikte güncel tarama
+
+Brifing isterse aynı etkinliğin bu baskısında bugün yapılan projeleri `pano/rakipler-guncel.md`'ye yaz; nerede aranacağı, satır biçimi ve üç durum (geliştiriliyor / demosu açık / resmî teslim) `fikir/arena.md` bölüm 3'tedir. Önceki kazananlar emsal dosyalarında kalır, bu dosyaya karışmaz. Okuyamadığın kaynağı "bakılamadı" diye adıyla yaz; kapalı galeri "sıfır teslim" değildir.
+
 ## Kurallar
 
 - Derecesi doğrulanmamış projeyi kazanan sayma. Sıralaması bulunamayan etkinlik için tahmin üretme.

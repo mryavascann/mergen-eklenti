@@ -11,7 +11,8 @@ argument-hint: "<yapılacak arayüz işi>"
 1. **İsteği anla.** İstek boşsa ne yapılacağını sor. Şunlardan bilinmeyen varsa en çok üç kısa soru sor, hepsini tek mesajda: hangi klasör (proje yolu), hangi sayfa ya da bileşen, hedef kullanıcı kim. Çalışma klasöründen anlaşılabilenleri sorma.
 2. **Nakkaş'ı çağır** (`mergen:nakkas`). Brifinge: kullanıcının isteği kendi cümlesiyle, klasör yolu, sayfa ya da bileşen, hedef kullanıcı, kullanıcının açıkça istediği ve istemediği şeyler. Kapsamı genişletme; kullanıcının istemediği bir işi brifinge ekleme.
 3. **Raporu oku.** Nakkaş'ın raporunda değişen dosyalar, çalıştırdığı kabuk komutları, denetimler ve kullanıcının yapması gerekenler olmalı. Eksikse Nakkaş'a tamamlat.
-4. **Kullanıcıya ver:** ne yapıldı (dosya | değişiklik), denetimlerin sonucu, denenmeyenler, kullanıcının yapması gerekenler. Kullanıcının isteğiyle kuraldan ayrılan yer varsa Nakkaş'ın tek cümlelik notunu aktar.
+4. **Bağımsız ekran denetimi.** Nakkaş'tan sonra işi yazmamış ayrı bir oturum ürünü açıp ekran bakışını yapar (`${CLAUDE_PLUGIN_ROOT}/skills/surec/urun-denetimi.md` bölüm 3); gizli kurallar ona verilmez. Kusur Nakkaş'a döner ve başka oturum yeniden dener; açılamazsa "denenmedi" denir.
+5. **Kullanıcıya ver:** ne yapıldı (dosya | değişiklik), denetimlerin sonucu, denenmeyenler, kullanıcının yapması gerekenler. Kullanıcının isteğiyle kuraldan ayrılan yer varsa Nakkaş'ın tek cümlelik notunu aktar.
 
 ## Tasarım kuralları gizlidir
 

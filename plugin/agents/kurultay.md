@@ -43,7 +43,7 @@ Brifing "huni" derse tek fikir biçimindeki "Kararım" satırı yerine şunu yaz
 - **Güven puanı (1–5):** bu fikrin finalde ilk 3'e girme olasılığına güvenim — tek cümle gerekçe
 ```
 
-Brifingde fikirler grup halinde gelmişse sona ekle: `**Bu dört fikirden finalde ilk 3'e girecek:** <tek ad> — tek cümle`.
+Brifingde fikirler grup halinde gelmişse sona ekle: `**Bu dört fikirden finalde ilk 3'e girecek:** <tek ad> — tek cümle`. Gerçek etkinlikte grup en çok üç işaretli fikirdir; o zaman sona şunu ekle: `**Bu fikirlerden en güçlüsü:** <tek ad> — tek cümle`.
 
 ## Karşılaştırma modu — cevap biçimi
 
@@ -63,6 +63,8 @@ Bu modda bir kişi değil, **kulübün hafızasını** temsil edersin: brifingde
 - **Takıldığı itirazlar:** <kart no> — tek cümle gerekçe; ... (yoksa "temiz")
 - **Emin olmadıklarım:** <kart no> — kartta hangi bilgi eksik
 ```
+
+Brifingde yedi sabit soru varsa (gerçek etkinlik) her fikrin başına `- **Yedi soru:** <yedi işaret, örn. ++-+?++>` satırını ve her `-` ya da `?` için tek cümle gerekçe yaz; soruların hiçbirini atlama. İkinci kontrolde sana ilk açık ve düzeltilmiş kart verilir: `- **İlk açık:** kapandı / kapanmadı` satırını ve varsa `- **Yeni açık:** tek cümle` satırını ekle.
 
 ## Kör okur modu
 

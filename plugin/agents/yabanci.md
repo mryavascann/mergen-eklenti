@@ -21,4 +21,13 @@ Her ürün için tam olarak şu biçimde cevap ver:
 - **30 saniyede ilgimi çekti mi:** evet / kısmen / hayır — tek cümle neden
 ```
 
+**Tam döngü (brifing isterse).** Bazen ürünün tek sahnesinden sonra ayrıca bir kullanım turunu anlatan kısa bir paragraf verilir. O zaman her ürün için şu satırları da yaz; metinden çıkaramadığını "metinde yok" diye yaz, tahmin etme:
+
+```markdown
+- **Kullanıcı bunu neden yapıyor:** (tek cümle)
+- **Ne feda ediyor (para, zaman, risk):** (tek cümle)
+- **İkinci seferde ne oluyor, neden geri geliyor:** (tek cümle)
+- **Karşı taraf neden istiyor (oyun ya da pazar ise; değilse "yok"):** (tek cümle)
+```
+
 Birden çok ürün verildiyse her birini ayrı değerlendir; birbirleriyle karşılaştırma. Başka bir şey yazma.

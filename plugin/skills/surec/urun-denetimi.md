@@ -1,0 +1,105 @@
+# Ürün denetimi
+
+Seçilen fikir ürüne dönüşürken kullanıcının sonradan isteyeceği düzeltmeleri önceden bulmak için. `devir`, `arayuz`, `vitrin` ve `sonuc` bu dosyaya başvurur. Kayıtlar etkinlik klasöründe durur: `mergen/<kisa-ad>/kanit.md`, `denetim.md`, `dersler.md`. Bunlara kişisel not, ham sohbet, anahtar ya da hesap bilgisi yazılmaz; ürünün reposuna ve teslim paketine girmez.
+
+## 1. Özellik satırı (`kanit.md`)
+
+Her özellik için satır, iş yapılırken açılır, sonra değil. Dosya Mergen'in etkinlik klasöründe durur, ürün deposuna girmez. Geliştirici ajan satırları raporunda verir (aynı makinedeyse Mergen'in verdiği mutlak yoldaki dosyaya yazabilir); Mergen satırları `kanit.md`'ye taşır ve her kanıtı kendisi açar:
+
+`| özellik | kullanıcıya iddia | kabul testi | sürüm | demo anı | kanıt |`
+
+- **Kullanıcıya iddia:** kullanıcının ekranda göreceği davranış; README'ye girecek cümle.
+- **Kabul testi:** girdi ve beklenen sonuç. Mümkünse önce yazılır ve kırmızı görülür.
+- **Sürüm:** commit ya da derleme kimliği ve ortam (yerel, test ağı, canlı).
+- **Demo anı:** videoda ya da canlı sunumda göründüğü an; yoksa `demoda yok`.
+- **Kanıt:** test çıktısı, ekran görüntüsü, işlem kimliği; yoksa `açık`.
+
+Dosyanın başında `Güncel sürüm: <kimlik>` satırı durur. Kod değişince etkilenen satırlar yeni sürümde yeniden denenir; eski sürüme ait kanıt sayılmaz. Yerel, simülasyon ve test ağı kanıtı ortamıyla yazılır, canlı kanıt yerine geçmez.
+
+Yeniden kullanılan bir üründe `Başlangıç sürümü: <kimlik>` da yazılır. Bu dönemin katkısı başlangıç sürümüyle farktır; README ve sunum "bu yarışmada yapıldı" diye yalnız bu farkı anlatır.
+
+## 2. Kullanıcının bir sonraki itirazı
+
+Bütün liste her işte sorulmaz; dokunulan akışa uyan sorular sorulur. Her soru sağlıklı davranışı sorar: cevap "hayır" ya da "bilmiyorum" ise kabul testi ve özellik satırı olur. Kişisel tercih herkes için kusur sayılmaz; tasarım ve kapsam kararı kullanıcınındır.
+
+**Onay ve işlem**
+- Tek kullanıcı kararı tek onayla mı bitiyor? Farklı yetki ya da para hareketi aynı onaya sıkıştırılmadı mı? Cüzdanda gerçekte kaç imza çıkıyor?
+- Bekleyen kişi hangi aşamada olduğunu, ne kadar süreceğini ve bu arada ne yapabileceğini görüyor mu?
+- İlk işlem başarısız olursa, iptal edilirse ya da boş sonuç dönerse çıkış yolu var mı?
+- Hazırlıkta iptal edilen işlem gerçekten duruyor mu? Çift tıklama ve yenilemede iş bir kez mi başlıyor?
+- Kullanıcının temizlediği alan boş mu kalıyor (varsayılan değer sessizce geri dolmuyor)?
+- Gösterilen işlem maliyeti bakiyedeki öteki hareketlerden ayrı mı görünüyor?
+- Bağlantı ya da ağ hatası ekranda görünüyor mu?
+- Otomatik bir adımı kullanıcı elle düzeltebiliyor mu?
+
+**Kullanıcı ve oturum**
+- İlk kez gelen, geri dönen ve deneyimli kullanıcı kendine uygun ekranı mı görüyor? Öğretici deneyimli kullanıcıya gizleniyor mu?
+- Yenileyince ya da geri dönünce bağlantı ve seçim korunuyor mu? Açıkça çıkan kişi kendiliğinden yeniden bağlanmıyor mu?
+- Misafir ya da cüzdansız biri ürünü deneyebiliyor mu? Az kullanıcıyla (tek oyuncu, boş eşleşme) başlangıç çalışıyor mu?
+- Veri değişince hesap ve gösterge güncelleniyor mu? Okunamayan veri açık bir hata olarak mı görünüyor (yanlış bir moda düşmeden)?
+
+**Ekran**
+- Kullanıcıya gösterilmeden önce dört masaüstü genişliğinde (1280, 1440, 1920, 2560) ve telefonda (390) ekran görüntüsü alınıp bakıldı mı: taşma, çakışma, ortalama, kesik görsel?
+- Oyun, karakter ve vuruş hissi gibi görsel parçalar kodla çizilmek yerine görsel üretim aracıyla mı yapıldı? Ekran düz bir siteden ayrışıyor mu?
+- Zevk isteyen yerde kullanıcıya tek sonuç değil, ikisi de temiz iki seçenek mi geliyor?
+- Uzun ad ya da metinde ana eylem görünür ve taşmasız kalıyor mu?
+- Yan yana seçenekler (örneğin iki cüzdan) bakınca ayırt ediliyor mu?
+- Ses ve animasyon yalnız istenince mi başlıyor; göstergeler dolu mu?
+
+**Teslim**
+- Teslim adresi beklenen uygulamayı ve sürümü açıyor mu?
+- Denge ya da ayar kararı yeterli ve çeşitli örnekle mi verildi (uç değer, dağılım; uygunsa on varlık)? Birkaç benzer denemeyle karar verilmez.
+- README'deki iddia, hata ekranındaki açıklama ve gerçek ücret aynı şeyi mi söylüyor?
+- Seçilen teknolojinin kullanıcıya faydası üründe hangi anda görülüyor? O teknoloji olmasa ne bozulurdu?
+- Demo videosunun ilk ve son sahnesi, sesi ve görüntüsü gerçek mi; jüri cüzdansız tekrar oynatabiliyor mu?
+- Bugün uygulanabilen her özellik yapıldı mı? Ertelenmez. Bütçe ya da dış bağımlılık yüzünden yapılamayan, koşuluyla yol haritasına yazılır ve bitmiş gibi anlatılmaz.
+
+## 3. Bağımsız denetim (`denetim.md`)
+
+Yapan kendi işini onaylayamaz. Denetçi işi yazmamış, taze bağlamlı ayrı bir oturumdur: aynı ajan başka adla denetçi olmaz, aynı model ayrı oturumda olabilir. Gereken bakışlar:
+
+| bakış | ne zaman | denetçi ne yapar |
+|---|---|---|
+| ekran | arayüz değişince | ürünü açar; dar ve geniş ekran, uzun metin, çakışma, ana eylem |
+| ilk kullanıcı | kullanım akışı değişince | yalnız hedef ve başlangıç ekranıyla ilk işi yapmaya çalışır |
+| geri dönen | akış ya da oturum değişince | seçimi değiştirir, yeniler, kapatıp döner |
+| işlem | para, imza, zincir işlemi | aşamaları ölçer; hata, iptal, gecikme, tekrar |
+| jüri | teslimde | `vitrin` (Yabancı ve Elçi) ve teknoloji faydası sorusu |
+
+Yalnız hizalama işi yalnız ekran bakışı ister. Kapsam sonradan daraltılarak açık iş gizlenmez.
+
+- Denetçi ürünü gerçekten açar ve kendi senaryosunu çalıştırır; dosya okumak ya da derlemenin geçmesi bunun yerine geçmez. Açılamayan ya da denenemeyen bakış `denenmedi` olur, geçti sayılmaz.
+- Gizli tasarım kuralları denetçiye verilmez.
+- Ekran bakışını, ekran görüntülerini kendisi açıp bakan ve işi yazmamış bir alt ajan yapar; öbür model şart değildir.
+- Ekran bakışında Gemini hazırsa ekran görüntülerine o bakar (`${CLAUDE_PLUGIN_ROOT}/skills/surec/ikinci-model.md` bölüm 4); bulduğunu Nakkaş düzeltir, kullanıcı ancak düzeltilmiş ekranı görür.
+- Her denetim bir satırdır: `| tarih | bakış | sürüm | yapan | denetleyen | sonuç | kanıt |`. `sonuç`: `geçti`, `kusur` ya da `denenmedi`. Yapan ve denetleyen kısa takma adla yazılır (`nakkas-1`, `ekran-2`).
+- Kusur ayrı tabloda izlenir: `| kusur | bakış | bulunan sürüm | kabul testi | düzelten | tekrar eden | tekrar sürümü | durum |`. `durum`: `açık` ya da `kapandı`. Kusur ancak düzeltme ve başka bir oturumun yeni sürümde yaptığı tekrar testiyle kapanır.
+- Ödeme, gönderim, yayın ve teslim her zaman kullanıcının kararıdır. Denetim ücretli ya da sürekli çalışan iş başlatmaz.
+- Açık denetim varken iş "hazır" ilan edilmez.
+
+Açık kalanları görmek için `node "${CLAUDE_PLUGIN_ROOT}/skills/surec/denetim.mjs" mergen/<kisa-ad>` (çıkış 0 değilse, okunamayan satır dahil, iş hazır değildir; gereken her bakış güncel sürümde kanıtlı `geçti` ister, `kusur` sonucu kusur tablosunda satır ister); önceki etkinliklerin derslerini görmek için sonuna `--plan`. Betik yalnız okur, kanıtın gerçek olup olmadığını bilemez; "açık yok" bir onay değildir. Node yoksa aynı denetimi elle yap.
+
+## 4. Ders izi (`dersler.md`)
+
+Çıkan her kusur ve kullanıcının istediği her düzeltme bir ders satırı olur:
+
+`| ders | nereden | tekrar testi | durum | bulan |`
+
+- `durum`: `öğrenildi` (gözlem ve kaynağı), `uygulandı` (değişiklik ve sürüm), `doğrulandı` (bağımsız tekrar testi geçti). Bir işaret ötekinin kanıtı değildir.
+- `bulan`: `kullanıcı` (kullanıcı söyledi) ya da `mergen` (kullanıcı söylemeden denetimde bulundu). Hazırlık sonunda `sonuc` ikisini ayrı sayar. Tahmin edilen itiraz önlenmiş sayılmaz; önlendi demek için düzeltme ve bağımsız tekrar gerekir.
+- Kişisel tercih ders değildir; `durum.md`'nin `Tercihler` bölümüne yazılır.
+- Yeni projede denetim planı önce bu makinedeki öteki etkinlik klasörlerinin `dersler.md` dosyalarından başlar; uyan derslerin tekrar testi yeni üründe de çalıştırılır.
+- Aynı ders ikinci bir projede yine çıkarsa `tecrube-karti` biçiminde kart önerilir ve onaylı akışla gider.
+
+## 5. Kör sınama (isteğe bağlı)
+
+Yöntemin işe yarayıp yaramadığını ölçmek için. Eski bir ürünün, sonradan istenen düzeltmelerden önceki sürümü Git bağlantısı olmayan ayrı bir kopyada açılır. Denetçi sonraki geri bildirimi, çözümleri ve onları içeren notları görmeden kusur arar.
+
+- Cevap anahtarı (sonradan istenen düzeltmeler) denetimden önce, denetçinin tahminleri karşılaştırmadan önce tarihli dosyaya kilitlenir; sonradan değiştirilmez.
+- Kusursuz olduğu bilinen temiz örnek de verilir; yanlış alarm sayılır.
+- Tam, kısmi ve kaçan bulgu ayrı sayılır. Aynı örneğin ikinci turu öğrenmedir, başarı sayılmaz; doğrulama başka bir üründe yapılır.
+- Teslim edilmiş ürüne, asıl repoya ve GitHub'a dokunulmaz. Ücret gerektiren deney kullanıcı onayı olmadan başlamaz.
+
+## 6. İki ayrı onay
+
+Fikir seçimi onayı, ürünü teslim etme onayı değildir. Seçim `durum.md`'nin `Final fikir` bölümüne, teslim onayı `Onaylar` bölümüne ayrı ve tarihli satırla yazılır. Teslim onayı olmadan gönderim, yayın ve başvuru yapılmaz.

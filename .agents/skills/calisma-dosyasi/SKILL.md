@@ -21,7 +21,7 @@ Oturumun asıl çıktısı. Kullanıcı ve takım araştırmayı sohbetten deği
 
 ## 2. İskelet (yukarıdan aşağı)
 
-Gerçek etkinlikte güncel öneri bölümlerini `.agents/skills/fikir/arena.md` bölüm 7'ye göre güncelle: yalnız takıma sunulan kısa kartlar, Mergen'in işaretledikleri ve en sonda beğeni okumasının ayırdıkları (tek satırla) görünür. Önceki bir öneri geri çekildiyse eski puanları tarihli arşivde tut.
+Gerçek etkinlikte güncel öneri bölümlerini `.agents/skills/fikir/arena.md` bölüm 7'ye göre güncelle: sohbetteki sıralı final listesinin aynısı görünür (işaretli en çok üç fikir üstte, kapıları geçen ötekiler altta, Mergen'in sırasıyla; beğeni tahmini kartın altında not olarak); kapı denetiminin atladıkları en başta yazılır. Önceki bir öneri geri çekildiyse eski puanları tarihli arşivde tut.
 
 1. **Başlık bandı.** Üstte "Takım dosyası · etkinlik · yer"; büyük başlık; bu sürümde ne olduğunu anlatan tek paragraf; güncelleme tarihi ve sürüm; etkinlik tarihi; taranan veri (kaç proje, kaç etkinlik). Altında adım çipleri: biten adım "✓", sıradaki vurgulu.
 2. **İçindekiler.** Numaralı; geniş ekranda yanda sabit.
@@ -35,7 +35,7 @@ Gerçek etkinlikte güncel öneri bölümlerini `.agents/skills/fikir/arena.md` 
 10. **Havuzdan gelenler.** Bu oturumda kullanılan kulüp dersleri ve itirazları (özetle, kart numarasıyla).
 11. **Soru taslakları.** Kopyala düğmeli; gelen cevaplar burada.
 12. **Skor kartı.** Alan profili; iki şema, tanımları ve ağırlıklarıyla; kulüp karnesi; kalibrasyon; onay durumu; yeniden puanlama notları.
-13. **Fikir hunisi.** Gerçek etkinlikte takımın ilk gördüğü bölüm, son değerlendirmeden geçen en fazla üç aday ve bunların kanıtıdır. Eleme ve tur kayıtları iç dosyalarda tutulur. Daha önce yayımlanmış ham fikirler ayrı bir tarihli arşiv bağlantısından açılabilir. Simülasyonda her tur ayrı bölüm olarak kalır: çekilen veriler, ön filtre, puan ve aralıklar, kartlar, jüri, aileler, elenenler, katmanlar ve öneri.
+13. **Fikir hunisi.** Gerçek etkinlikte takımın ilk gördüğü bölüm, sohbetteki sıralı final listesidir: kapıları ve denetimleri geçen bütün kısa kartlar; üç sınırı yalnız işaretli önerilere uygulanır, öteki geçenler dosyadan çıkarılmaz. Eleme ve tur kayıtları iç dosyalarda tutulur. Daha önce yayımlanmış ham fikirler ayrı bir tarihli arşiv bağlantısından açılabilir. Simülasyonda her tur ayrı bölüm olarak kalır: çekilen veriler, ön filtre, puan ve aralıklar, kartlar, jüri, aileler, elenenler, katmanlar ve öneri.
 14. **Açıklama bölümleri.** Kullanıcının "anlamadım" dediği konular için "X'i anlamak".
 15. **Seçilen fikirlerin analizi** (derin analiz) ve **ikili karşılaştırma**.
 16. **Final.**

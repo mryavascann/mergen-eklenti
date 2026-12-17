@@ -40,7 +40,13 @@ Gerçek etkinlikse (simülasyon değil) `durum.md`'nin "Sonuç" bölümüne **ge
 
 Bu bölüm ölçeğin kalibrasyonudur; `outcome_submit`'in `went_well` / `went_wrong` alanlarına kısa özetini koy.
 
-## 4. Kart taslakları
+Ürün tarafını da say (`${CLAUDE_PLUGIN_ROOT}/skills/surec/urun-denetimi.md` bölüm 4): `dersler.md`'de kullanıcının söylemek zorunda kaldığı düzeltmeler ile Mergen'in kullanıcıdan önce bulduğu kusurlar ayrı sayılır ve "Sonuç" bölümüne yazılır; `doğrulandı` olmayan ders sonraki projeye açık iş olarak kalır.
+
+## 4. Yerel kapanış
+
+Havuza gönderimden ve onaydan önce, üye havuza hiçbir şey göndermese de darboğaz defterini güncelle (`${CLAUDE_PLUGIN_ROOT}/skills/surec/darbogaz.md`): `durum.md`'deki `Darboğazlar` satırları ve `sure.mjs` ölçümü yeni sütun olur; ne iyileşti, ne aynı, ne kötüleşti ve sonraki hackathon için en fazla üç değişiklik.
+
+## 5. Kart taslakları
 
 Şu kaynaklardan kart taslağı çıkar (`tecrube-karti` biçiminde):
 
@@ -54,7 +60,7 @@ Bir ders bir ajanın işini iyileştiriyorsa karta `ajan:<ad>` etiketini ekle. �
 
 Göndermeden önce her biri için `pool_search` ile tekrar kontrolü yap. Taslakları kullanıcıya göster, düzeltmelerini al.
 
-## 5. Gönder
+## 6. Gönder
 
 Kullanıcı onaylayınca:
 
@@ -63,3 +69,7 @@ Kullanıcı onaylayınca:
 3. `durum.md`'ye "Sonuç" bölümü ekle; çalışma dosyasına kısa bir "Sonuç ve dersler" bölümü ekle.
 
 Kullanıcıya özet: kaç kart karantinaya girdi, karnenin yeni en zayıf iki boyutu ne (`scorecard_get`), bir sonraki hackathonda dikkat edilecek üç şey.
+
+## Yöntem izi: kural eklemek kadar çıkarmak
+
+Gerçek etkinliğin sonunda, yöntemin ağır adımları için `durum.md`'ye tek tablo: `adım | bu etkinlikte hangi kararı değiştirdi (yoksa "hiçbirini") | yaklaşık süre`. En az üç gerçek etkinlikte hiçbir kararı değiştirmeyen ve vakit alan adım için `dev_note_add` ile "çıkarılsın" önerisi gider; kanıtı bu tablolardır. Güvenlik, gizlilik, onay ve kaynak doğrulama kuralları bu sayıma girmez: onların işi nadiren görünür. Yeni kural önerirken hangi eski kuralın yerine geçtiğini ya da neden yalnız eklenmesi gerektiğini yaz.

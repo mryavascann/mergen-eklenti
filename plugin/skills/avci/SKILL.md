@@ -12,6 +12,13 @@ argument-hint: "[platform, tarih aralığı, tema, 'sahnesiz' ya da 'geniş', is
 
 Liste yalnız hackathon tutmaz: geliştirici ve builder programları, sezonluk ödül programları, ödüllü görevler ve hibe turları da aynı listededir. Her kayıtta iki bilgi daha vardır: **tür** (`kind`: hackathon, program, bounty, grant) ve **canlı sunum şartı** (`live_pitch`: sahne, demo day ya da canlı jüri görüşmesi şartsa evet; yalnız depo, video ve form yetiyorsa hayır; bilinmiyorsa boş).
 
+**Üyeye maliyeti ve eldeki projeler.** Önerilen her etkinlikte şu satır da bulunur: `ödül ve kaç dereceye bölündüğü | rakip sayısı | üyeden beklenen etkin saat | eldeki projeyle uyum`.
+
+- **Saat:** üyenin darboğaz defterindeki benzer etkinlikten (`${CLAUDE_PLUGIN_ROOT}/skills/surec/darbogaz.md`); defter yoksa "ölçülmedi" yazılır, uydurulmaz. Öneri sırası yalnız ödüle göre kurulmaz. Üyenin aynı tarihlerde açık olan öteki etkinlikleri de yazılır; çakışma varsa hangisinden ne kadar yer alacağı söylenir, karar üyenindir.
+- **Eldeki proje:** üyenin bitmiş projeleri `~/.mergen/projeler.md`'de durur (`proje | ne yapar | platform | girdiği etkinlikler | depo`); yoksa üyeden bir kez istenir ve Mergen doldurur. Uyan proje varsa "şu eklenirse uyar" diye tek cümle yazılır. Önce etkinliğin mevcut projeye izin verip vermediği ve projenin öteki etkinlikteki kuralı (hâlâ değerlendiriliyor mu, başka yere girebilir mi) resmî sayfadan doğrulanır. Değerlendirmesi süren projenin deposuna dokunulmaz.
+
+**İçerik yarışmaları:** küçük ödüllü (yaklaşık 200–1.000 $) içerik ve X yarışmaları kullanıcı istediğinde ya da geniş taramada aranır; `kind: bounty` ve notta "içerik yarışması" yazılır. Kaynak organizatörün kendi sayfası ya da resmî sitesinden bağlanan kendi X hesabıdır (başkasının paylaşımı ve toplayıcı olmaz); resmî koşul, son tarih ve ödeme biçimi araştırma ajanına doğrulatılır. Resmî sayfası olan yarışma listeye eklenebilir; yalnız X gönderisi olan yarışma listeye girmez, kullanıcıya rapor edilir (bağlantı süzgeci değişmez). Gönderiyi kullanıcı yapar.
+
 ## Olağan av
 
 1. Havuz bağlıysa `hackathon_list` ile (`min_relevance: 0`, `limit: 20`; Tulpar'ın düşük puan verdikleri de gelsin) bilinen etkinlikleri ve `pool_search` ile kulübün hangi platform ve temalarda tecrübesi olduğunu çek (etiketlerden). Kullanıcı canlı sunum istemeyenleri ("sahnesiz") soruyorsa önce `hackathon_list` ile `no_live_pitch: true` listesini getir; bu liste hızlı kazanım puanına göre gelir (0–5: Mergen'le fikir bulup yapıp göndererek kısa sürede kazanılabilecek iş; uygunluk puanından ayrıdır, puansızlar altta). Yetmezse ava geç.

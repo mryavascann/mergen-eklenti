@@ -7,7 +7,8 @@ Her fikir önce kısa kartla yazılır. Kısa kart, Töre'nin iki şemayla puanl
 | Satır | İçerik |
 |---|---|
 | Ad ve tek cümle | Alanı bilmeyen birinin anlayacağı tek cümle. Jargon yok. |
-| Kullanıcı | Adı konmuş tek kullanıcı; kim öder. |
+| Kullanıcı | Adı konmuş tek kullanıcı; kim öder. Gerçek etkinlikte üreten, kullanan ve ödeyen ayrı yazılır, kaynağıyla (`arena.md` bölüm 5, Kullanıcı ve ödeme kanıtı). |
+| Alan dışından birine | Gerçek etkinlikte. Derdi gündelik bir benzetmeyle ve bugünkü en sıradan alternatifle (banka, nakit, elle yapılan iş) iki cümlede anlatır; "kimin acelesi var, neden şimdi" sorusunu da cevaplar. Yazılamıyorsa "yazılamadı" diye işaretlenir; tek başına elemez. Jürinin çoğu alan dışındaysa sunumda kartın ilk satırlarına çıkar. |
 | Çekirdek döngü | Kullanıcının tekrar tekrar yaptığı ana eylem: kim, ne sıklıkla, neden. |
 | Ne inşa ediyoruz | Bir iki satır: ana parçalar, neyi hazır kullanıyoruz, motor hangi içerikte çalışıyor (ekibin hazırlamadığı içerik mi, önceden tanıtılmış örnekler mi). |
 | Primitif ve "neden burada" | Yaslandığı platform yetenekleri; rakipte de var mı. |
@@ -21,7 +22,10 @@ Her fikir önce kısa kartla yazılır. Kısa kart, Töre'nin iki şemayla puanl
 | Tarama yolu ve aile | Hangi tarama yolundan geldi; aynı motoru paylaştığı fikirler. |
 | İtiraz ön filtresi | Takıldığı itirazlar ve düzeltme, ya da "temiz". |
 | Yabancı testi | Yabancı'nın anlatımı; tam / kısmen / uyuşmuyor. |
-| En yakın benzer | Yankı'nın bulduğu; kaç kez yapıldığı; görülmüşlük hükmü. |
+| En yakın benzer | Yankı'nın bulduğu; kaç kez yapıldığı; görülmüşlük hükmü. Gerçek etkinlikte her kaynak için "bakılmadı", "arandı, bulunmadı" ya da "bulundu" ayrı yazılır; bakılmayan kaynak adıyla açık kalır. |
+| En yakın güncel rakip | Gerçek etkinlikte, işaretli fikirde. Aynı etkinlikte bugün yapılan en yakın proje, durumu (geliştiriliyor / demosu açık / resmî teslim) ve somut fark (`arena.md` bölüm 3, Güncel etkinlik taraması). |
+| Ayakta kalması gereken tek sayı | Gerçek etkinlikte. Fikri taşıyan ölçü, kaynağı ve nasıl ölçüleceği; ölçülmediyse kararı değiştirecek tek gözlem. |
+| Önerilen takım | Gerçek etkinlikte. Kişi sayısı, roller ve resmî teslim tarihine yetişip yetişmediği. Takım büyüklüğü yalnız takım açıkça şart koyduysa eler. |
 | İki puan | Hackathon puanı ve Karne puanı, orta değer ve aralıkla; frenliyse belirt, jokerse bayrağını yaz (`fikir` bölüm 3, adım 7). En yüksek ve en düşük boyut için birer cümle gerekçe. |
 | Neden geride kaldı | Tam karta genişletilmediyse. |
 

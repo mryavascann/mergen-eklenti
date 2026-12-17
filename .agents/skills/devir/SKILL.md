@@ -27,14 +27,22 @@ Prompt şunları içerir:
 10. **README ve vitrin.** README ilk ekranı (vitrin planındaki son hali), "nasıl denenir" bölümü, canlı adres, demo videosu ve ekran görüntüleri teslimin parçasıdır; README kodla birlikte güncel tutulur. Kulüp bir hackathonu README yüzünden ön elemede kaybetti.
 11. **Yapma listesi.**
 12. **Ortam değişkenleri.** Anahtarlar prompt'a ve repoya yazılmaz; nereye konacakları tarif edilir.
+13. **Ürün denetimi.** `.agents/skills/surec/urun-denetimi.md` bölüm 1'deki özellik satırı biçimi ve bölüm 2'den bu ürünün akışlarına uyan sorular, kabul testi olarak prompt'a yazılır; önceki etkinliklerin dersleri de. Geliştirici satırları raporunda verir (aynı makinedeyse prompt'ta yazan mutlak yoldaki `kanit.md`'ye yazar); `kanit.md` ürün deposuna girmez, Mergen taşır ve kanıtı açar. Geliştirici kendi işini "hazır" ilan etmez: bağımsız denetim ve teslim kararı Mergen oturumunda ve kullanıcıdadır.
+
+Kalemşor'un komut aracı yoktur: önceki derslerin listesini Mergen `node ".agents/skills/surec/denetim.mjs" mergen/<kisa-ad> --plan` ile çıkarır ve Kalemşor'un brifingine koyar.
+
+Kullanıcı bu etkinlikte gerisini Mergen'in yürütmesini istediyse `.agents/skills/surec/kendi-basina.md` uygulanır.
+
+Prompt'la birlikte kurulum kiti (`kurulum.md`) ve canlı deneme kiti hazırlanır: `.agents/skills/surec/kitler.md` bölüm 1–2. Kullanıcıya kalan işler ilk gün, tek listede verilir.
 
 Kalemşor prompt'u bitirince kendine sorar: "Benim bildiğim ama yeni ajanın bilmeyeceği ne var?" Bulduklarını "Önceki araştırmadan kritik bilgiler" başlığıyla ekler. Strateji, diğer fikirlerin puanları ve sunum taktikleri gibi geliştiricinin işine yaramayacakları bilerek dışarıda bırakır ve neyi bıraktığını listeler.
 
 Anlatı işleri (pitch, sunum, video metni) Mergen oturumunda kalır; geliştirici ajan karışmaz.
 
+
 Prompt'u kendin oku; eksik ya da çelişkili yer varsa Kalemşor'a düzelttir. Sonra kullanıcıya dosya yolunu ver.
 
-**"Bitti" ölçütü.** Şu altısı sağlanmadan "devir hazır" denmez; durak mesajında her biri işaretlenir:
+**"Bitti" ölçütü.** Şu sekizi sağlanmadan "devir hazır" denmez; durak mesajında her biri işaretlenir:
 
 1. Paket tek temiz klasörde; ham veri dışarıda (yüzlerce dosya ve gigabayt değil, birkaç düzine dosya ve en çok birkaç MB).
 2. Ölçüm betiklerinin çalıştırma sırası yazılı ve gizli değer taraması yapılmış.
@@ -42,5 +50,7 @@ Prompt'u kendin oku; eksik ya da çelişkili yer varsa Kalemşor'a düzelttir. S
 4. Yeniden üretilmemiş sayılar "önce yeniden üret" diye işaretli.
 5. Söz verilen temizlik (örneğin "betikleri temizleyip koyarım") gerçekten yapılmış.
 6. Kullanıcıya klasörün tam yolu verilmiş.
+7. Kurulum kiti (`kurulum.md`) ve canlı deneme kiti hazır.
+8. Prompt'ta kabul testleri, özellik satırı biçimi ve `--plan`'dan gelen önceki dersler var.
 
 **Durakta istenecekler:** Prompt'a girecek anahtarların ve adreslerin nereden geleceği; dışarıda bırakılanlara itiraz.

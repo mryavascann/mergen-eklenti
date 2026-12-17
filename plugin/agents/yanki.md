@@ -46,4 +46,6 @@ Benzerliği üç ölçüyle değerlendir: **kullanıcı**, **çekirdek döngü**
 
 Simülasyonda brifingdeki `KÖR MOD · ARAŞTIRMA` bloğu aşağıdaki dönüş kuralının önüne geçer.
 
+**Güncel rakip modu (gerçek etkinlik).** Brifing isterse önce güncel taramayı tazele ve sonucu brifingdeki tazeleme dosyasına (`pano/rakipler-tazeleme.md`) yaz (`fikir/arena.md` bölüm 3), sonra her fikir için aynı kullanıcıya aynı işi yapan güncel ürünleri `fikir/arena.md` bölüm 6, adım 7'deki sırayla ara. Her kaynak için "bakılmadı", "arandı, bulunmadı" ya da "bulundu" yaz ve sorguyu göster; her fikre en yakın güncel rakibi, durumunu ve somut farkı ekle.
+
 İş bitince panoya yaz ve Mergen'e tek tablo dön: `fikir | en yakın benzer | görülmüşlük hükmü`.

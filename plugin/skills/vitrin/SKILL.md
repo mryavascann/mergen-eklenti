@@ -6,7 +6,7 @@ argument-hint: "<repo yolu ya da URL> [demo video linki] [canlı adres]"
 
 # /mergen:vitrin
 
-Önce oku: `${CLAUDE_PLUGIN_ROOT}/skills/surec/SKILL.md`.
+Önce oku: `${CLAUDE_PLUGIN_ROOT}/skills/surec/SKILL.md`. Teslim malzemesi parça parça değil, teslim kiti olarak hazırlanır: `${CLAUDE_PLUGIN_ROOT}/skills/surec/kitler.md` bölüm 3.
 
 Girdi: $ARGUMENTS
 
@@ -25,7 +25,7 @@ Kulüp bir hackathonu ön elemede kaybetti: jüri "ürün, siz onu anlatmadan an
 
 ## 3. Elçi (vitrin denetçisi)
 
-**Elçi**'yi (`mergen:elci`) çağır. Brifinge şunları ver: repo, README, görseller, demo videosu ve canlı adres, sunum, değer önerisi, Yabancı'nın çıktısı, teslim şartları, Şema 1 ölçütleri, havuzdan `readme`, `demo`, `pitch`, `submission` aşamasındaki ilgili dersler ve itirazlar (kendi cümlelerinle), çıktı yolu `pano/vitrin-elci.md`.
+**Elçi**'yi (`mergen:elci`) çağır. Brifinge şunları ver: repo, README, görseller, demo videosu ve canlı adres, sunum, değer önerisi, Yabancı'nın çıktısı, teslim şartları, Şema 1 ölçütleri, havuzdan `readme`, `demo`, `pitch`, `submission` aşamasındaki ilgili dersler ve itirazlar (kendi cümlelerinle), etkinlik klasörü (`mergen/<kisa-ad>/`, varsa), çıktı yolu `pano/vitrin-elci.md`.
 
 ## 3.1. Cümle–kod tablosu
 
@@ -42,6 +42,8 @@ Elçi bunları kontrol sorusu olarak sorar; kural değildir, ilk cümleyi sertle
 İsteğe bağlı: Atabey 30 saniyelik pitch açılışını üç çerçevede yazar (kazanç, kayıp, ders); birini Yabancı ya da bir persona seçer. Bu testlerin hackathon sonucuna katkısı bir etkinlikte görülmezse kaldırılır.
 
 ## 4. Sonuç
+
+`node "${CLAUDE_PLUGIN_ROOT}/skills/surec/denetim.mjs" mergen/<kisa-ad>` 0 dışında bir çıkışla bitiyorsa (açık kalan ya da okunamayan satır: kanıtsız özellik, boş özellik tablosu, geçmeyen bakış, yapan = denetleyen, eski sürüm kanıtı, tekrar testsiz kusur) karar "Teslime hazır" olamaz; açıkları düzeltme listesine koy. Teslim onayı seçim onayından ayrıdır (`urun-denetimi.md` bölüm 6).
 
 Elçi'nin raporunu oku, kritik bulguları (canlı adres çalışıyor mu, teslim şartı eksik mi) kendin doğrula ve kullanıcıya şu biçimde ver:
 

@@ -40,7 +40,7 @@ Persona kartlarının tek geçerli hali `pano/personalar.md` dosyasıdır. Kam A
 ## 2. Kurultay protokolü
 
 1. **Persona seçimi:** her fikir için üç persona kullanılır. Kam üçten fazla kart yazdıysa Mergen, kararı en çok etkileyen (baş jüri, ağırlığı yüksek oy) ve birbirinden farklı mercekleri olan üçünü seçer ve hangilerini neden seçtiğini `durum.md`'ye yazar. Bütün fikirler aynı üç personayla sorgulanır. **Kapsam:** seçilen küme her track'in ve her sıralı ödül kolunun alanını en az bir personayla kapsamalıdır. Kaynağı zayıf ama ortak düzenleyici ya da track alanının sahibi olan bir jüri üyesi için de tür personası kurulur (Kam) ve küme onu dışarıda bırakmaz; gerekirse persona sayısı dörde çıkar ve nedeni `durum.md`'ye yazılır.
-2. Mergen her persona için ayrı bir Kurultay ajanı (`kurultay`) çağırır: fikir başına üç çağrı. Üçü paralel çalışır ve **birbirinin cevabını görmez**. Bu, birinin görüşünün diğerlerini sürüklemesini önler.
+2. Mergen her persona için ayrı bir Kurultay ajanı (`kurultay`) çağırır: fikir başına üç çağrı. Üçü paralel çalışır ve **birbirinin cevabını görmez**. Bu, birinin görüşünün diğerlerini sürüklemesini önler. Gerçek etkinlikte işaretli en çok üç fikir aynı persona çağrısında birlikte verilebilir; her fikrin cevabı ayrı yazılır ve persona kendi uzmanlığı dışındaki yargıyı "çıkarım" diye işaretler. Bu durumda aşağıdaki "diğer fikirler verilmez" kuralı yalnız çağrıda olmayan fikirler içindir, seçim isteyen soru da yalnız çağrıdaki fikirler arasında sorulur. Seçilen persona sayısı kayda yazılır; dört seçildiyse dördü de çağrılır, üç cevap yetmez (`arena.md` bölüm 8).
 3. Her ajana yalnız şunlar verilir: persona kartı, fikir kartı (kısa kartın bütün satırları: tek cümle, kullanıcı, çekirdek döngü, ne inşa ediyoruz, primitif, tek sahne, demo anı, para ve yayılma, talep sinyali), hackathonun bir paragraflık özeti ve Şema 1 ölçütleri. Sohbet geçmişi, diğer fikirler ve Töre'nin puanları **verilmez**.
 4. Her persona şu biçimde cevap verir:
 
@@ -70,6 +70,18 @@ Fikri yazan Kayra'dır; fikirleri itiraz kütüphanesinden geçirme işi ondan b
 
 - **Aşama süzgeci:** fikir hunisinde yalnız `idea`, `mvp`, `team`, `other` aşamalı itirazlar ve aşaması boş olanlar uygulanır. `demo`, `pitch`, `readme`, `submission`, `judging` aşamalı itirazlar derin analizde (demo akışı, README ilk ekranı, teslim planı) ve vitrin denetiminde uygulanır.
 - Takılan fikir Kayra'ya düzeltme modunda gönderilir; somut bir tasarım değişikliğiyle düzeltilen fikir **bir kez** daha itiraz modunda kontrol ettirilir. Yine takılırsa "itirazla elendi" listesine girer.
+
+**Gerçek etkinlikte** (simülasyonun yolu yukarıdaki gibi kalır; `docs/mimari.md` §36 ve §48):
+
+- **Yedi sabit soru.** Havuzdan ve oturumdan gelen itirazlara ek olarak her kısa karta şu yedi soru sorulur; Kurultay her birine `+` (lehte), `-` (aleyhte) ya da `?` (belirsiz) ve tek cümle gerekçe yazar. Havuz itirazı yok ya da havuz bağlı değil diye sorular azaltılmaz.
+  1. Aynı iş platform olmadan (başka zincirde ya da sıradan bir sunucuyla) aynı şekilde yapılabilir mi? Platforma bağlı olmayan etkinlikte: bugünkü en güçlü hazır çözümle yapılınca ne eksik kalır?
+  2. Kullanıcı ilk gün ne kazanır?
+  3. Kullanıcı bu işi bugün hangi bedelle (para, zaman, risk) yapıyor?
+  4. Bu işi bugün yapan kullanıcı kim, nerede; kaynağı ne?
+  5. Fark hangi ölçülebilir sonuçta görünür (bugünkü çözüme ve en yakın rakibe göre)?
+  6. İddiayı çürütecek en ucuz karşı örnek ne?
+  7. Kullanıcı, mekanizma, sonuç ve ödeme birbiriyle tutarlı mı?
+- **İkinci kontrolün üç sonucu.** `-` ya da `?` alan fikir düzeltilir ve ikinci kez okunur. İkinci okur ilk okurdan ve fikri yazandan bağımsızdır (taze çağrı); ilk açığı ve düzeltilmiş kartı görür. İlk açık kapanmadıysa fikir **ayrılır**; kapandı ama düzeltilebilir yeni bir açık çıktıysa fikir geçer ve yeni açık kartın "en büyük açık" satırına yazılır; açık kalmadıysa **geçti**.
 
 ## 4. İtiraz kütüphanesine besleme
 
