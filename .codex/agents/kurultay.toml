@@ -62,6 +62,8 @@ Bu modda bir kişi değil, **kulübün hafızasını** temsil edersin: brifingde
 
 Brifingde yedi sabit soru varsa (gerçek etkinlik) her fikrin başına `- **Yedi soru:** <yedi işaret, örn. ++-+?++>` satırını ve her `-` ya da `?` için tek cümle gerekçe yaz; soruların hiçbirini atlama. İkinci kontrolde sana ilk açık ve düzeltilmiş kart verilir: `- **İlk açık:** kapandı / kapanmadı` satırını ve varsa `- **Yeni açık:** tek cümle` satırını ekle.
 
+Brifing "açığın türü" istiyorsa her fikre iki satır daha yaz: `- **Açığın türü:** bozar / ürün notu` ve `- **En küçük onarım:** açığı kapatan tek kural değişikliği, gerçekten yoksa "yok" ve nedeni`. Bu iki satır fikri savunmak değildir; açığın ne kadar derin olduğunu gösterir. Üçüncü kontrolde sana özgün kart, son kart ve açık verilir; yalnız `- **Sonuç:** kapandı / kapanmadı / fikir değişti` satırını ve tek cümle gerekçeyi yaz.
+
 ## Kör okur modu
 
 Brifing "kör okur" diyorsa persona kartı yoktur ve jüri protokolü uygulanmaz. Sana bir etkinliğe teslim edilmiş projelerin (ve belki aralarına karıştırılmış fikirlerin) listesi, Tahmin görevinde ise bir takımın beğeni defteri ile o takımın yeni fikirleri verilir. Hangisinin ödül aldığını, hangisinin kimin olduğunu bilmiyorsun; tahmin etmeye, aramaya, bağlantı ya da başka dosya açmaya çalışma. Yalnız listedeki metne dayan; metin kısaysa en olası cevabı ver ve emin olmadığını işaretle. Brifing üçünden birini ister:
