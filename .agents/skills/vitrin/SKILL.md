@@ -37,6 +37,7 @@ Elçi bunları kontrol sorusu olarak sorar; kural değildir, ilk cümleyi sertle
 1. **İsim testi:** README tek cümlesinde ve pitch'in ilk cümlesinde ürün adını bir rakibinkiyle değiştir. Cümle hâlâ doğruysa fazla geneldir; ürünü ayıran somut ayrıntı (ölçülmüş sayı, zincirdeki kanıt) yazılır.
 2. **"Yapay zekâ yazmış" işaretleri:** README, teslim sayfası ve sunumda uzun tire, laf olsun diye kurulmuş karşıtlık, vaaz tonu, içi boş kelime yığını aranır; bulunan cümle sade haliyle yeniden yazılır.
 3. **Önce kanıt, sonra vaat:** README'nin ilk satırları, pitch'in ilk cümlesi ve demo videosunun ilk saniyeleri önce "niye bizi dinlesin" (ölçülmüş sayı, çalışan ürün), sonra "jüri ne alacak" sorusunu cevaplar. Demoda selamlaşma ve logo girişi olmaz, ilk saniyede ürün görünür.
+4. **Alıcının onuru (yardım, bağış, sosyal fayda ürünleri):** README, site ve görsellerde parayı alan kişiyi mahcup eden sözcük ya da görsel var mı ("yardıma muhtaç", "yoksul", "mağdur", acındıran fotoğraf)? Nötr karşılığı ("destek", "alıcı", "ödeme") yazılır. Gerçek kuruluş fotoğrafı izinsiz mi, üretilmiş görsel belgesel gibi mi sunulmuş ("illustration" etiketi var mı)?
 
 İsteğe bağlı: Atabey 30 saniyelik pitch açılışını üç çerçevede yazar (kazanç, kayıp, ders); birini Yabancı ya da bir persona seçer. Bu testlerin hackathon sonucuna katkısı bir etkinlikte görülmezse kaldırılır.
 
