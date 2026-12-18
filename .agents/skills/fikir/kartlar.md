@@ -22,6 +22,8 @@ Her fikir önce kısa kartla yazılır. Kısa kart, Töre'nin iki şemayla puanl
 | Bonus planı | Etkinlikte bonus varsa: ürünün neresinde, nasıl gösterilir. |
 | Tema | Aynı kullanıcı sorunu, aynı primitif ya da aynı kaynaktan çıkan yön. |
 | Tarama yolu ve aile | Hangi tarama yolundan geldi; aynı motoru paylaştığı fikirler. |
+| Ürün türü | Gerçek etkinlikte. Koruma ya da sigorta aracı, yeni iş, oyun, pazar, altyapı gibi tek tür; finalde aynı türden en çok iki fikir sunulur (`arena.md` bölüm 7). |
+| Kim ister | Gerçek etkinlikte. "Bugün kimse bunu isteyerek kullanır mı, yoksa yalnız kötü günde mi lazım?" tek cümle; olaya dayanıyorsa olay ve talep sayısı (kaç kez, kaç kişi) yanında. |
 | İtiraz ön filtresi | Takıldığı itirazlar ve düzeltme, ya da "temiz". |
 | Yabancı testi | Yabancı'nın anlatımı; tam / kısmen / uyuşmuyor. |
 | En yakın benzer | Yankı'nın bulduğu; kaç kez yapıldığı; görülmüşlük hükmü. Gerçek etkinlikte her kaynak için "bakılmadı", "arandı, bulunmadı" ya da "bulundu" ayrı yazılır; bakılmayan kaynak adıyla açık kalır. |
