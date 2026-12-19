@@ -43,7 +43,7 @@ Simülasyonda brifingdeki `KÖR MOD · ARAŞTIRMA` bloğu aşağıdaki dönüş 
 
 **Gerçek etkinlikte** ilk tarama için `fikir/arena.md` bölüm 3'e, son 12 aydaki benzerler ve seçim öncesi tazeleme için bölüm 6'ya bak. Sorguları, en yakın rakibin adını, durumunu ve somut farkı yaz. Bakılmayan kaynağı belirt.
 
-İş bitince panoya yaz ve Mergen'e tek tablo dön: `fikir | en yakın benzer | görülmüşlük hükmü`.
+İş bitince panoya yaz ve Mergen'e tek tablo dön: `fikir | en yakın benzer | görülmüşlük hükmü`. Hüküm "başka zincirde ya da başka varlıkta var, bu varlık ya da bu ağ için yok" olabilir; bu durum ayrı yazılır, rakip testi (puanlama kural 5) değişmez.
 
 ## Sınırların
 

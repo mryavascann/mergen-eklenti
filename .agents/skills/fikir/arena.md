@@ -25,6 +25,7 @@ Bu dosya gerçek etkinlikte Adım 4 içindir. Simülasyonda `simulasyon` geçerl
 - Botları, iç aktarımları ve teşvikli hareketi ayır. İşleri taşınan değere göre sırala.
 - Hacim talebi kanıtlamaz. Her büyük akışta kim takılıyor, bugün nasıl çözüyor, bedeli ne?
 - Cevap organizatörün ya da kullanıcının bildiğiyle çelişiyorsa ölçümü yeniden sına.
+- **Yeni varlık × eski yapıtaşı.** En hızlı büyüyen varlık ya da kullanıcı grubu için takas, teminatlı borç, kaldıraç, likidite ve getiriyi tek tek ara. Ürünü açıp her hücreye "var", "yok" ya da "doğrulanmadı" yaz. Kelime eşleşmesi yetmez. Boş hücre ("yok") bir üretim yoludur.
 - Para dışı etkinlikte aynı soru kullanım süresi ve tekrar eden davranışla sorulur.
 
 ### Kaldıraç haritası
@@ -83,7 +84,9 @@ Tek bir yetenekle kurulan bağ yeterli olabilir. Belirli bir yeteneğin eksikli�
 2. **Önce onar, sonra ele.** Protokol `juri` bölüm 3'tedir; yalnız ürünü bozan açık onarım ister (kayıtta `acik: true`), sırayı düşüren açık karta yazılır. İyi mekanizmanın sayısı tutmuyorsa mekanizma değil sayı değiştirilir.
 3. **Yabancı.** Fikri bilmeyen okur tek cümle, tek sahne ve bir kullanım turunu okur; ne anladığını ve denemek isteyip istemediğini söyler. "İstemem" cevabı önce anlatımı düzelttirir, tek başına elemez; "denerim" cevabı da sıralama ölçütü değildir.
 4. **Benzer.** Yankı son 12 ayda aynı kullanıcıya aynı işi yapan ürünleri adıyla arar. Öne çıkan adaylar aynı derinlikte taranır ve seçimden hemen önce tazelenir (`pano/rakipler-tazeleme.md`).
+   - "Başka zincirde ya da başka varlıkta var, bu varlık ya da bu ağ için yok" durumunu "aynısı var" etiketinden ayır. Kartta `artı` say, sırayı düşürme.
 5. **Ölçüt okuması.** Bağımsız okur öne çıkanlara ölçüt başına `güçlü`, `orta`, `zayıf` ve tek cümle kanıt yazar. Toplama, öngörü diye sunma. Her öğrenme turunun sonunda varsa takımın eski güçlü projelerini yeni kartlara karıştırıp ayrı okut (`juri`, Kör kıyas). Yeni fikirlerden hiçbiri o düzeye çıkmıyorsa ortak eksiği sonraki turun brifingine tur dersi olarak yaz; `olcutler.md`'ye girmez, ne eler ne sırayı düşürür. Etkinlik türünü yalnız düzenleyicinin ölçütleri ve geçmiş kürsüsü belirler. Oyun, tüketici ya da topluluk ağırlıklıysa "oynayan kişi" okurunu ekle (ilk 30 saniyede ne hissettim, tekrar oynar mıydım, arkadaşıma gösterir miydim); finans, altyapı ya da kurumsal etkinlikte ekleme.
+   - Tur sonunda `juri`deki okur ve ortalama sıra kuralını uygula.
    - Okura etkinliğin yazılı ölçütlerini ve jürinin geçmiş kürsüsünü ayrı ayrı ver. Ayrışıyorlarsa farkı okura açıkça söyle.
 6. **Katılma eşiği.** İlk üçe girecek her fikir beş soruyu kanıtla geçer:
    - Takımın en sevdiği projelerin yanında durur mu, yoksa "fena değil" mi?

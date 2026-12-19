@@ -15,6 +15,8 @@ Kartlara sıra, ödül, takım, depo adı ve commit sayısı girmez.
 Kazanan projeler dahil her kartta "var/yok" yerine `fikir/kartlar.md` içindeki üç kanıt satırını ayrı ayrı doldur, kaynağı da adsız yaz.
 Kendi fikrimiz için de aynı alanları doldur, iç analiz belgesini kullanma. Sonuç yön göstergesidir. Öngörü diye sunma. Derin analizdeki kürsü kıyası `puanlama` bölüm 10'a bağlıdır; bu kural onu değiştirmez.
 
+Tur sonundaki bu kıyasta en az üç bağımsız okura aynı kartları farklı dizilimlerle ver. Her okur diğerlerinin sonuçlarını görmeden bütün kartları sıralar. Her kartın ortalama sırasını kullan.
+
 ## 1. Persona kartı
 
 Kam, her karar verici için bir kart yazar. Gerçek kişi bilinmiyorsa karar verenlerin türünden kart yazılır ve "tür personası" diye işaretlenir.
