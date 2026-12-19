@@ -6,9 +6,13 @@ user-invocable: false
 
 # Jüri simülasyonu
 
-Kulübün en büyük sorunu: yapay zeka 50 fikir veriyor, ekip "jüri bunu der" diyerek çoğunu eliyor. Jüri simülasyonu bu elemeyi kullanıcıya gelmeden önce, gerçek jüri bilgisine dayanarak yapar.
+Gerçek etkinlikte jüri provası yalnız kullanıcı isterse yapılır. Bağımsız itiraz okuması bölüm 3'tedir.
 
-Temel ilke: **fikri üreten onu değerlendirmez.** Ajanlar kendi işlerini değerlendirirken iyimserdir; ayrı ve sert bir değerlendirici kurmak, üreticiye öz eleştiri öğretmekten çok daha güvenilirdir.
+**Fikri üreten onu değerlendirmez.** Kendi işine iyimser bakar. Değerlendirmeyi bağımsız bir okur yapar.
+
+**Kör kıyas.** Gerçek etkinlikte fikir turunun sonundaki okumada (`fikir/arena.md` bölüm 6) bütün kartları adsız, etiketsiz ve aynı alanlarla yaz.
+Kartlara sıra, ödül, takım, depo adı ve commit sayısı girmez.
+Kendi fikrimiz için de aynı alanları doldur, iç analiz belgesini kullanma. Sonuç yön göstergesidir. Öngörü diye sunma. Derin analizdeki kürsü kıyası `puanlama` bölüm 10'a bağlıdır; bu kural onu değiştirmez.
 
 ## 1. Persona kartı
 
@@ -41,7 +45,7 @@ Persona kartlarının tek geçerli hali `pano/personalar.md` dosyasıdır. Kam A
 ## 2. Kurultay protokolü
 
 1. **Persona seçimi:** her fikir için üç persona kullanılır. Kam üçten fazla kart yazdıysa Mergen, kararı en çok etkileyen (baş jüri, ağırlığı yüksek oy) ve birbirinden farklı mercekleri olan üçünü seçer ve hangilerini neden seçtiğini `durum.md`'ye yazar. Bütün fikirler aynı üç personayla sorgulanır. **Kapsam:** seçilen küme her track'in ve her sıralı ödül kolunun alanını en az bir personayla kapsamalıdır. Kaynağı zayıf ama ortak düzenleyici ya da track alanının sahibi olan bir jüri üyesi için de tür personası kurulur (Kam) ve küme onu dışarıda bırakmaz; gerekirse persona sayısı dörde çıkar ve nedeni `durum.md`'ye yazılır.
-2. Mergen her persona için ayrı bir Kurultay ajanı (`mergen:kurultay`) çağırır: fikir başına üç çağrı. Üçü paralel çalışır ve **birbirinin cevabını görmez**. Bu, birinin görüşünün diğerlerini sürüklemesini önler. Gerçek etkinlikte işaretli en çok üç fikir aynı persona çağrısında birlikte verilebilir; her fikrin cevabı ayrı yazılır ve persona kendi uzmanlığı dışındaki yargıyı "çıkarım" diye işaretler. Bu durumda aşağıdaki "diğer fikirler verilmez" kuralı yalnız çağrıda olmayan fikirler içindir, seçim isteyen soru da yalnız çağrıdaki fikirler arasında sorulur. Seçilen persona sayısı kayda yazılır; dört seçildiyse dördü de çağrılır, üç cevap yetmez (`arena.md` bölüm 8).
+2. Mergen her persona için ayrı bir Kurultay ajanı (`mergen:kurultay`) çağırır: fikir başına üç çağrı. Üçü paralel çalışır ve **birbirinin cevabını görmez**. Bu, birinin görüşünün diğerlerini sürüklemesini önler. Gerçek etkinlikte işaretli en çok üç fikir aynı persona çağrısında birlikte verilebilir; her fikrin cevabı ayrı yazılır ve persona kendi uzmanlığı dışındaki yargıyı "çıkarım" diye işaretler. Bu durumda aşağıdaki "diğer fikirler verilmez" kuralı yalnız çağrıda olmayan fikirler içindir, seçim isteyen soru da yalnız çağrıdaki fikirler arasında sorulur. Dört persona seçildiyse dördü de çağrılır.
 3. Her ajana yalnız şunlar verilir: persona kartı, fikir kartı (kısa kartın bütün satırları: tek cümle, kullanıcı, çekirdek döngü, ne inşa ediyoruz, primitif, tek sahne, demo anı, para ve yayılma, talep sinyali), hackathonun bir paragraflık özeti ve Şema 1 ölçütleri. Sohbet geçmişi, diğer fikirler ve Töre'nin puanları **verilmez**.
 4. Her persona şu biçimde cevap verir:
 
@@ -67,24 +71,24 @@ Persona kartlarının tek geçerli hali `pano/personalar.md` dosyasıdır. Kam A
 
 ## 3. İtiraz ön filtresi
 
-Fikri yazan Kayra'dır; fikirleri itiraz kütüphanesinden geçirme işi ondan bağımsız bir ajana verilir: Kurultay **itiraz modunda** çağrılır. Brifinge yalnız şunlar girer: geçerli itirazların listesi (kart numarası, başlık, test sorusu, aşama) ve fikirlerin kısa kartları. Kurultay her fikir için takıldığı itirazları tek cümle gerekçeyle **cevabında** döner; Kurultay'ın aracı yalnız Read'dir, dosya yazamaz. Sonucu Mergen `pano/` altına yazar (brifinge çıktı yolu verilmez).
+**Simülasyonda** Kayra'dan bağımsız Kurultay'ı itiraz modunda çağır. Yalnız kısa kartları ve geçerli itirazları (kart no, başlık, test sorusu, aşama) ver. Kurultay yalnız okur, her fikrin takıldığı itirazları birer cümle gerekçeyle döner. Çıktı yolu verme, sonucu `pano/` altına sen yaz.
 
 - **Aşama süzgeci:** fikir hunisinde yalnız `idea`, `mvp`, `team`, `other` aşamalı itirazlar ve aşaması boş olanlar uygulanır. `demo`, `pitch`, `readme`, `submission`, `judging` aşamalı itirazlar derin analizde (demo akışı, README ilk ekranı, teslim planı) ve vitrin denetiminde uygulanır.
-- Takılan fikir Kayra'ya düzeltme modunda gönderilir; somut bir tasarım değişikliğiyle düzeltilen fikir **bir kez** daha itiraz modunda kontrol ettirilir. Yine takılırsa "itirazla elendi" listesine girer.
+- Kayra takılan fikri düzeltme modunda onarır. Somut tasarım değişikliğini itiraz modunda bir kez daha denetlet. Yine takılırsa "itirazla elendi" listesine al.
 
-**Gerçek etkinlikte** (simülasyonun yolu yukarıdaki gibi kalır; `docs/mimari.md` §36 ve §48):
+**Gerçek etkinlikte** fikri yazmamış taze okur her fikirde en önemli açığı, ürüne etkisini ve en küçük onarımı yazar. Süre itiraz değildir.
 
-- **Yedi sabit soru.** Havuzdan ve oturumdan gelen itirazlara ek olarak her kısa karta şu yedi soru sorulur; Kurultay her birine `+` (lehte), `-` (aleyhte) ya da `?` (belirsiz) ve tek cümle gerekçe yazar. Havuz itirazı yok ya da havuz bağlı değil diye sorular azaltılmaz.
-  1. Aynı iş platform olmadan (başka zincirde ya da sıradan bir sunucuyla) aynı şekilde yapılabilir mi? Başka zincir, kullanılan yeteneği en iyi sunandır (gizlilik işinde gizlilik zincirleri). Platforma bağlı olmayan etkinlikte: bugünkü en güçlü hazır çözümle yapılınca ne eksik kalır?
-  2. Kullanıcı ilk gün, kalabalık toplanmadan, ne kazanır? Aynı anda çok kişi gerekiyorsa tek gelen ne yapar?
-  3. Kullanıcı bu işi bugün hangi bedelle (para, zaman, risk) yapıyor?
-  4. Bu işi bugün yapan kullanıcı kim, nerede; kaynağı ne?
-  5. Fark hangi ölçülebilir sonuçta görünür (bugünkü çözüme ve en yakın rakibe göre)?
-  6. İddiayı çürütecek en ucuz karşı örnek ne?
-  7. Kullanıcı, mekanizma, sonuç ve ödeme birbiriyle tutarlı mı?
-- **Süre itiraz değildir.** "Bu sürede yetişmez", "kapsam ağır", "yarım kalır" ne itirazda ne jüri sorgusunda yazılır; okur fikrin MVP'sini çalışıyor kabul eder. Doğrulanmamış teknik parça ayrı bir itirazdır (`fikir/arena.md` bölüm 4).
-- **Açığın türü ve onarımı.** Açık bulmak fikri ayırt etmez: sert okur her fikirde açık bulur (`docs/mimari.md` §55). Okur her fikrin en büyük açığına iki satır ekler. `Açığın türü`: `bozar` (oynayan ya da kullanan kişinin işi yürümüyor, etkinlik kuralı çiğneniyor ya da taşıyıcı iddia yanlış) ya da `ürün notu` (ekonomi ayrıntısı, talep kanıtı, gelir, bot, aynı işin başka yerde de kurulabilmesi). `En küçük onarım`: açığı kapatan tek kural değişikliği; gerçekten yoksa "yok" ve nedeni. Ürün notu fikri ayırmaz, kartın "en büyük açık" satırına yazılır; tek istisnası takımın şart koştuğu ölçüdür (o ölçü kapı 2'de tek değişiklikle onarılır, `fikir/arena.md` bölüm 5).
-- **Önce onar, sonra karar ver.** `-` ya da `?` alan fikir düzeltilir ve ikinci kez okunur; `bozar` türündeki açık kuralla kapatılır, ürün notu kartta açıkça yazılınca kapanmış sayılır. İkinci okur ilk okurdan ve fikri yazandan bağımsızdır (taze çağrı); ilk açığı ve düzeltilmiş kartı görür. Üç sonuç: `kapandı` ve `yeni açık` (kalan ya da yeni açık yalnız ürün notu; kartın "en büyük açık" satırına yazılır) fikri **geçirir**; `kapanmadı` ilk ya da yeni bir `bozar` açığın durduğunu söyler. Bu durumda fikir hemen ayrılmaz: ilk düzelteni görmemiş taze bir çağrı (varsa başka model) yalnız açığı alır, "bunu kaldıran en küçük kural ne?" sorusuna cevap verir, kart ikinci kez onarılır. Üçüncü okur (yine bağımsız, taze çağrı) özgün kartı, son kartı ve açığı görür; sonucu `kapandı` (geçti), `kapanmadı` ya da `fikir değişti` (onarım başka bir fikir doğurmuş). Son ikisinde fikir **ayrılır**; değişen sürüm iyi görünüyorsa yeni numarayla yeni fikir olur. Fikir başına onarım hakkı ikidir. Okurun "düzeltilebilir" dediği açık, onarım denenmeden ayırma nedeni olamaz.
+1. Platform olmadan, en güçlü rakip zincirde veya sıradan bir sunucuda ne kaybolur? Açık konuda bugünkü en iyi çözümde ne eksik?
+2. Kalabalık yokken tek kullanıcı ilk gün ne kazanır?
+3. Bugünkü işin para, zaman veya risk olarak bedeli ne?
+4. Bu işi bugün kim, nerede yapıyor? Kaynağı ne?
+5. Bugünkü çözüme ve en yakın rakibe göre hangi sonuç ölçülebilir biçimde değişir?
+6. İddiayı çürütecek en ucuz karşı örnek ne?
+7. Kullanıcı, mekanizma, sonuç ve ödeme tutarlı mı?
+
+**Ne ayırır, ne sırayı düşürür.** Yalnız ürünün ana vaadini, etkinlik kuralını ya da takımın şartını bozan açık fikri ayırabilir, o da onarım denendikten sonra. Talep kanıtı, gelir, ekonomi ayrıntısı ve "başka yerde de kurulur" fikri ayırmaz (`docs/mimari.md` §55): kartın en büyük açığına yazılır. Resmî ölçüt bunu ağırlıkla soruyorsa, örneğin pazar uyumu, fikrin sırası düşer ve listede açıkça söylenir.
+
+Ürünü bozan açığı onar. Her okur yazardan ve diğer okurlardan bağımsızdır. İkinci okur ilk açığı ve düzeltilmiş kartı inceler. Kapandıysa geçer. Yalnız kapanmadıysa başka bir taze çağrı ikinci çözümü dener. Bağımsız üçüncü okur özgün kartı, son kartı ve açığı karşılaştırır. Açık kapandıysa geçer, kapanmadıysa ya da fikir başka bir fikre dönüştüyse ayrılır.
 
 ## 4. İtiraz kütüphanesine besleme
 

@@ -33,7 +33,7 @@ Demo videosunun seslendirme metni, teslim açıklaması ve README ilk ekranı ki
 
 ## 3.2. Açılış cümlesi testleri
 
-Elçi bunları kontrol sorusu olarak sorar; kural değildir, ilk cümleyi sertleştirir. Yabancı kıyası, README ilk ekranı ve tek cümle denetimi zaten yapılır, burada tekrarlanmaz. Kaynak: avenoxai/hook-kutuphanesi (`kontrol/puanlama.md`, `hooklar/kisa-video.md`), CC BY 4.0; fikirler kendi cümlelerimizle yazıldı, kaynağın sayı iddiaları (ajans beyanı, doğrulanmamış) alınmadı.
+Elçi bunları kontrol sorusu olarak kullanır. Yabancı kıyasını, README ilk ekranı ve tek cümle denetimini tekrarlamaz. Kaynak: avenoxai/hook-kutuphanesi (`kontrol/puanlama.md`, `hooklar/kisa-video.md`), CC BY 4.0; fikirler kendi cümlelerimizle yazıldı, kaynağın sayı iddiaları (ajans beyanı, doğrulanmamış) alınmadı.
 
 1. **İsim testi:** README tek cümlesinde ve pitch'in ilk cümlesinde ürün adını bir rakibinkiyle değiştir. Cümle hâlâ doğruysa fazla geneldir; ürünü ayıran somut ayrıntı (ölçülmüş sayı, zincirdeki kanıt) yazılır.
 2. **"Yapay zekâ yazmış" işaretleri:** README, teslim sayfası ve sunumda uzun tire, laf olsun diye kurulmuş karşıtlık, vaaz tonu, içi boş kelime yığını aranır; bulunan cümle sade haliyle yeniden yazılır.

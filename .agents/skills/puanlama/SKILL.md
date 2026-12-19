@@ -156,8 +156,8 @@ Dil modelleri "A mı B mi" sorusunda mutlak puandan çok daha tutarlıdır. Deri
 - Her değişiklik `puanlar.md`'ye ve dosyaya not olarak yazılır: `tarih | fikir | şema | boyut | eski → yeni | neden`.
 - Kullanıcının itirazı tek başına puan yükseltme sebebi değildir. Haklıysa değiştir ve aynı ölçüyü herkese uygula; haksızsa kanıtıyla savun.
 - **Gerçek etkinlik kalibrasyonu.** Gerçek (simülasyon olmayan) etkinlikte üç kural, tek mekanizma:
-  - Seçilen fikre dair yeni ölçüm ya da kanıt geldiğinde (teşhisten sonra yapılan ölçüm, çalışan sürüm, dış kullanıcı sinyali) fikir bu bölümün kurallarıyla yeniden puanlanır; kanıt puana yansımadan eski tahmin geçerli sayılmaz.
-  - Teslimden önce tarihli bir derece aralığı (örnek: "ilk 10 ile ilk 3 arası") `puanlar.md`'ye yazılır. Sonradan değiştirilmez; yeni bilgi gelirse altına tarihli yeni satır eklenir.
+  - Puanlama istendiyse: seçilen fikre dair yeni ölçüm ya da kanıt geldiğinde (teşhisten sonra yapılan ölçüm, çalışan sürüm, dış kullanıcı sinyali) fikir bu bölümün kurallarıyla yeniden puanlanır; kanıt puana yansımadan eski tahmin geçerli sayılmaz.
+  - Teslimden önce tarihli bir derece aralığı (örnek: "ilk 10 ile ilk 3 arası") `puanlar.md`'ye yazılır (puanlama yapılmadıysa derin analizin sonunda, gerekçesiyle). Sonradan değiştirilmez; yeni bilgi gelirse altına tarihli yeni satır eklenir.
   - Sonuç gelince `sonuc` bölüm 3, her gerçek etkinlik için tahmini, gerçek sonucu ve sapmanın yönünü (iyimser, kötümser, tuttu) "gerçek etkinlik kalibrasyonu" kaydına bir satır olarak ekler.
   - **Ölçek bu kayıtla değişmez**, en az beş gerçek etkinlik kayda girip sapma aynı yönde tekrarlanana kadar; yöntemleri farklı iki gözlem eğilim sayılmaz. O zaman bile değişiklik sınama kapısıyla geçmiş simülasyonlarda denenir. Tek etkinliğe bakıp ölçek ya da ton değiştirilmez.
 

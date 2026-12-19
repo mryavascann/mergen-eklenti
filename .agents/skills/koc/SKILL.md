@@ -1,13 +1,13 @@
 ---
 name: koc
-description: "Sunumu yapacak kişiyi etkinliğe hazırlar (Adım 7). Atabey seçilen fikir için çalışma kartı yazar (klasik hackathon soruları, platform primitifleri, \"kafana kazı\" kartları, zor sorular, pitch, sunum iskeleti); ardından Mergen kullanıcıyı jüri personalarının ağzından test eder. Final fikir seçildikten sonra ya da kullanıcı sunuma çalışmak, pitch'i prova etmek, \"beni test et\" demek istediğinde kendiliğinden kullan."
+description: "Atabey final fikrin çalışma kartını hazırlar. Kullanıcı sunuma çalışmak, pitch'i prova etmek veya kendini sınamak istediğinde kullan."
 ---
 
 # Sunum koçluğu
 
 Önce oku: `.agents/skills/surec/SKILL.md`.
 
-Mod: kullanıcının mesajı (boşsa: kart yoksa önce kart, varsa test).
+Mod: kullanıcının mesajı. Simülasyonda boşsa kart yoksa önce kart, varsa test. Gerçek etkinlikte testi yalnız kullanıcı isterse başlat.
 
 Gerçek etkinlikte her aşamanın `durum.md` kaydındaki değerlendirme biçimini kullan. Kayıt eksikse `.agents/skills/fikir/arena.md` bölüm 2'yi uygula. Prova soruları ekibin hazırlığı içindir.
 
@@ -15,7 +15,7 @@ Gerçek etkinlikte her aşamanın `durum.md` kaydındaki değerlendirme biçimin
 
 `durum.md`'de final fikir yoksa dur ve derin analizi (`derin` skill'i) öner.
 
-Atabey'i (`atabey`) çağır. Brifinge şunları ver: final fikir kartı, Adım 5–6 çıktıları (demo akışı, pitch, zor sorular — yeniden üretilmez, son hali kullanılır), iki şemadaki son durum, primitif tablosu, organizatör ve karar veren vurguları, talep sinyalleri, `pano/personalar.md`, havuzdan ilgili jüri notları ve dersler (kendi cümlelerinle), takımın iyi bildiği platformlar (`durum.md`), çıktı yolu `mergen/<kisa-ad>/calisma-karti.html`.
+Atabey'i (`atabey`) çağır. Brifinge şunları ver: final fikir kartı, Adım 5–6 çıktıları (demo akışı, pitch, zor sorular — yeniden üretilmez, son hali kullanılır), varsa iki şemadaki son durum, primitif tablosu, organizatör ve karar veren vurguları, talep sinyalleri, `pano/personalar.md`, havuzdan ilgili jüri notları ve dersler (kendi cümlelerinle), takımın iyi bildiği platformlar (`durum.md`), çıktı yolu `mergen/<kisa-ad>/calisma-karti.html`.
 
 Kart iki katmanlıdır ve iki çıktı verir:
 
@@ -35,13 +35,13 @@ Atabey'in kartı şunları içerir:
 6. Tarif defterinden neler kullanılıyor; geçmiş kazananlara göre artı ve eksiler.
 
 **B. Yedi soru**
-1. Şema 1'in her ölçütü: karar verenlere nasıl anlatılır ve 5 üzerinden kaç alınır.
+1. Etkinliğin her ölçütü karar verenlere nasıl anlatılır? Simülasyonda veya istenirse Şema 1 puanını da yaz.
 2. Organizatörün ve karar verenlerin vurgularından hangilerine dokunuyor, hangilerine dokunmuyor.
 3. "Kafana kazı" kartları: platform hakkında ezbere bilinmesi gereken genel kültür; kullanılan primitifler.
 4. Problem, çözüm ve kullanılan tarifler.
 5. Adım 3'teki şikâyet ve talep sinyallerinden hangisine dokunuyor; dokunmuyorsa dürüstçe.
-6. İki şemada son durum.
-7. Şemaların dışında, her şeyi göz önüne alarak 5 üzerinden genel puan ve kazanma ihtimali: taban oran (ödül sayısı / beklenen proje sayısı), iyi uygulanırsa, demo aksarsa. Kişisel tahmin olduğu belirtilir. İhtimali en çok artıracak üç şey.
+6. Puanlama yapıldıysa iki şemada son durum.
+7. Simülasyonda veya kullanıcı isterse 5 üzerinden genel puan ve kazanma ihtimali: taban oran (ödül sayısı / beklenen proje sayısı), iyi uygulanırsa, demo aksarsa. Kişisel tahmin olduğu belirtilir. İhtimali en çok artıracak üç şey.
 
 **C. Ekler:** platforma özgü kavramlar için günlük hayattan benzetmeler ve takımın bildiği bir platformla karşılaştırma; sunum iskeleti (slayt sırası ya da video sahneleri, sürelerle); 30 saniyelik pitch; zor soru-cevap listesi; test için soru bankası (en az 20 soru, persona ve konuya göre etiketli).
 
@@ -49,7 +49,7 @@ Kartı oku, eksik bölüm varsa Atabey'e tamamlat. Sonra sen yayınla: çalışm
 
 **Durakta istenecekler:** Anlaşılmayan kartlar; düşük bulunan puanlar için tasarım önerileri; teste ve geliştirici prompt'una (`devir` skill'i) geçiş.
 
-Bir puan düşük çıkarsa ve kullanıcı bir tasarım değişikliği önerirse: değerlendir, işe yarıyorsa uygula, "önce → şimdi" tablosuyla Töre'ye yeniden puanlat.
+Düşük puana karşı önerilen tasarım değişikliği işe yarıyorsa uygula. Simülasyonda veya kullanıcı isterse "önce → şimdi" tablosuyla Töre'ye yeniden puanlat.
 
 ## Test
 

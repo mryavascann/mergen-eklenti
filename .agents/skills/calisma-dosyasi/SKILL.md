@@ -9,9 +9,8 @@ Oturumun asıl çıktısı. Kullanıcı ve takım araştırmayı sohbetten deği
 
 ## 1. Biçim
 
-- Tek bir HTML sayfası. Yerel kaynağı `mergen/<kisa-ad>/dosya.html`.
-- Sayfa yayınlama aracın varsa yayınla ve **her adımda aynı adresi** güncelle; adresi `durum.md`'ye yaz. Yoksa yerel dosyayı tut ve kullanıcıya yolunu söyle.
-- Adı: "<Etkinlik kısa adı> Dosyası".
+- "<Etkinlik kısa adı> Dosyası" tek HTML sayfasıdır (`mergen/<kisa-ad>/dosya.html`).
+- Herkese açık yayında `surec` bölüm 5'teki dış eylem kuralını uygula; yalnız kullanıcıya açık özel sayfa onay istemez. Aynı adresi kullan ve `durum.md`'ye yaz. Araç veya onay yoksa yerel dosyanın yolunu ver.
 - Adım 1'in sonunda açılır. Çalışma kartı (`$koc`) ayrı bir sayfadır.
 - Telefonda okunabilir, açık ve koyu temada düzgün. Yayınladıktan sonra sayfayı açıp gözünle kontrol et; edemediysen söyle.
 - Sayfa yalnız kullanıcıya açıksa takımın görebilmesi için ne yapması gerektiğini söyle.
@@ -21,7 +20,7 @@ Oturumun asıl çıktısı. Kullanıcı ve takım araştırmayı sohbetten deği
 
 ## 2. İskelet (yukarıdan aşağı)
 
-Gerçek etkinlikte güncel öneri bölümlerini `.agents/skills/fikir/arena.md` bölüm 7'ye göre güncelle: sohbetteki sıralı final listesinin aynısı görünür (işaretli en çok üç fikir üstte, kapıları geçen ötekiler altta, Mergen'in sırasıyla; beğeni tahmini kartın altında not olarak); kapı denetiminin atladıkları en başta yazılır. Önceki bir öneri geri çekildiyse eski puanları tarihli arşivde tut.
+Gerçek etkinlikte sohbetteki sıralı listeyi `.agents/skills/fikir/arena.md` bölüm 7'ye göre aynen göster. Bölüm 6'da atlananları başa yaz. Beğeni tahminini yalnız kullanıcı isterse ekle. Geri çekilen önerinin eski puanlarını tarihli arşivde tut.
 
 1. **Başlık bandı.** Üstte "Takım dosyası · etkinlik · yer"; büyük başlık; bu sürümde ne olduğunu anlatan tek paragraf; güncelleme tarihi ve sürüm; etkinlik tarihi; taranan veri (kaç proje, kaç etkinlik). Altında adım çipleri: biten adım "✓", sıradaki vurgulu.
 2. **İçindekiler.** Numaralı; geniş ekranda yanda sabit.
@@ -31,13 +30,13 @@ Gerçek etkinlikte güncel öneri bölümlerini `.agents/skills/fikir/arena.md` 
 6. **Primitifler** (Adım 1). Primitif tablosu, gerçekte ne çalışıyor, iddia doğrulama, tasarım kısıtları, organizatör sinyali, dürüst konumlama.
 7. **Geçmiş projeler** (Adım 2). Etkinlikler, kazananlar, kalıplar, paternler, boşluk haritası, "karar verenler bunu gördü" listesi.
 8. **Vaka analizleri ve tarif defteri.** Birincinin tam vakası; diğer kazananlar açılır-kapanır kartlarda.
-9. **Talep sinyali** (Adım 3). Platformun fotoğrafı büyük sayılarla; boşluklar; başka yerde tutmuş ürünler; şikâyetler; tarihsel cephane; düzenleme notu.
+9. **Talep sinyali** (Adım 3). Gerçek etkinlikte ilk sorunun cevabı (`arena.md` bölüm 3), simülasyonda platformun kullanım sayıları; boşluklar; başka yerde tutmuş ürünler; şikâyetler; tarihsel cephane; düzenleme notu.
 10. **Havuzdan gelenler.** Bu oturumda kullanılan kulüp dersleri ve itirazları (özetle, kart numarasıyla).
 11. **Soru taslakları.** Kopyala düğmeli; gelen cevaplar burada.
-12. **Skor kartı.** Alan profili; iki şema, tanımları ve ağırlıklarıyla; kulüp karnesi; kalibrasyon; onay durumu; yeniden puanlama notları.
-13. **Fikir hunisi.** Gerçek etkinlikte takımın ilk gördüğü bölüm, sohbetteki sıralı final listesidir: kapıları ve denetimleri geçen bütün kısa kartlar; üç sınırı yalnız işaretli önerilere uygulanır, öteki geçenler dosyadan çıkarılmaz. Eleme ve tur kayıtları iç dosyalarda tutulur. Daha önce yayımlanmış ham fikirler ayrı bir tarihli arşiv bağlantısından açılabilir. Simülasyonda her tur ayrı bölüm olarak kalır: çekilen veriler, ön filtre, puan ve aralıklar, kartlar, jüri, aileler, elenenler, katmanlar ve öneri.
+12. **Ölçütler.** Gerçek etkinlikte `pano/olcutler.md`. Simülasyonda veya kullanıcı isterse skor kartı, alan profili, iki şema ve ağırlıkları, karne, kalibrasyon, onay ve yeniden puanlama notları.
+13. **Fikir hunisi.** Gerçek etkinlikte takım önce sıralı listeyi görür. Tur kayıtları iç dosyalarda kalır (`arena.md` bölüm 8). Eski ham fikirler tarihli arşivden açılabilir. Simülasyonda her tur ayrı bölüm olarak kalır: çekilen veriler, ön filtre, puan ve aralıklar, kartlar, jüri, aileler, elenenler, katmanlar ve öneri.
 14. **Açıklama bölümleri.** Kullanıcının "anlamadım" dediği konular için "X'i anlamak".
-15. **Seçilen fikirlerin analizi** (derin analiz) ve **ikili karşılaştırma**.
+15. **Seçilen fikirlerin analizi** ve simülasyonda veya kullanıcı isterse ikili karşılaştırma.
 16. **Final.**
 17. **Etkinlik öncesi yapılacaklar ve testler.**
 18. **Erişilemeyenler ve doğrulanamayanlar.**
@@ -50,4 +49,4 @@ Gerçek etkinlikte güncel öneri bölümlerini `.agents/skills/fikir/arena.md` 
 - Her bölümün başında hangi adımda üretildiği yazar.
 - Her iddianın yanında kaynak linki ya da etiket vardır.
 - Durum ve sinyal gücü küçük renkli etiketlerle: güçlü / orta / zayıf, çalışıyor / test gerekli / sorunlu, boş / kalabalık / kaçın, belirsiz puan.
-- Her adımın sonundaki karar kutusu durak mesajıyla eşleşir. Gerçek fikir aramasında iç turlar aynı adımın parçalarıdır. Yalnız kapanışta veya bir karar gerçekten takıma ait olduğunda bu kutuyu göster.
+- Karar kutusu durak mesajıyla eşleşir. Gerçek etkinlikte yalnız kapanışta veya takımın kararı gerektiğinde görünür.

@@ -17,11 +17,10 @@ Codex çağrısında web yalnız `arastirma` rolünde açıktır; o rolde disk a
 
 ## 3. Üç modelli fikir turu (gerçek etkinlik)
 
-1. **Ayrı üretim.** Hazır olan her model (Claude'daki Kayra, Codex, Gemini) aynı brifingle, birbirinden habersiz üretir.
-2. **Biri takımı tanımadan üretir.** Üreticilerden birine (her etkinlikte sırayla değişir) beğeni defteri verilmez; yalnız etkinlik, harita ve takımın şartları verilir. Takımı tanıyan üretici isabet, tanımayan sürpriz getirir; hep aynı yöne sıkışmayı bu önler.
-3. **Kör birleştirme.** Fikirler tek numara dizisinde karıştırılır, aynı fikir teke iner. Hangi fikrin kimden geldiği yalnız `pano/model-izi.md`'de ve kapı kaydının `model` alanında durur; Kurultay, Töre, Yabancı ve kullanıcı görmez, işaretlemeyi sen de o dosyaya bakmadan yap.
-4. **Çapraz itiraz.** Bir modelin fikrini ilk itirazda başka bir model okur; ikinci kontrolü ilk okuyandan ayrı bir oturum yapar. Okurlar ayrışırsa çoğunluğa değil, açılabilen kanıta bak.
-5. **Seçim takımındır.** Model oylaması ya da en yüksek puan fikri seçmez; Mergen gerekçeli sıralı final listesini getirir (`fikir/arena.md` bölüm 7), takım tepki verir. Takım tepki verince her satır tamamlanır: `fikir | model | defteri gördü mü | takıldığı kapı | tepki`; sorarsa kimden geldiği söylenir.
+1. **Üretim.** `fikir/arena.md` bölüm 4'ü uygula. Beğeni defterini görmeyen üreticiyi etkinlikten etkinliğe değiştir.
+2. **Kör birleştirme.** Fikirleri karıştırıp tek dizide numarala, tekrarları birleştir. Model adını yalnız `pano/model-izi.md` dosyasında tut. Okurlara verme, işaretlerken bu dosyaya bakma.
+3. **Çapraz itiraz.** Varsa başka model okusun. Onarım ve bağımsız okumalar için `juri` bölüm 3'ü uygula. Görüşler ayrışırsa kanıta bak.
+4. **Seçim.** Sunumdan sonra (`fikir/arena.md` bölüm 7) iz dosyasını tamamla. Her satırda fikir, model, defteri görüp görmediği, takıldığı kapı ve takımın tepkisi yer alır. Modeli sorulursa söyle.
 
 ## 4. Kim neyi yapar
 
@@ -29,12 +28,12 @@ Başlangıç dağılımı budur; değiştiren şey modelin ünü değil, `model-
 
 | İş | Önce kim | Kim denetler | Yalnız Claude varsa |
 |---|---|---|---|
-| Fikir üretimi | Kayra, Codex, Gemini ayrı ayrı (bölüm 3) | Claude | Kayra'nın birbirinden habersiz en az iki taze çağrısı, biri beğeni defterini görmez; mümkünse biri oturumda sunulan başka bir Claude modeliyle |
+| Fikir üretimi | Kayra ve hazır modeller (bölüm 3) | Claude | `fikir/arena.md` bölüm 4 |
 | İlk itiraz (çapraz) | Fikri yazmamış başka model | Claude | Fikri yazmamış taze Kurultay çağrısı, mümkünse üreticiden başka Claude modeliyle |
 | Yönetim, karar, çekirdek ürün kodu, son metin | Claude ana oturum ve alt ajanları | Codex'in güçlü modeli | Ana oturum; denetimi işi yazmamış taze bir Claude alt ajanı yapar |
 | Uzun okuma, kayıt ve döküm tarama, sınıflama, karşılaştırma, test yazma, dar kod | Codex'in hafif modeli (Sol gibi) | Claude | Oturumda sunulan hafif Claude modeli (kolay denetlenen işte) ya da normal alt ajan; kritik hüküm ucuz modele kalmaz |
 | Web araştırması: emsal, rakip ve benzer taraması, kullanıcı ve talep verisi, belge okuma | Codex `arastirma` rolü (hafif modelin adını `--model` ile ver, yoksa üyenin seçili modeli çalışır; dar sorular ayrı brifinglerle) | Kritik satırların kaynağını Claude açar | Bilge, Bitigçi, Börü, Kam, Yankı |
-| Düzeltme turu, ikinci okuma, beğeni tahmini | Codex'in güçlü modeli ya da Gemini; yazan kendi fikrini okumaz | Claude | Taze Kayra ve Kurultay çağrıları |
+| Onarım ve bağımsız okuma, yalnız kullanıcı isterse beğeni tahmini | Codex'in güçlü modeli veya Gemini | Claude | Taze Kayra ve Kurultay çağrıları |
 | Plan, yöntem ve kod farkı eleştirisi | Codex'in güçlü modeli (Astra gibi) | Claude | İşi yazmamış taze Claude alt ajanı |
 | Ekran görüntüsünde taşma, çakışma, hizalama; video ve ses | Gemini | Claude | Ekran görüntülerini açıp bakan, işi yazmamış Claude alt ajanı |
 

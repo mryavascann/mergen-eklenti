@@ -1,29 +1,44 @@
 #!/usr/bin/env node
-// Fikir hunisinin kapı denetçisi: node kapi.mjs <oturum klasörü> <tur> [<tur>…]
-// pano/tur<N>.json kayıtlarını (sunulacak adayların bütün turlarını birlikte) okur ve seçim sorusundan önce hangi adımın eksik olduğunu söyler.
-// Durum makinesi değildir, hiçbir dosyaya yazmaz. Kayıt biçimi ve denetlenen liste
-// tek yerde durur: fikir/arena.md, "Kapı kaydı". Betik yalnız kanıt dosyasının varlığını,
-// boş olmadığını, oturum içinde kaldığını ve okumaların birbirinden ayrı olduğunu sınar;
-// içeriğin doğruluğunu ana oturum okur. Çıkış: 0 tam, 1 eksik var, 2 kayıt bozuk.
-// Örnek kayıt (alanların anlamı arena.md, "Kapı kaydı"):
-//   {"tur": 1, "olcutler": "pano/olcutler.md", "suzgec": "pano/suzgec.md", "guncelTarama": "pano/rakipler-guncel.md", "havuz": "pano/havuz.md", "begeniDefteri": {"atlandi": "takımın defteri yok"},
-//    "fikirler": [{"id": "f4", "ad": "…", "uretici": "kayra-1", "karar": "geçti", "kullanici": "pano/kapilar.md",
-//      "itiraz": {"okur": "kurultay-i1", "dosya": "pano/huni1-itiraz-a.md", "sorular": "++-++++", "havuz": 5, "acik": {"havuz": 0, "oturum": 1}},
-//      "duzeltme": {"dosya": "fikirler.md", "okur": "kurultay-i2", "ikinci": "pano/huni1-itiraz-b.md", "sonuc": "kapandı"},
-//      (ikinci okuma "kapanmadı" ise) "onarim": {"dosya": "fikirler.md", "okuma": "pano/huni1-itiraz-c.md", "okur": "kurultay-i3", "sonuc": "kapandı"},
-//      "isaretli": true, "olcut": {"okur": "codex-o1", "dosya": "pano/huni1-olcut.md"}, "yabanci": "pano/huni1-yabanci.md", "yanki": "pano/huni1-yanki-a.md", "emsal": "pano/huni1-emsal.md",
-//      "begeni": {"atlandi": "takımın defteri yok"}, "tore": ["puanlar/huni1-tur1.md", "puanlar/huni1-tur2.md", "puanlar/huni1-tur3.md"],
-//      "persona": ["pano/kurultay-huni1-p1.md", "pano/kurultay-huni1-p2.md", "pano/kurultay-huni1-p3.md"],
-//      "rakip": {"ad": "…", "fark": "…", "dosya": "pano/rakipler-tazeleme.md"}, "iddia": "pano/huni1-iddia.md"}]}
+// node kapi.mjs <oturum klasörü> <tur> [<tur>…]
+// pano/tur<N>.json kayıtlarını okur. Dosyaları ve okurların bağımsızlığını denetler.
+// İçeriği ana oturum doğrular. Çıkış 0 tam, 1 eksik, 2 bozuk kayıt.
+//
+// olcutler etkinlik ölçütlerinin, paraAkisi ilk sorunun cevabının, guncelTarama
+// güncel rakip taramasının dosyasıdır. Boş turda fikirYok, son listede işaretli
+// yoksa son turda isaretYok ile gerekçeyi yaz.
+// id turlar boyunca aynı kalır. Son kayıt geçerlidir. ad ve uretici zorunlu.
+// karar geçti, araştır, ayrıldı veya elendi olur. Geçmeyene neden yaz.
+// Geçen ve itirazdan ayrılan fikirde kullanici kaynak dosyasıdır. itiraz.acik
+// yalnız ürünü bozan açıkta true'dur; sırayı düşüren açık karta yazılır, acik
+// false kalır. true ise duzeltme ilk onarımı ve bağımsız ikinci okumayı gösterir. Sonucu
+// kapandı veya kapanmadı olur. Yalnız kapanmadı ise onarim ikinci çözümü ve
+// üçüncü okumayı gösterir. Kapandıysa geçer, kapanmadıysa ya da sonuç
+// "fikir değişti" ise ayrılır. Geçende yabanci ve yanki okuma dosyalarıdır.
+// İşaretli fikir en çok üçtür, sira listedeki yeridir. Birinci yoksa nedenini
+// son turun isaretYok alanına yaz. İşaretlide olcut bağımsız okuma, rakip en yakın güncel ürün,
+// esik katılma eşiğinin kanıtı, sayi ölçümdür. kosul ölçümden önceki bırakma
+// koşuludur. Yollar oturuma göredir. Atlanan adımı {"atlandi":"neden"} ile
+// bildir. Ölçülemeyen sayi böyle yazılır ve fikir birinci sıraya konmaz.
+//
+// {"tur":1,"olcutler":"pano/olcutler.md","paraAkisi":"pano/kaldirac.md",
+//  "guncelTarama":"pano/rakipler-guncel.md","fikirler":[
+//   {"id":"f4","ad":"Örnek","uretici":"kayra-1","karar":"geçti","kullanici":"pano/kapilar.md",
+//    "itiraz":{"okur":"i1","dosya":"pano/itiraz.md","acik":true},
+//    "duzeltme":{"dosya":"fikirler.md","okur":"i2","ikinci":"pano/ikinci.md","sonuc":"kapanmadı"},
+//    "onarim":{"dosya":"fikirler.md","okuma":"pano/ucuncu.md","okur":"i3","sonuc":"kapandı"},
+//    "yabanci":"pano/yabanci.md","yanki":"pano/yanki.md","isaretli":true,"sira":1,
+//    "olcut":{"okur":"o1","dosya":"pano/okuma.md"},"esik":"pano/esik.md",
+//    "rakip":{"ad":"Örnek ürün","fark":"Anında ödeme","dosya":"pano/rakipler-tazeleme.md"},
+//    "sayi":{"ne":"bekleme","kosul":"5 saniyeyi aşarsa bırak","sonuc":"3 saniye","dosya":"pano/sayi.md"}}]}
 import { lstatSync, readFileSync, realpathSync, statSync } from 'node:fs'
 import { isAbsolute, join, resolve, sep, win32 } from 'node:path'
 
 class Broken extends Error {}
-const SORU = 7
 const fold = (s) => String(s ?? '').toLocaleLowerCase('tr').replace(/[ıİ]/g, 'i').normalize('NFD').replace(/\p{M}/gu, '').trim()
 const text = (s) => typeof s === 'string' && /[\p{L}\p{N}]/u.test(s)
 const oldTurn = (v) => fold(v?.atlandi).startsWith('eski surum turu')
-const skipped = (v) => v && typeof v === 'object' && !Array.isArray(v) && 'atlandi' in v
+const isRecord = (v) => v && typeof v === 'object' && !Array.isArray(v)
+const skipped = (v) => isRecord(v) && 'atlandi' in v
 
 export function check(root, turns) {
   const list = (Array.isArray(turns) ? turns : [turns]).map(String)
@@ -43,7 +58,11 @@ export function check(root, turns) {
     const full = resolve(rootReal, path)
     let real
     try {
-      if (lstatSync(full).isSymbolicLink()) throw new Broken(`Sembolik bağ kabul edilmez: ${path}`)
+      let parent = rootReal
+      for (const part of full.slice(rootReal.length + 1).split(sep)) {
+        parent = join(parent, part)
+        if (lstatSync(parent).isSymbolicLink()) throw new Broken(`Sembolik bağ veya oturum klasörü dışında yol: ${path}`)
+      }
       real = realpathSync(full)
     } catch (error) {
       if (error instanceof Broken) throw error
@@ -66,13 +85,6 @@ export function check(root, turns) {
     if (!statSync(real).isFile() || !readFileSync(real, 'utf8').trim()) { missing.push(`${who}: ${label} dosyası boş (${value})`); return null }
     return real
   }
-  function several(who, label, value, reads, count = 3) {
-    if (skipped(value)) return evidence(who, label, value)
-    const n = Array.isArray(value) ? value.length : 0
-    if (n !== count) { missing.push(`${who}: ${count === 3 ? 'üç' : count} ayrı ${label} okuması gerekli, ${n} var`); return }
-    value.forEach((v, i) => reads.push([`${label} ${i + 1}`, evidence(who, `${label} ${i + 1}`, v)]))
-  }
-
   // Önce bütün kayıtlar: kayıtlardan biri başka bir turun kanıtı da sayılmaz.
   const records = list.map((turn) => {
     const file = inside(join('pano', `tur${turn}.json`))
@@ -82,7 +94,6 @@ export function check(root, turns) {
     try { record = JSON.parse(readFileSync(file, 'utf8')) } catch { throw new Broken(`pano/tur${turn}.json okunamadı ya da JSON değil`) }
     if (!record || typeof record !== 'object' || !Array.isArray(record.fikirler)) throw new Broken(`pano/tur${turn}.json: "fikirler" listesi yok`)
     if (record.tur !== undefined && String(record.tur) !== turn) throw new Broken(`Kayıttaki tur ${record.tur}, istenen ${turn}`)
-    if (record.personaSayisi !== undefined && ![3, 4].includes(record.personaSayisi)) throw new Broken(`pano/tur${turn}.json: personaSayisi 3 ya da 4 olur`)
     const ids = new Set()
     for (const idea of record.fikirler) {
       if (!idea || typeof idea !== 'object' || typeof idea.id !== 'string' || !/^[\p{L}\p{N}][\p{L}\p{N}._-]{0,63}$/u.test(idea.id)) throw new Broken('Her fikrin geçerli bir "id" alanı olmalı')
@@ -96,21 +107,19 @@ export function check(root, turns) {
   const latest = new Map()
   for (const { turn, record } of records) for (const idea of record.fikirler) latest.set(fold(idea.id), turn)
 
-  // Süzgeç sınaması itiraz yapılan ilk turundur; işaretsizlik nedeni yalnız son turun listesi için geçerlidir.
-  const sieveTurn = records.find(({ record }) => record.fikirler.some((idea) => idea.itiraz && !skipped(idea.itiraz)))?.turn
   const noMark = records.at(-1).record.isaretYok
-  let marked = 0, passed = 0
+  const ranks = new Set()
+  let marked = 0
   for (const { turn, record } of records) {
     const tur = `tur ${turn}`
-    let scan = null, criteria = null, noBook = false
-    for (const [key, label] of [['olcutler', 'etkinliğin ölçütleri'], ['guncelTarama', 'güncel rakip taraması'], ['havuz', 'havuz sorgusu'], ['begeniDefteri', 'beğeni defteri okuması']]) {
-      const real = evidence(tur, label, record[key])
+    function source(label, value) {
+      const real = evidence(tur, label, value)
       if (real) done.push(`${tur}: ${label}`)
-      if (key === 'guncelTarama') scan = real
-      if (key === 'olcutler') criteria = real
-      if (key === 'begeniDefteri') noBook = skipped(record[key]) && text(record[key].atlandi)
+      return real
     }
-    if (turn === sieveTurn && evidence(tur, 'süzgeç sınaması', record.suzgec)) done.push(`${tur}: süzgeç sınaması`)
+    const criteria = source('etkinliğin ölçütleri', record.olcutler)
+    source('para akışı', record.paraAkisi)
+    const scan = source('güncel rakip taraması', record.guncelTarama)
     if (!record.fikirler.length) {
       if (text(record.fikirYok)) done.push(`${tur}: kart yazılmadı (${record.fikirYok})`)
       else missing.push(`${tur}: hiç fikir yok ve nedeni ("fikirYok") yazılmamış`)
@@ -124,97 +133,115 @@ export function check(root, turns) {
       if (!text(idea.ad)) missing.push(`${who}: ad yok`)
       if (!text(idea.uretici)) missing.push(`${who}: üretici kimliği yok`)
       let karar = fold(idea.karar)
-      if (!['gecti', 'ayrildi', 'elendi'].includes(karar)) { missing.push(`${who}: karar geçti / ayrıldı / elendi olmalı`); continue }
+      if (!['gecti', 'arastir', 'ayrildi', 'elendi'].includes(karar)) { missing.push(`${who}: karar geçti / araştır / ayrıldı / elendi olmalı`); continue }
       if (karar !== 'gecti' && !text(idea.neden)) missing.push(`${who}: ${idea.karar} kararının nedeni yok`)
       if (idea.isaretli && karar !== 'gecti') missing.push(`${who}: işaretli fikir kapıları ve itirazı geçmemiş`)
-      // Açığı kapanmayan fikir "elendi" yazılarak onarım denetiminden kaçamaz.
-      if (karar === 'elendi' && fold(idea.duzeltme?.sonuc) === 'kapanmadi' && fold(idea.onarim?.sonuc) !== 'kapandi') karar = 'ayrildi'
-      if (karar === 'elendi') { if (missing.length === before) done.push(`${who}: elendi (${idea.neden})`); continue }
-
-      const reads = []
-      evidence(who, 'kullanıcı ve ödeyen kaynağı', idea.kullanici)
-      const it = idea.itiraz
-      let open = false, reread = false, fixed = false
-      if (skipped(it) || it === undefined || it === null) {
-        evidence(who, 'itiraz okuması', it)
-        if (skipped(it) && karar === 'ayrildi' && !oldTurn(it)) missing.push(`${who}: itiraz okuması atlanan fikir itirazdan ayrılamaz`)
-      }
-      else if (typeof it !== 'object' || Array.isArray(it)) missing.push(`${who}: itiraz okuması kaydı bozuk`)
-      else {
-        reads.push(['itiraz okuması', evidence(who, 'itiraz okuması', it.dosya)])
-        if (!text(it.okur)) missing.push(`${who}: itiraz okurunun kimliği yok`)
-        else if (fold(it.okur) === fold(idea.uretici)) missing.push(`${who}: itiraz okuru fikri yazanla aynı; okur bağımsız olmalı`)
-        const answers = typeof it.sorular === 'string' ? it.sorular.replace(/\s/g, '') : ''
-        if (answers.length !== SORU || !/^[+?-]+$/.test(answers)) missing.push(`${who}: 7 sabit sorunun her biri + - ? ile cevaplanmalı, ${answers.length} cevap var`)
-        if (skipped(it.havuz)) evidence(who, 'havuz itirazları', it.havuz)
-        else if (!Number.isInteger(it.havuz) || it.havuz < 0) missing.push(`${who}: havuz itirazlarının sayısı ya da "havuza erişilemedi" yok`)
-        // Havuzdan ve oturumdan gelen itirazlardan açık kalanlar da ikinci kontrolü tetikler.
-        const count = (n) => Number.isInteger(n) && n >= 0
-        const acik = it.acik
-        if (!acik || typeof acik !== 'object' || !count(acik.havuz) || !count(acik.oturum)) missing.push(`${who}: açık kalan havuz ve oturum itirazlarının sayısı yok ("acik": {"havuz": 0, "oturum": 0})`)
-        open = /[?-]/.test(answers) || (acik && (acik.havuz > 0 || acik.oturum > 0))
-        if (!open && karar === 'ayrildi') missing.push(`${who}: itirazda açığı olmayan fikir ayrılamaz; başka bir denetimde düştüyse kararı "elendi", nedeni o denetimdir`)
-        if (open) {
-          const fix = idea.duzeltme
-          if (!fix || typeof fix !== 'object' || Array.isArray(fix)) missing.push(`${who}: açık itiraz var; düzeltme ve ikinci okuma yok`)
-          else if (skipped(fix)) {
-            evidence(who, 'düzeltme ve ikinci okuma', fix)
-            if (karar === 'gecti') missing.push(`${who}: açık itiraz ikinci kez okunmadan fikir "geçti" olamaz; oku ya da ayır`)
-            else if (!oldTurn(fix)) missing.push(`${who}: onarım denenmeden fikir ayrılamaz`)
-          }
-          else {
-            fixed = Boolean(evidence(who, 'düzeltme', fix.dosya))
-            const second = evidence(who, 'ikinci okuma', fix.ikinci)
-            reads.push(['ikinci okuma', second])
-            reread = Boolean(second)
-            if (karar === 'ayrildi' && !(fixed && second)) missing.push(`${who}: ilk onarımın kartı ve ikinci okuması olmadan fikir ayrılamaz`)
-            if (!second && karar === 'gecti') missing.push(`${who}: açık itiraz ikinci kez okunmadan fikir "geçti" olamaz; oku ya da ayır`)
-            if (!text(fix.okur)) missing.push(`${who}: ikinci okurun kimliği yok`)
-            else if ([it.okur, idea.uretici].some((o) => fold(o) === fold(fix.okur))) missing.push(`${who}: ikinci okur ilk okurdan ve yazardan bağımsız olmalı`)
-            const result = fold(fix.sonuc)
-            if (!['kapandi', 'yeni acik', 'kapanmadi'].includes(result)) missing.push(`${who}: ikinci okumanın sonucu kapandı / yeni açık / kapanmadı olmalı`)
-            const repair = idea.onarim
-            // İlk onarım tutmadıysa fikir ikinci kez onarılıp üçüncü bir okura gitmeden ne ayrılır ne geçer.
-            if (result === 'kapanmadi') {
-              if (skipped(repair) || !repair || typeof repair !== 'object' || Array.isArray(repair)) {
-                evidence(who, 'ikinci onarım', skipped(repair) ? repair : undefined)
-                if (skipped(repair) && karar === 'ayrildi' && !oldTurn(repair)) missing.push(`${who}: ikinci onarım yalnız eski sürümde yazılmış turda atlanabilir`)
-                if (karar === 'gecti') missing.push(`${who}: ilk açık kapanmadı; ikinci kez onarılmadan fikir "geçti" olamaz`)
-              } else {
-                const card = evidence(who, 'ikinci onarım', repair.dosya)
-                const third = evidence(who, 'üçüncü okuma', repair.okuma)
-                reads.push(['üçüncü okuma', third])
-                if (!card || !third) missing.push(`${who}: ikinci onarımın kartı ve üçüncü okuması atlanamaz`)
-                if (!text(repair.okur)) missing.push(`${who}: üçüncü okurun kimliği yok`)
-                else if ([it.okur, idea.uretici, fix.okur].some((o) => fold(o) === fold(repair.okur))) missing.push(`${who}: üçüncü okur yazardan ve ilk iki okurdan bağımsız olmalı`)
-                const last = fold(repair.sonuc)
-                if (!['kapandi', 'kapanmadi', 'fikir degisti'].includes(last)) missing.push(`${who}: üçüncü okumanın sonucu kapandı / kapanmadı / fikir değişti olmalı`)
-                if (['kapanmadi', 'fikir degisti'].includes(last) && karar === 'gecti') missing.push(`${who}: açık iki onarımdan sonra da kapanmadı; fikir ayrılmalı`)
-                if (last === 'kapandi' && karar === 'ayrildi') missing.push(`${who}: üçüncü okumada açık kapanmış; fikir itirazdan ayrılamaz`)
-              }
-            }
-            if (['kapandi', 'yeni acik'].includes(result) && karar === 'ayrildi') missing.push(`${who}: ilk açık kapanmış; fikir itirazdan ayrılamaz, kalan açık karta yazılır`)
-          }
-        }
-      }
-
-      if (karar === 'gecti') {
-        passed++
-        const olcut = idea.olcut
-        const measured = evidence(who, 'ölçüt okuması', skipped(olcut) ? olcut : olcut?.dosya)
-        if (measured && !text(olcut.okur)) missing.push(`${who}: ölçüt okurunun kimliği yok`)
-        else if (measured && fold(olcut.okur) === fold(idea.uretici)) missing.push(`${who}: ölçüt okuru fikri yazanla aynı; okur bağımsız olmalı`)
-        if (measured && criteria && same(measured) === same(criteria)) missing.push(`${who}: ölçüt okuması ölçüt dosyasının kendisi; okuma ayrı dosyada durur`)
-        reads.push(['ölçüt okuması', measured])
-        reads.push(['Yabancı', evidence(who, 'Yabancı', idea.yabanci)], ['Yankı', evidence(who, 'Yankı', idea.yanki)])
-        // Tur düzeyinde "defter yok" denmişse fikir başına yeniden atlama istenmez.
-        if (!(noBook && idea.begeni === undefined)) several(who, 'beğeni', idea.begeni, reads)
-      }
       if (idea.isaretli) {
         marked++
-        evidence(who, 'emsal yan yana', idea.emsal)
-        several(who, 'Töre', idea.tore, reads)
-        several(who, 'persona', idea.persona, reads, record.personaSayisi ?? 3)
+        const rank = Number(idea.sira)
+        if (!Number.isInteger(rank) || rank < 1) missing.push(`${who}: işaretli fikrin sırası ("sira") yok`)
+        else if (ranks.has(rank)) missing.push(`${who}: ${rank}. sırada başka bir fikir var`)
+        else ranks.add(rank)
+      }
+      const first = Number(idea.sira) === 1
+      if (idea.isaretli || first) {
+        const { sayi } = idea
+        if (skipped(sayi)) {
+          evidence(who, 'ölçüm', sayi)
+          if (first) missing.push(`${who}: sayı ölçülmeden fikir birinci sıraya konamaz`)
+        } else {
+          if (!text(sayi?.ne)) missing.push(`${who}: neyin ölçüldüğü yok`)
+          if (!text(sayi?.kosul)) missing.push(`${who}: bırakma koşulu yok`)
+          if (!text(sayi?.sonuc) && !Number.isFinite(sayi?.sonuc)) missing.push(`${who}: ölçüm sonucu yok`)
+          evidence(who, 'ölçüm', sayi?.dosya)
+          if (skipped(sayi?.dosya)) missing.push(`${who}: ölçülemediyse atlama nedenini sayi alanına yaz`)
+        }
+      }
+      // İtirazda açığı olan fikir "elendi" yazılarak onarım denetiminden kaçamaz; onarımı tutan fikir başka denetimde elenebilir.
+      const repaired = fold(idea.duzeltme?.sonuc) === 'kapandi' || fold(idea.onarim?.sonuc) === 'kapandi'
+      if (karar === 'elendi' && idea.itiraz?.acik === true && !repaired) karar = 'ayrildi'
+      if (karar === 'elendi' || karar === 'arastir') {
+        if (missing.length === before) done.push(`${who}: ${idea.karar} (${idea.neden})`)
+        continue
+      }
+
+      const reads = new Map()
+      const readers = new Set([fold(idea.uretici)])
+      function reading(label, path, role, name) {
+        if (role) {
+          if (!text(name)) missing.push(`${who}: ${role} kimliği yok`)
+          else if (readers.has(fold(name))) missing.push(`${who}: ${role} yazardan ve diğer okurlardan bağımsız olmalı`)
+          readers.add(fold(name))
+        }
+        const real = evidence(who, label, path)
+        if (real) {
+          const id = same(real)
+          if (reads.has(id)) missing.push(`${who}: ${reads.get(id)} ve ${label} aynı dosya, bağımsız okumalar ayrı dosyada durur`)
+          reads.set(id, label)
+        }
+        return real
+      }
+
+      const passed = karar === 'gecti'
+      function repairs() {
+        const fix = idea.duzeltme
+        if (!isRecord(fix) || skipped(fix)) {
+          if (skipped(fix)) evidence(who, 'düzeltme ve ikinci okuma', fix)
+          if (passed || !oldTurn(fix)) missing.push(`${who}: düzeltme ve ikinci okuma yok. İtiraz ikinci kez okunmadan karar verilemez`)
+          return ''
+        }
+        const card = evidence(who, 'düzeltme', fix.dosya)
+        const second = reading('ikinci okuma', fix.ikinci, 'ikinci okur', fix.okur)
+        if (!second || (!passed && !card)) missing.push(`${who}: ilk onarım ve ikinci okuma eksik`)
+        const result = fold(fix.sonuc)
+        if (result === 'kapandi') {
+          if (!passed) missing.push(`${who}: ilk açık kapanmış, fikir itirazdan ayrılamaz`)
+          return card ? ', düzeltildi ve ikinci kez okundu' : ', ikinci kez okundu'
+        }
+        if (result !== 'kapanmadi') {
+          missing.push(`${who}: ikinci okumanın sonucu kapandı / kapanmadı olmalı`)
+          return ''
+        }
+
+        const next = idea.onarim
+        if (!isRecord(next) || skipped(next)) {
+          if (skipped(next)) evidence(who, 'ikinci onarım', next)
+          if (passed || !oldTurn(next)) missing.push(`${who}: ilk açık kapanmadı, ikinci onarım kaydı yok`)
+          return ''
+        }
+        const revised = evidence(who, 'ikinci onarım', next.dosya)
+        const third = reading('üçüncü okuma', next.okuma, 'üçüncü okur', next.okur)
+        if (!revised || !third) missing.push(`${who}: ikinci onarımın kartı ve üçüncü okuması atlanamaz`)
+        const last = fold(next.sonuc)
+        if (!['kapandi', 'kapanmadi', 'fikir degisti'].includes(last)) missing.push(`${who}: üçüncü okumanın sonucu kapandı / kapanmadı / fikir değişti olmalı`)
+        else if (passed !== (last === 'kapandi')) missing.push(`${who}: üçüncü okumanın sonucu kararla uyuşmuyor`)
+        return ', üçüncü kez okundu'
+      }
+
+      let how = ''
+      evidence(who, 'kullanıcı ve ödeyen kaynağı', idea.kullanici)
+      const it = idea.itiraz
+      if (skipped(it) || it == null) {
+        evidence(who, 'itiraz okuması', it)
+        if (!passed && !oldTurn(it)) missing.push(`${who}: itiraz okunmadan fikir ayrılamaz`)
+      } else {
+        reading('itiraz okuması', it.dosya, 'itiraz okuru', it.okur)
+        if (typeof it.acik !== 'boolean') missing.push(`${who}: itiraz.acik true veya false olmalı`)
+        else if (it.acik) how = repairs()
+        else if (!passed) missing.push(`${who}: açığı olmayan fikir itirazdan ayrılamaz`)
+      }
+      if (passed) {
+        reading('Yabancı', idea.yabanci)
+        reading('Yankı', idea.yanki)
+      }
+      if (idea.isaretli) {
+        const { olcut } = idea
+        if (skipped(olcut)) evidence(who, 'ölçüt okuması', olcut)
+        else {
+          const read = reading('ölçüt okuması', olcut?.dosya, 'ölçüt okuru', olcut?.okur)
+          if (read && criteria && same(read) === same(criteria)) missing.push(`${who}: ölçüt okuması ölçüt dosyasının kendisi`)
+        }
+        evidence(who, 'katılma eşiği', idea.esik)
         const rival = idea.rakip
         if (skipped(rival)) evidence(who, 'en yakın güncel rakip', rival)
         else if (!rival || !text(rival.ad) || !text(rival.fark)) missing.push(`${who}: en yakın güncel rakip ve somut fark yazılmamış`)
@@ -222,23 +249,18 @@ export function check(root, turns) {
           const real = evidence(who, 'güncel rakip tazelemesi', rival.dosya)
           if (real && scan && same(real) === same(scan)) missing.push(`${who}: en yakın rakip ilk taramadan alınmış; seçimden önceki tazeleme ayrı dosyada durur`)
         }
-        evidence(who, 'taşıyıcı iddia doğrulaması', idea.iddia)
       }
-      const seen = new Map()
-      for (const [label, real] of reads) {
-        if (!real) continue
-        const id = same(real)
-        if (seen.has(id)) missing.push(`${who}: ${seen.get(id)} ve ${label} aynı dosya; bağımsız okumalar ayrı dosyada durur`)
-        else seen.set(id, label)
-      }
-      const how = reread ? (fixed ? ', düzeltildi ve ikinci kez okundu' : ', ikinci kez okundu') : ''
       if (missing.length === before) done.push(`${who}: ${idea.karar}${idea.isaretli ? ', işaretli' : ''}${how}`)
     }
   }
   const scope = list.length > 1 ? `tur ${list.join(', ')}` : `tur ${list[0]}`
-  if (!marked && passed) {
+  if (!marked) {
     if (text(noMark)) skips.push(`${scope}: hiçbir fikir işaretlenmedi: ${noMark}`)
-    else missing.push(`${scope}: geçen fikir var ama hiçbiri işaretlenmemiş ve nedeni ("isaretYok") yazılmamış`)
+    else missing.push(`${scope}: hiçbiri işaretlenmemiş ve nedeni ("isaretYok") yazılmamış`)
+  }
+  if (marked && !ranks.has(1)) {
+    if (text(noMark)) skips.push(`${scope}: birinci sıra boş: ${noMark}`)
+    else missing.push(`${scope}: birinci sırada fikir yok ve nedeni ("isaretYok") yazılmamış`)
   }
   if (marked > 3) missing.push(`${scope}: en çok üç fikir işaretlenir, ${marked} var`)
   return { done, missing, skips }

@@ -8,7 +8,7 @@ argument-hint: "<yapılacak arayüz işi>"
 
 İstek: $ARGUMENTS
 
-1. **İsteği anla.** İstek boşsa ne yapılacağını sor. Şunlardan bilinmeyen varsa en çok üç kısa soru sor, hepsini tek mesajda: hangi klasör (proje yolu), hangi sayfa ya da bileşen, hedef kullanıcı kim. Çalışma klasöründen anlaşılabilenleri sorma.
+1. **İsteği anla.** İstek boşsa ne yapılacağını sor. Proje yolu, sayfa ya da bileşen ve hedef kullanıcı bilgilerini klasörden çıkar. Eksikler için tek mesajda en çok üç kısa soru sor.
 2. **Nakkaş'ı çağır** (`mergen:nakkas`). Brifinge: kullanıcının isteği kendi cümlesiyle, klasör yolu, sayfa ya da bileşen, hedef kullanıcı, kullanıcının açıkça istediği ve istemediği şeyler. Kapsamı genişletme; kullanıcının istemediği bir işi brifinge ekleme. Ürün yardım, bağış ya da sosyal fayda temalıysa brifinge iki ölçüt girer: dil ve görsel parayı ALAN kişiyi mahcup etmez ("yardıma muhtaç", "yoksul", "mağdur" ve acındıran görseller yerine "destek", "alıcı", "ödeme" gibi nötr, saygılı karşılıklar); aynı sayfa parayı VEREN tarafı (kuruluş, bağışçı) da teşvik eder. Gerçek kuruluş ya da kişi fotoğrafı izinsiz kullanılmaz; üretilmiş görsel belgesel fotoğraf gibi sunulmaz ve "illustration" diye etiketlenir.
 3. **Raporu oku.** Nakkaş'ın raporunda değişen dosyalar, çalıştırdığı kabuk komutları, denetimler ve kullanıcının yapması gerekenler olmalı. Eksikse Nakkaş'a tamamlat.
 4. **Bağımsız ekran denetimi.** Nakkaş'tan sonra işi yazmamış ayrı bir oturum ürünü açıp ekran bakışını yapar (`${CLAUDE_PLUGIN_ROOT}/skills/surec/urun-denetimi.md` bölüm 3); gizli kurallar ona verilmez. Kusur Nakkaş'a döner ve başka oturum yeniden dener; açılamazsa "denenmedi" denir.
