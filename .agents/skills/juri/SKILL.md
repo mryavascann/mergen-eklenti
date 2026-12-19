@@ -15,6 +15,7 @@ Kazanan projeler dahil her kartta "var/yok" yerine `fikir/kartlar.md` içindeki 
 Kendi fikrimiz için de aynı alanları doldur, iç analiz belgesini kullanma. Sonuç yön göstergesidir. Öngörü diye sunma. Derin analizdeki kürsü kıyası `puanlama` bölüm 10'a bağlıdır; bu kural onu değiştirmez.
 
 Tur sonundaki bu kıyasta en az üç bağımsız okura aynı kartları farklı dizilimlerle ver. Her okur diğerlerinin sonuçlarını görmeden bütün kartları sıralar. Her kartın ortalama sırasını kullan.
+Kartlar okura gitmeden ana oturum "Ölçülen" ve "En yakın benzer" satırlarını kaynakla tek tek denetler: hedef ya da kâğıt üstü örnek hesap ölçüm sayılmaz, atlanan en yakın benzer eklenir. Sıra tek bir ölçüm satırına bağlı görünüyorsa o satırı çıkarıp üç okurla yeniden okut; sıra bozuluyorsa sıralamaya güvenme, satırı bütün finalistler için aynı ölçüde doldur.
 
 ## 1. Persona kartı
 
