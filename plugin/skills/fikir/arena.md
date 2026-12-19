@@ -63,7 +63,7 @@ Aynı düzenleyicinin ve benzer konudaki baskıların ödüllülerini tarihli ö
 
 ## 5. Ölçü, defter ve kapılar
 
-**Takımın ölçüsü** `durum.md`'dedir. Takımın açıkça şart dediği `şart`tır, eler. Gerisi `artı`dır, öne geçirir; fikre zorla eklenip onu karıştırıyorsa sayılmaz. Mergen'in çıkardığı yorum ya da ders şart olamaz. Takımın reddettiği şart etkinliğin istediğiyle çelişiyorsa bir kez söylenir.
+**Takımın ölçüsü** `durum.md`'dedir. Takımın açıkça şart dediği `şart`tır, eler. Gerisi `artı`dır, öne geçirir; fikre zorla eklenip onu karıştırıyorsa sayılmaz. Mergen'in çıkardığı yorum ya da ders şart olamaz. Takımın reddettiği şart etkinliğin istediğiyle çelişiyorsa bir kez söylenir. Ürünle bütünleşen tatlı detay (maskot, karakter) her türde `artı`dır, elemez; ciddiyeti bozuyorsa sayılmaz.
 
 **Beğeni defteri** için `surec` bölüm 8'deki "Her bilgi tek yerde" tablosunu izle. İlk açılışta haber ver. Defterin yanında `zevk-ozeti.md` varsa brifinge yalnız özet girer; ham deftere ret gerekçesi aramak için bakılır. Özet elemez. Defter büyüyüp özeti yoksa özet çıkarmayı öner; özet, yeni tepkileri körlemesine ham defter kadar tutturmuyorsa kullanılmaz. Yalnız takımın sözünü, ilgili fikri, hükmü ve nedeni yaz. Havuza ve depoya girmez. Adı değişse de işleyiş defterdeki bir `reddetti` kaydıyla aynıysa ret nedeni sürüyor mu bak. Sürüyorsa bir tasarım değişikliğiyle gidermeyi dene. Gideremezsen karta "defterdeki ret: satır N" yaz ve sunumda söyle. Başka etkinlikteki ret tek başına elemez.
 
@@ -84,12 +84,12 @@ Tek bir yetenekle kurulan bağ yeterli olabilir. Belirli bir yeteneğin eksikli�
 2. **Önce onar, sonra ele.** Protokol `juri` bölüm 3'tedir; yalnız ürünü bozan açık onarım ister (kayıtta `acik: true`), sırayı düşüren açık karta yazılır. İyi mekanizmanın sayısı tutmuyorsa mekanizma değil sayı değiştirilir.
 3. **Yabancı.** Fikri bilmeyen okur tek cümle, tek sahne ve bir kullanım turunu okur; ne anladığını ve denemek isteyip istemediğini söyler. "İstemem" cevabı önce anlatımı düzelttirir, tek başına elemez; "denerim" cevabı da sıralama ölçütü değildir.
 4. **Benzer.** Yankı son 12 ayda aynı kullanıcıya aynı işi yapan ürünleri adıyla arar. Öne çıkan adaylar aynı derinlikte taranır ve seçimden hemen önce tazelenir (`pano/rakipler-tazeleme.md`).
-5. **Ölçüt okuması.** Bağımsız okur öne çıkanlara ölçüt başına `güçlü`, `orta`, `zayıf` ve tek cümle kanıt yazar. Toplama, öngörü diye sunma. Her öğrenme turunun sonunda varsa takımın eski güçlü projelerini yeni kartlara karıştırıp ayrı okut (`juri`, Kör kıyas). Yeni fikirlerden hiçbiri o düzeye çıkmıyorsa ortak eksiği sonraki turun brifingine tur dersi olarak yaz; `olcutler.md`'ye girmez, ne eler ne sırayı düşürür.
+5. **Ölçüt okuması.** Bağımsız okur öne çıkanlara ölçüt başına `güçlü`, `orta`, `zayıf` ve tek cümle kanıt yazar. Toplama, öngörü diye sunma. Her öğrenme turunun sonunda varsa takımın eski güçlü projelerini yeni kartlara karıştırıp ayrı okut (`juri`, Kör kıyas). Yeni fikirlerden hiçbiri o düzeye çıkmıyorsa ortak eksiği sonraki turun brifingine tur dersi olarak yaz; `olcutler.md`'ye girmez, ne eler ne sırayı düşürür. Etkinlik türünü yalnız düzenleyicinin ölçütleri ve geçmiş kürsüsü belirler. Oyun, tüketici ya da topluluk ağırlıklıysa "oynayan kişi" okurunu ekle (ilk 30 saniyede ne hissettim, tekrar oynar mıydım, arkadaşıma gösterir miydim); finans, altyapı ya da kurumsal etkinlikte ekleme.
 6. **Katılma eşiği.** İlk üçe girecek her fikir beş soruyu kanıtla geçer:
    - Takımın en sevdiği projelerin yanında durur mu, yoksa "fena değil" mi?
    - Bu etkinliğin en ağır ölçütlerinde güçlü mü, geçmiş kazananların sahnesi yanında sönük kalıyor mu?
    - Alan dışından biri tek cümleden anlıyor mu?
-   - Kullanıcı bugün orada mı ve bunu neden isteyerek açar?
+   - Kullanıcı bugün orada mı ve bunu neden isteyerek açar? Oynayan kişi okuru eklendiyse yanıtlarını burada kanıt say; sıralama puanı değildir.
    - **Fikri taşıyan sayı ne, ölçüldü mü?** Bırakma koşulu ölçümden önce yazılır. Ölçülmeden birinci sıraya konmaz; seçimden önce ölçülemiyorsa "araştırmada" diye ve nedeniyle gösterilir.
 
 Beğeni tahmini (sunumdan önce bir kez), puanlama (Töre), jüri provası (Kurultay) ve kürsü kıyası yalnız kullanıcı isterse yapılır.
