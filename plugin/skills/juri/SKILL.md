@@ -12,6 +12,7 @@ Gerçek etkinlikte jüri provası yalnız kullanıcı isterse yapılır. Bağım
 
 **Kör kıyas.** Gerçek etkinlikte fikir turunun sonundaki okumada (`fikir/arena.md` bölüm 6) bütün kartları adsız, etiketsiz ve aynı alanlarla yaz.
 Kartlara sıra, ödül, takım, depo adı ve commit sayısı girmez.
+Kazanan projeler dahil her kartta "var/yok" yerine `fikir/kartlar.md` içindeki üç kanıt satırını ayrı ayrı doldur, kaynağı da adsız yaz.
 Kendi fikrimiz için de aynı alanları doldur, iç analiz belgesini kullanma. Sonuç yön göstergesidir. Öngörü diye sunma. Derin analizdeki kürsü kıyası `puanlama` bölüm 10'a bağlıdır; bu kural onu değiştirmez.
 
 ## 1. Persona kartı
@@ -85,10 +86,12 @@ Persona kartlarının tek geçerli hali `pano/personalar.md` dosyasıdır. Kam A
 5. Bugünkü çözüme ve en yakın rakibe göre hangi sonuç ölçülebilir biçimde değişir?
 6. İddiayı çürütecek en ucuz karşı örnek ne?
 7. Kullanıcı, mekanizma, sonuç ve ödeme tutarlı mı?
+8. Bu ürün gerçek dünyaya nasıl bağlanır: hangi kurum, kural, lisans ya da kullanıcı yolu? Bu soru ölçüt değildir, elemez. Cevabı karta yaz.
 
 **Ne ayırır, ne sırayı düşürür.** Yalnız ürünün ana vaadini, etkinlik kuralını ya da takımın şartını bozan açık fikri ayırabilir, o da onarım denendikten sonra. Talep kanıtı, gelir, ekonomi ayrıntısı ve "başka yerde de kurulur" fikri ayırmaz (`docs/mimari.md` §55): kartın en büyük açığına yazılır. Resmî ölçüt bunu ağırlıkla soruyorsa, örneğin pazar uyumu, fikrin sırası düşer ve listede açıkça söylenir.
 
 Ürünü bozan açığı onar. Her okur yazardan ve diğer okurlardan bağımsızdır. İkinci okur ilk açığı ve düzeltilmiş kartı inceler. Kapandıysa geçer. Yalnız kapanmadıysa başka bir taze çağrı ikinci çözümü dener. Bağımsız üçüncü okur özgün kartı, son kartı ve açığı karşılaştırır. Açık kapandıysa geçer, kapanmadıysa ya da fikir başka bir fikre dönüştüyse ayrılır.
+Açığın türü izin veriyorsa birinci onarım ihtiyacı karşılanmayan müşteriyi ya da eksik iş adımını, ikinci onarım fiyat, dağıtım ya da bağlantı avantajını hedefler. İkisi aynı itiraza aynı yoldan cevap vermez.
 
 ## 4. İtiraz kütüphanesine besleme
 

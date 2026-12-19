@@ -72,6 +72,7 @@ Simülasyonda atla. `${CLAUDE_PLUGIN_ROOT}/skills/fikir/arena.md` bölüm 3'ü u
 
 1. Kam · Düzenleyicinin açıkça istediği ama canlı ürün bulunamayan işler — `istek | kim söyledi | tarih | bağlantı | Canlı proje var mı`.
 2. Bilge · Platforma son 12 ayda gelen, bugün ürünlerde kullanılmayan yetenekler — `yetenek | çıkış tarihi | kaynak | kullanım taraması`.
+   - Mümkünse GitHub kod aramasıyla yeteneği kullanan depoları say, kaç depo olduğunu ve hangileri olduğunu yaz. Sayamıyorsan kullanımı "tahmin" diye işaretle.
 3. Bitigçi · Geçmiş teslimlerde kalabalık konular — `baskı | konu | teslim sayısı | toplam teslim | tarih | kaynak`.
 4. Börü · Bugün canlı olan en yakın ürünler — `ürün | kullanıcı | iş | bağlantı | çalıştığına dair tarihli kanıt`.
 

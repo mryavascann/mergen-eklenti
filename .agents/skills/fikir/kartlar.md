@@ -6,6 +6,9 @@ Gerçek etkinlikte `arena.md` bölümlerini izle. Kart için 4, kullanıcı kan�
 |---|---|
 | Ürün türü | Gerçek etkinlikte. Koruma ya da sigorta aracı, yeni iş, oyun, pazar, altyapı gibi tek tür; finalde aynı türden en çok iki fikir sunulur (`arena.md` bölüm 7). |
 | Kim ister | Gerçek etkinlikte. "Bugün kimse bunu isteyerek kullanır mı, yoksa yalnız kötü günde mi lazım?" tek cümle; olaya dayanıyorsa olay ve talep sayısı (kaç kez, kaç kişi) yanında. |
+| Söylenen (kanıt satırı 1) | Ekibin iddiası. |
+| Gösterilen (kanıt satırı 2) | Demoda ya da depoda çalışan kısım. |
+| Ölçülen (kanıt satırı 3) | Sayı ve kaynağı. |
 
 Aşağıdaki iki kart simülasyon içindir.
 
