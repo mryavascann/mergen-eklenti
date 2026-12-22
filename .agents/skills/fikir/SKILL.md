@@ -11,7 +11,7 @@ Kullanıcının notu: kullanıcının mesajı
 
 ## Yürütme biçimi
 
-- **Gerçek etkinlikte** bölüm 0–1'den sonra `.agents/skills/fikir/arena.md` akışını izle. Tek model varsa Kayra iki taze çağrıyla üretir, biri beğeni defterini görmez. Beğeni tahmini, Töre ile puanlama, üç persona ile jüri provası, ikili oylama ve kürsü kıyası yalnız kullanıcı isterse yapılır.
+- **Gerçek etkinlikte** bölüm 0–1'den sonra `.agents/skills/fikir/arena.md` akışını izle. Tek model varsa Kayra art arda iki taze çağrıyla üretir (`arena.md` bölüm 4). Beğeni tahmini, Töre ile puanlama, üç persona ile jüri provası, ikili oylama ve kürsü kıyası yalnız kullanıcı isterse yapılır.
 - Üst göreve ve oturum kaydına bakarak modu seç. Gerçek etkinlikte geçmiş kürsüyü incelemek veya bir jüri provası yapmak oturumun modunu değiştirmez.
 - **Simülasyonda** `.agents/skills/puanlama/SKILL.md`, `.agents/skills/fikir/tercihler.md` ve `.agents/skills/fikir/kartlar.md` dosyalarını oku. Bölüm 0–6 ve simülasyonun tur, durma ve seçim kuralları geçerlidir. Arena dosyasını kullanma.
 
@@ -23,7 +23,7 @@ Kullanıcının notu: kullanıcının mesajı
 
 ## 1. Hazırlık
 
-- **Gerçek etkinlikte** araştırma notlarını oku. Brifing ve kart için `arena.md` bölüm 4'ü, itiraz ve kapı denetimi için bölüm 6'yı, sunum için bölüm 7'yi, kayıtlar için bölüm 8'i izle.
+- **Gerçek etkinlikte** araştırma notlarını oku. Brifing ve kart için `arena.md` bölüm 4'ü, itiraz ve kapı denetimi için bölüm 6'yı, sunum için bölüm 7'yi, kayıtlar için bölüm 8'i izle. Kayra, Kurultay ve Yabancı üyenin kendi talimat dosyasını görmeyebilir: oradaki yasakları (dokunulmayacak depo, dışarı yazılmayacak bilgi) brifinge yaz.
 - **Simülasyonda** Adım 1–3 notlarını, `pano/personalar.md` ve `pano/havuz.md` dosyalarını oku. Kayra'ya (`kayra`) oturum klasörünü ver. Bütün araştırmayı okuyup fikirleri o yazar. Sen denetle ve gerekirse geri gönder. Havuzdaki `veto_list` ile oturum itirazlarını birleştir ve `juri` bölüm 3'teki aşama süzgecini uygula.
 
 ## 2. Genişlik (ilk tur)

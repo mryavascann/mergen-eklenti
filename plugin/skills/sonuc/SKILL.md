@@ -40,6 +40,8 @@ Varsa `puanlar.md`'deki puan ve kazanma ihtimalini sonuçla, Kurultay soruların
 
 Havuza gönderimden ve onaydan önce, üye havuza hiçbir şey göndermese de darboğaz defterini güncelle (`${CLAUDE_PLUGIN_ROOT}/skills/surec/darbogaz.md`): `durum.md`'deki `Darboğazlar` satırları ve `sure.mjs` ölçümü yeni sütun olur; ne iyileşti, ne aynı, ne kötüleşti ve sonraki hackathon için en fazla üç değişiklik.
 
+Sonra yer aç: etkinliğin klasörlerinde (WSL dahil) yeniden kurulabilenleri (`node_modules`, `target`, `.next`, `.venv`, öykünücü) boyutuyla listele, kullanıcı onaylayınca sil. Kaynak, anahtar, kayıt ve `mergen/` kalır; önce itilmemiş commit ve değişiklik var mı bak. Git'in görmediği anahtar da vardır: Solana'da program anahtarı `target/deploy/*-keypair.json` içindedir, önce onu ayır. WSL içinde silinen yer, sanal disk sıkıştırılmadan Windows'a dönmez.
+
 ## 5. Kart taslakları
 
 - Jüri yorumları → `judge_note` (adı, rolü ve yalnız söyledikleri).

@@ -6,7 +6,7 @@ Yalnız kullanıcı bir etkinlik için açıkça isterse ("fikri ben seçeyim, g
 
 Fikir seçilince kullanıcıya bir kez, tek listede:
 
-- **Yalnız senin yapabileceklerin**, hepsi ilk gün: kayıt, hesap, şifre ve anahtarı yerine koyma, cüzdan imzası, ödeme. Bunlar gelene kadar ilerlenebilen her iş sürer.
+- **Yalnız senin yapabileceklerin**, hepsi ilk gün: kayıt, hesap, şifre ve anahtarı yerine koyma, cüzdan imzası, test ağı izni ve bakiyesi, ödeme. Bunlar gelene kadar ilerlenebilen her iş sürer.
 - **Sınırlar:** en çok harcama (varsayılan sıfır), yalnız test ağı mı, hangi depo ve alan adı, hangi gün ve saatte duracağı. Kullanıcı başka bir şey demediyse para harcanmaz ve ana ağa çıkılmaz.
 
 ## Yürüyüş
@@ -16,7 +16,7 @@ Fikir seçilince kullanıcıya bir kez, tek listede:
 - Geri alınabilir karar: en iyi seçeneği al, `kararlar.md`'ye yaz: `tarih | karar | seçenekler | neden | geri almak için`.
 - Geri alınamaz, ücretli, herkese açık ya da başkasına ulaşan adım: yapma; `bekleyen.md`'ye yaz ve öteki işe geç. Form gönderme, yayınlama, paylaşım ve teslim hep buradadır.
 - Aynı engelde üç farklı deneme sonuç vermediyse kapsamı küçült, neyi bıraktığını yaz. Çekirdek akış çalışmadan ek özelliğe geçme.
-- Aşama sonlarında `durum.md` ve devir notu güncellenir; sohbet kesilirse kaldığı yerden sürer.
+- Aşama sonlarında `durum.md` ve devir notu güncellenir; sohbet kesilirse kaldığı yerden sürer. Gece sürecek iş kişisel bilgisayarda uykuyla birlikte durur: bulutta koşar ya da uyanık tutma ayarıyla başlar, kullanıcıya bu söylenir; sabahın ilk işi son başarılı adımın saatine bakmaktır.
 
 ## Bitiş
 

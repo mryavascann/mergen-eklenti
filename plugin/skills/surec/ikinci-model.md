@@ -31,18 +31,18 @@ Başlangıç dağılımı budur; değiştiren şey modelin ünü değil, `model-
 | Fikir üretimi | Kayra ve hazır modeller (bölüm 3) | Claude | `fikir/arena.md` bölüm 4 |
 | İlk itiraz (çapraz) | Fikri yazmamış başka model | Claude | Fikri yazmamış taze Kurultay çağrısı, mümkünse üreticiden başka Claude modeliyle |
 | Yönetim, karar, çekirdek ürün kodu, son metin | Claude ana oturum ve alt ajanları | Codex'in güçlü modeli | Ana oturum; denetimi işi yazmamış taze bir Claude alt ajanı yapar |
+| Ekranın görünümü | Nakkaş (`/mergen:arayuz`), işlevi kim yazarsa yazsın; `kod` rolü ekranı göremez | İşi yazmamış ekran bakışı | Nakkaş |
 | Uzun okuma, kayıt ve döküm tarama, sınıflama, karşılaştırma, test yazma, dar kod | Codex'in hafif modeli (Sol gibi) | Claude | Oturumda sunulan hafif Claude modeli (kolay denetlenen işte) ya da normal alt ajan; kritik hüküm ucuz modele kalmaz |
-| Web araştırması: emsal, rakip ve benzer taraması, kullanıcı ve talep verisi, belge okuma | Codex `arastirma` rolü (hafif modelin adını `--model` ile ver, yoksa üyenin seçili modeli çalışır; dar sorular ayrı brifinglerle) | Kritik satırların kaynağını Claude açar | Bilge, Bitigçi, Börü, Kam, Yankı |
+| Web araştırması | Codex `arastirma` rolü (hafif modelin adını `--model` ile ver, yoksa üyenin seçili modeli çalışır; dar sorular ayrı brifinglerle) | Kritik satırların kaynağını Claude açar | Bilge, Bitigçi, Börü, Kam, Yankı |
 | Onarım ve bağımsız okuma, yalnız kullanıcı isterse beğeni tahmini | Codex'in güçlü modeli veya Gemini | Claude | Taze Kayra ve Kurultay çağrıları |
 | Plan, yöntem ve kod farkı eleştirisi | Codex'in güçlü modeli (Astra gibi) | Claude | İşi yazmamış taze Claude alt ajanı |
-| Ekran görüntüsünde taşma, çakışma, hizalama; video ve ses | Gemini | Claude | Ekran görüntülerini açıp bakan, işi yazmamış Claude alt ajanı |
+| Ekran görüntüsünde taşma, çakışma, hizalama; video ve ses | Gemini (`gorus`; brifinge görüntü yolları ve beklenen davranış) | Claude | Ekran görüntülerini açıp bakan, işi yazmamış Claude alt ajanı |
 
 Model adını ezberden yazma: Agent aracının o oturumda sunduğu seçeneklerden seç.
 
-- **Öbür model hazırsa el işinde ve araştırmada ilk adres odur.** Claude ajanı şu işlerde kalır: ilk turdaki Kayra (üç ayrı ses için), Töre, giriş ya da Chrome isteyen kaynak (X, Reddit, galeri), havuz ve kritik iddianın doğrulanması. `arastirma` çağrısı bir ajanın yerini tutuyorsa brifinge o ajanın çıktı başlıklarını ve bilinenler listesini yaz; "sayfa açılmadı" işaretli satır kanıt sayılmaz.
+- **Öbür model hazırsa el işinde ve araştırmada ilk adres odur.** Claude ajanı şu işlerde kalır: ilk turdaki Kayra (üç ayrı ses için), Töre, giriş, Chrome ya da kabuk isteyen araştırma (X, Reddit, galeri, depo dökümü, zincir ölçümü), havuz ve kritik iddianın doğrulanması. `arastirma` rolü ajan dosyasını görmez; bir ajanın yerini tutuyorsa brifinge o dosyanın arama ve çıktı kurallarını aynen, bilinenler listesini de yaz; "sayfa açılmadı" işaretli satır kanıt sayılmaz.
 
 - Aynı el işi için en az üç ayrı işte kalite düşmediyse ve düzeltme dahil toplam süre kısaldıysa dağılım kalıcılaşır. Kritik bir hata kaçtıysa o iş türü geri alınır.
-- Ekran denetiminde `gorus` rolünü Gemini'ye ver, brifingde ekran görüntülerinin yollarını ve beklenen davranışı yaz.
 
 ## 5. Kod işinde
 
@@ -52,7 +52,6 @@ Dar ve testi yazılabilen parçayı `--rol kod` ile ver: `--klasor` ayrı ve tem
 
 Bir üyenin en yoğun dört gününde ölçülen: 5,70 milyar token hareketinin %97,7'si daha önce okunmuş sohbetin yeniden okunmasıydı; %60,9'unu Claude alt ajanları yaptı. Yani tasarruf kısa düşünmekten değil, aynı şeyi yeniden okumamaktan gelir.
 
-- El işini bölüm 4'teki gibi Codex'e ver; Claude alt ajanını muhakeme isteyen işe sakla.
 - Alt ajana sohbeti değil, hedefi ve dosya yollarını ver. İki ajana aynı araştırmayı yaptırma; bulgu dosyada durur, ikincisi dosyayı okur.
 - Büyük çıktıyı sohbete dökme: dosyaya yazdır, özetini ve gereken satırları oku.
 - Sayım, karşılaştırma, ekran ölçüsü gibi kesin işi modele değil betiğe yaptır.

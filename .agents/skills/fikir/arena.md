@@ -42,30 +42,32 @@ Aynı düzenleyicinin ve benzer konudaki baskıların ödüllülerini tarihli ö
 
 ### Etkinliğin ölçütleri
 
-Üretimden önce `pano/olcutler.md`'ye 3–5 ölçütü önem sırasıyla ve kaynağıyla yaz. Resmî ölçütler ve ağırlıkları her zaman geçerlidir. Platform etkinliğinde platformu da ölç. Yetenek işin kalbinde mi, sahnede görünüyor mu, en iyi rakipte neden yok? Etkinliğin istemediğini ekleme. Takımın ölçüsünü ayrı yaz.
+Üretimden önce `pano/olcutler.md`'ye 3–5 ölçütü önem sırasıyla ve kaynağıyla yaz. Resmî ölçütler ve ağırlıkları her zaman geçerlidir. Platform etkinliğinde platformu da ölç. Yetenek işin kalbinde mi, sahnede görünüyor mu, en iyi rakipte neden yok? Etkinliğin istemediğini ekleme.
 
 ## 4. Üretim
 
 
-**Brifing.** Değerlendirme biçimi, ölçütler, harita, kalabalık yönler, `pano/dort-tablo.md` (`hackathon` bölüm 2.1), takımın şartları ve artıları, beğeni defteri (biri hariç) ve tur dersleri. Bir üretim yolu **kullanılmayan yetenek × gerçek kullanıcı** birleşiminden başlar. Tepkiyi fikriyle aynen aktar, yorumu ayır. Yalnız açıkça reddedilen tür kapanır. Ölçü türü daraltıyorsa brifinge yaz ve takıma söyle. Her turda en az üç ayrı ürün türü olsun, dağılımı brifinge yaz.
+İlk turda en az 12 farklı fikir; tek model varsa Kayra iki kez, taze çağrılır. **Brifing ortaktır, başlangıç yolu ayrıdır.** Biri **kullanılmayan yetenek × gerçek kullanıcı** birleşiminden, biri bugün o işi yapan gerçek gruptan ya da haritadaki boş hücreden, varsa üçüncüsü en cesur birleşimden başlar. Birine "beğeni defteri sana verilmedi, arama" yaz. Aynı modelin ikinci çağrısı ilkini bekler, tek cümlelik listesini "aynı kullanıcıya aynı işi yazma" notuyla alır; yoksa yarısı aynı çıkıyor.
+
+**Brifing.** Değerlendirme biçimi, ölçütler, harita, kalabalık yönler, `pano/dort-tablo.md` (`hackathon` bölüm 2.1), takımın şartları ve artıları, beğeni defteri (biri hariç) ve tur dersleri. Tepkiyi fikriyle aynen aktar, yorumu ayır. Yalnız açıkça reddedilen tür kapanır. Ölçü türü daraltıyorsa brifinge yaz ve takıma söyle. Her turda en az üç ayrı ürün türü olsun, dağılımı brifinge yaz.
 
 **Kart.** Kim kullanır, ne yapar, ne kazanır? Tek sahneyi, "Ürün türü" ve "Kim ister" satırlarını (`kartlar.md`), ilk gün gereken kişi sayısını, MVP'yi, yol haritasını, fikri taşıyan sayıyı, en büyük açığı ve önerilen takımı yaz.
 - Bugün kim, nasıl yapıyor, bedeli ne? Gerçek grubu adıyla ve kaynağıyla yaz. En güçlü rakip zincirde veya zincirsiz ne kaybolur (açık konuda en iyi çözümde ne eksik)?
 - Karşı taraf uygulama indirmek ya da hesap açmak zorunda mı? Değeri nasıl alır, para doğrudan bankasına ya da eline geçer mi? Paralıysa cüzdansız, parasız ilk denemeyi yaz.
-- Kullanıcı ürünü neden paylaşır, hangi alışkanlığıyla yayar? Oyunda önce bu alışkanlığa nasıl uyacağına bak.
+- Kullanıcı ürünü neden paylaşır, hangi alışkanlığıyla yayar? Oyunda önce buna nasıl uyacağına bak.
 
 - **Fikir büyük, MVP küçük.** MVP en çarpıcı anı gerçekten çalıştıran en küçük tam akıştır, bir iki kişiyle ya da hazır hesaplarla yürür. Kalabalık isteyen eşik yol haritasına yazılır.
 - **Süre ve takım büyüklüğü elemez, sırayı düşürmez;** itirazda ve sorguda da gerekçe olmaz.
 
-**Kullanıcı iç turlara girmez.** Üretim, itiraz ve onarım beklemeden döner. Soyut tercih sorma, cevapsız soruya cevap uydurma. Liste beğenilmezse tepkiyle yeni tur aç.
+**Kullanıcı iç turlara girmez.** Üretim, itiraz ve onarım beklemeden döner. Soyut tercih sorma, cevapsız soruya cevap uydurma.
 
-**Yeni tur yeni bilgiyle yapılır.** Beğenilen parçaları birleştir, atlanan kullanıcıya bak, haritayı düzelt. İki tur üst üste eşiğe gelen yoksa üretimi durdur ve araştırmanın ilk sorusuna dön.
+**Yeni tur beğenilenden başlar.** Brifingin başına takımın beğendiği anı kendi sözüyle, altına bugün o işi yapan gerçek grupları adıyla yaz; üreticiler varyant modunda çalışır. Beğenilen yoksa atlanan kullanıcıya bak, haritayı düzelt. İki tur üst üste eşiğe gelen yoksa üretimi durdur ve araştırmanın ilk sorusuna dön.
 
 ## 5. Ölçü, defter ve kapılar
 
 **Takımın ölçüsü** `durum.md`'dedir. Takımın açıkça şart dediği `şart`tır, eler. Gerisi `artı`dır, öne geçirir; fikre zorla eklenip onu karıştırıyorsa sayılmaz. Mergen'in çıkardığı yorum ya da ders şart olamaz. Takımın reddettiği şart etkinliğin istediğiyle çelişiyorsa bir kez söylenir. Ürünle bütünleşen tatlı detay (maskot, karakter) her türde `artı`dır, elemez; ciddiyeti bozuyorsa sayılmaz.
 
-**Beğeni defteri** için `surec` bölüm 8'deki "Her bilgi tek yerde" tablosunu izle. İlk açılışta haber ver. Defterin yanında `zevk-ozeti.md` varsa brifinge yalnız özet girer; ham deftere ret gerekçesi aramak için bakılır. Özet elemez. Defter büyüyüp özeti yoksa özet çıkarmayı öner; özet, yeni tepkileri körlemesine ham defter kadar tutturmuyorsa kullanılmaz. Yalnız takımın sözünü, ilgili fikri, hükmü ve nedeni yaz. Havuza ve depoya girmez. Adı değişse de işleyiş defterdeki bir `reddetti` kaydıyla aynıysa ret nedeni sürüyor mu bak. Sürüyorsa bir tasarım değişikliğiyle gidermeyi dene. Gideremezsen karta "defterdeki ret: satır N" yaz ve sunumda söyle. Başka etkinlikteki ret tek başına elemez.
+**Beğeni defteri** için `surec` bölüm 8'deki "Her bilgi tek yerde" tablosunu izle. İlk açılışta haber ver. Defterin yanında `zevk-ozeti.md` varsa brifinge yalnız özet girer; ham deftere ret gerekçesi aramak için bakılır. Özet elemez; yoksa ve defter büyükse çıkarmayı öner. Yeni tepkileri körlemesine ham defter kadar tutturmayan özet kullanılmaz. Yalnız takımın sözünü, ilgili fikri, hükmü ve nedeni yaz. Havuza ve depoya girmez. Adı değişse de işleyiş defterdeki bir `reddetti` kaydıyla aynıysa ret nedeni sürüyor mu bak. Sürüyorsa tasarımı değiştirerek gidermeyi dene; olmazsa karta "defterdeki ret: satır N" yaz ve sunumda söyle. Başka etkinlikteki ret tek başına elemez.
 
 **Kullanıcı kanıtı.** Üreteni, kullananı ve ödeyeni ayır. Bugünkü işi ve bedelini kaynağıyla yaz. Teşviki müşteri geliri sayma. Şirket onayı gerekiyorsa onsuz çalışan sürümü ara.
 
@@ -82,7 +84,7 @@ Tek bir yetenekle kurulan bağ yeterli olabilir. Belirli bir yeteneğin eksikli�
 
 1. **İtiraz.** Fikri yazmamış taze bir okur, `juri` bölüm 3'teki sorularla her fikrin en önemli açığını ve en küçük onarımını yazar.
 2. **Önce onar, sonra ele.** Protokol `juri` bölüm 3'tedir; yalnız ürünü bozan açık onarım ister (kayıtta `acik: true`), sırayı düşüren açık karta yazılır. İyi mekanizmanın sayısı tutmuyorsa mekanizma değil sayı değiştirilir.
-3. **Yabancı.** Fikri bilmeyen okur tek cümle, tek sahne ve bir kullanım turunu okur; ne anladığını ve denemek isteyip istemediğini söyler. "İstemem" cevabı önce anlatımı düzelttirir, tek başına elemez; "denerim" cevabı da sıralama ölçütü değildir.
+3. **Yabancı.** Fikri bilmeyen okur tek cümle, tek sahne ve bir kullanım turunu okur. "Anlamadığım" ve "metinde yok" satırları listeden önce kartta cevaplanır; cevabı olmayan, kartta açık soru diye kalır. "İstemem" de "denerim" de ne eler ne sıralar.
 4. **Benzer.** Yankı son 12 ayda aynı kullanıcıya aynı işi yapan ürünleri adıyla arar. Öne çıkan adaylar aynı derinlikte taranır ve seçimden hemen önce tazelenir (`pano/rakipler-tazeleme.md`).
    - "Başka zincirde ya da başka varlıkta var, bu varlık ya da bu ağ için yok" durumunu "aynısı var" etiketinden ayır. Kartta `artı` say, sırayı düşürme.
 5. **Ölçüt okuması.** Bağımsız okur öne çıkanlara ölçüt başına `güçlü`, `orta`, `zayıf` ve tek cümle kanıt yazar. Toplama, öngörü diye sunma. Her öğrenme turunun sonunda varsa takımın eski güçlü projelerini yeni kartlara karıştırıp ayrı okut (`juri`, Kör kıyas). Yeni fikirlerden hiçbiri o düzeye çıkmıyorsa ortak eksiği sonraki turun brifingine tur dersi olarak yaz; `olcutler.md`'ye girmez, ne eler ne sırayı düşürür. Etkinlik türünü yalnız düzenleyicinin ölçütleri ve geçmiş kürsüsü belirler. Oyun, tüketici ya da topluluk ağırlıklıysa "oynayan kişi" okurunu ekle (ilk 30 saniyede ne hissettim, tekrar oynar mıydım, arkadaşıma gösterir miydim); finans, altyapı ya da kurumsal etkinlikte ekleme.
@@ -91,11 +93,9 @@ Tek bir yetenekle kurulan bağ yeterli olabilir. Belirli bir yeteneğin eksikli�
 6. **Katılma eşiği.** İlk üçe girecek her fikir beş soruyu kanıtla geçer:
    - Takımın en sevdiği projelerin yanında durur mu, yoksa "fena değil" mi?
    - Bu etkinliğin en ağır ölçütlerinde güçlü mü, geçmiş kazananların sahnesi yanında sönük kalıyor mu?
-   - Alan dışından biri tek cümleden anlıyor mu?
+   - Alan dışından biri tek cümleden anlıyor mu, açık sorusu kaldı mı?
    - Kullanıcı bugün orada mı ve bunu neden isteyerek açar? Oynayan kişi okuru eklendiyse yanıtlarını burada kanıt say; sıralama puanı değildir.
    - **Fikri taşıyan sayı ne, ölçüldü mü?** Bırakma koşulu ölçümden önce yazılır. Ölçülmeden birinci sıraya konmaz; seçimden önce ölçülemiyorsa "araştırmada" diye ve nedeniyle gösterilir.
-
-Beğeni tahmini (sunumdan önce bir kez), puanlama (Töre), jüri provası (Kurultay) ve kürsü kıyası yalnız kullanıcı isterse yapılır.
 
 **Kapı denetimi.** Listeden önce, sunulacak fikirlerin bütün turlarıyla birlikte `node ".agents/skills/fikir/kapi.mjs" <oturum klasörü> <tur> [<tur>…]`. Çıkış 0 değilse eksik adımı yap ya da `"atlandi": "<neden>"` yaz; atlananlar listenin başında söylenir. Node yoksa aynı liste elle denetlenir.
 
@@ -103,7 +103,7 @@ Beğeni tahmini (sunumdan önce bir kez), puanlama (Töre), jüri provası (Kuru
 
 **Sıralı liste.** Etkinliğin ne istediğini ve karar vereni üç cümlede anlat. Geçenlerin hepsini sırala (genellikle 5–10), en çok üçünü gerekçesi ve eşikteki açığıyla işaretle. İşaretliler dahil aynı ürün türünden en çok iki kart göster, fazlasını tek satırla listele. Her kartta kim kullanır, ne yapar, ne kazanır, neden kazanabilir, en güçlü itiraz, taşıyan sayı, ölçüt tablosu ve en yakın rakip bulunur. Jüri "şuna bakın" der mi? Hayırsa karta "savunulabilir ama heyecansız" notu düş, eleme.
 
-Hareketi veya oyunu üç dört karede çiz. İşaretli oyunda bir oturumu adım adım yaz (oyuncu ne görür, ne yapar). "Bu kural olmasa ne olurdu?" sorusunu yanıtla. Aynı durumda iki kararın sonucunu yan yana gösterebilirsin.
+Hareketi veya oyunu üç dört karede çiz. İşaretli oyunda bir oturumu adım adım yaz (oyuncu ne görür, ne yapar). "Bu kural olmasa ne olurdu?" sorusunu yanıtla.
 
 **Ayrılanlardan en çarpıcı beş:** tek cümle ve düşme nedeni; "önerim değil, görmeni istedim". Takım birini geri isterse onarılıp aynı denetimlerden geçer. Kural ihlali ve takımın açıkça reddettiği tür girmez.
 

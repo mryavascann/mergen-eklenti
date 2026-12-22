@@ -28,7 +28,7 @@ Kulüp bir hackathonu ön elemede kaybetti: jüri "ürün, siz onu anlatmadan an
 
 ## 3.1. Cümle–kod tablosu
 
-Demo videosunun seslendirme metni, teslim açıklaması ve README ilk ekranı kilitlenmeden (seslendirme kaydı yapılmadan) önce her olgu cümlesi için tablo çıkar: `cümle | kodda ya da ölçümde nerede | şimdiki zaman mı`. Karşılığı olmayan cümle gelecek zamanla ("will") ya da yol haritası başlığında söylenir; sayılar (mod, emir, kullanıcı sayısı) ölçümle yeniden sayılır. Tablo dosyada durur ve rapora girer. Etkinlik yapay zekâyla puanlasın ya da puanlamasın uygulanır; "videoda söylediğiniz her şey kodda da olmalı" kuralı yaygındır.
+Demo videosunun seslendirme metni, teslim açıklaması ve README ilk ekranı kilitlenmeden (seslendirme kaydı yapılmadan) önce her olgu cümlesi için tablo çıkar: `cümle | kodda, ölçümde ya da dış kaynakta nerede | şimdiki zaman mı`. Karşılığı olmayan cümle gelecek zamanla ("will") ya da yol haritası başlığında söylenir; sayılar (mod, emir, kullanıcı sayısı) ölçümle yeniden sayılır. **Dış bilgi** (README'nin bütününde kurum, haber, rakip, pazar sayısı) kaynağın sayfası okunarak doğrulanır: kaynak oldu mu, planlandı mı, tahmin mi diyor? Okunmayan bağlantı "kaynaklı" sayılmaz, "açılmadı" yazılır ve düzeltme listesine girer. Tablo dosyada durur ve rapora girer.
 
 ## 3.2. Açılış cümlesi testleri
 
@@ -39,7 +39,7 @@ Elçi bunları kontrol sorusu olarak kullanır. Yabancı kıyasını, README ilk
 3. **Önce kanıt, sonra vaat:** README'nin ilk satırları, pitch'in ilk cümlesi ve demo videosunun ilk saniyeleri önce "niye bizi dinlesin" (ölçülmüş sayı, çalışan ürün), sonra "jüri ne alacak" sorusunu cevaplar. Demoda selamlaşma ve logo girişi olmaz, ilk saniyede ürün görünür.
 4. **Alıcının onuru (yardım, bağış, sosyal fayda ürünleri):** README, site ve görsellerde parayı alan kişiyi mahcup eden sözcük ya da görsel var mı ("yardıma muhtaç", "yoksul", "mağdur", acındıran fotoğraf)? Nötr karşılığı ("destek", "alıcı", "ödeme") yazılır. Gerçek kuruluş fotoğrafı izinsiz mi, üretilmiş görsel belgesel gibi mi sunulmuş ("illustration" etiketi var mı)?
 
-İsteğe bağlı: Atabey 30 saniyelik pitch açılışını üç çerçevede yazar (kazanç, kayıp, ders); birini Yabancı ya da bir persona seçer. Bu testlerin hackathon sonucuna katkısı bir etkinlikte görülmezse kaldırılır.
+Bu testlerin hackathon sonucuna katkısı bir etkinlikte görülmezse kaldırılır.
 
 ## 3.3. Demo videosu kurgusu
 

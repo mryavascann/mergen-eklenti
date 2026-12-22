@@ -25,9 +25,9 @@ Chrome araçlarını `surec` §5'teki "Tarayıcı" kurallarıyla kullan: sıra (
 
 Brifingde kulübün ilgi alanları ve zaten bilinen etkinlikler gelir. En çok 10 etkinlik bul (brifing "geniş tarama" diyorsa sınır yoktur; bulabildiğin kadarını getir):
 
-`ad | resmî link | tür (hackathon / geliştirici programı / ödüllü görev / hibe) | tarih | yüz yüze/çevrim içi (yer) | platform | ödül | takım sınırı | kayıt ya da teslim son günü | canlı sunum (evet / hayır / bilinmiyor + nereden çıkardın) | neden kulübe uygun (tek satır) | kaynak`
+`ad | resmî link | tür (hackathon / geliştirici programı / ödüllü görev / hibe) | tarih | yüz yüze/çevrim içi (yer) | platform | ödül | takım sınırı | katılımcı ya da teslim sayısı (yoksa "yazmıyor") | kayıt ya da teslim son günü | canlı sunum (evet / hayır / bilinmiyor + nereden çıkardın) | neden kulübe uygun (tek satır) | kaynak`
 
-**Canlı sunum sütunu:** katılmak ya da ödül almak için sahne, demo day ya da canlı jüri görüşmesi şartsa "evet"; yalnız teslim (depo, video, form) yetiyorsa "hayır". Resmî sayfada yazmıyorsa "bilinmiyor" de; tahmin etme. "Sayfada yazmıyor" ile "yok" aynı şey değildir. Kulübün sitesinde canlı sunum istemeyen fırsatların ayrı bir sayfası var; bu sütun onu besler.
+**Canlı sunum sütunu:** katılmak ya da ödül almak için sahne, demo day ya da canlı jüri görüşmesi şartsa "evet"; yalnız teslim (depo, video, form) yetiyorsa "hayır". Resmî sayfada yazmıyorsa "bilinmiyor" de; tahmin etme. "Sayfada yazmıyor" ile "yok" aynı şey değildir.
 
 Kulüp Piri Reis Üniversitesi Blockchain Kulübü'dür. **Blockchain odaklı etkinlikler her zaman önce gelir:** bir zincirin ya da ekosistemin düzenlediği ya da desteklediği (Stellar, Monad, Avalanche, OKX TR, Solana, Ethereum gibi) ya da ana track'i blockchain, DeFi ya da zincir üstü ajanlar olan etkinlikler. Tabloya bir `blockchain: evet/hayır` sütunu ekle. Blockchain dışı bir etkinliği yalnız kulübe çok yarayacaksa (büyük ödül, yapay zeka ajanları, güçlü bağlantı) ekle ve blockchain olanların altına koy. Her grupta kayıt son günü yakın olanı üste koy. Bilgisi doğrulanamayan satırı "doğrulanmadı" diye işaretle.
 

@@ -19,9 +19,8 @@ Etkinlik adı ve linkleri, platform, kullanıcının bildikleri ve kaynakları, 
 1. Brifingdeki kaynakları öncelik sırasıyla oku. Her biri için "ne öğrendik, etkisi ne" diye not düş.
 2. Sonra kendi araştırmanı yap; bulduğun her kaynağı "yeni kaynak" diye işaretle:
    - Etkinliğin resmi sayfaları: bütün dil sürümleri, alt sayfalar, SSS, kurallar, başvuru formu, duyurular; sayfanın arkasında açık bir API varsa onu da oku.
-   - Platform: güncel doküman, değişiklik günlüğü, kod deposu. Doküman ile gerçek davranış arasındaki farkları ara.
+   - Platform: güncel doküman, değişiklik günlüğü, kod deposu.
    - Rakip platformlar: aynı işi yapan en güçlü alternatiflerin ilgili özellikleri.
-   - Kullanıcının emin olmadığı terimler: ne demek, bu etkinlikte şart mı.
 3. Derinlik ölçüsü: bir başlıkta yeni açtığın kaynak yeni bulgu getirmemeye başlayınca o başlığı kapat.
 
 Önceki çalışma dosyası verildiyse baştan sona oku, bulguları sıfırdan araştırma; tarihe duyarlı olanları (kurallar, ölçütler, sürüm, sayılar) yeniden doğrula, yeniden açmadığını "önceki dosyadan" diye etiketle, "doğrulanmadı" kalanları kapatmaya çalış.
@@ -33,7 +32,7 @@ Etkinlik adı ve linkleri, platform, kullanıcının bildikleri ve kaynakları, 
 3. **Yayımlanmayanlar ve emsal:** `konu | bu etkinliğin sayfası | aynı organizatörün önceki etkinliğinde nasıldı`; emsalin bağlayıcı olmadığını belirt.
 4. **Primitif tablosu:** `primitif | ne sağlıyor | rakiplere göre farkı | hangi ürün tipine yarar | kaynak`. Brifingde primitif listesi varsa en az onları incele, önemli başkasını bulursan ekle.
 5. **Gerçekte ne çalışıyor:** doküman ile gerçek davranış farkları; kulübün ortamında (ülke, hesap türü, ağ) ne çalışıyor, ne çalışmıyor, ne test gerektiriyor. Her satırın kanıtı ayrı.
-6. **Tasarım kısıtları ve platformda olmayanlar.**
+6. **Tasarım kısıtları ve platformda olmayanlar.** Gerçek etkinlikte "yok" yazmadan önce sağlayıcının kendi dizinine, yarışmacı README'lerine ve etkinlik videolarının açıklamasına bak; bakmadığına "doğrulanmadı" yaz.
 7. **Dürüst konumlama:** platformun "tek" ya da "en iyi" iddialarından hangileri rakiplere karşı hâlâ ayakta; savunulabilir tek cümle.
 8. **Kullanıcının iddiaları ve terimleri:** `iddia | doğrulandı / kısmen / yanlış | dayanak` ve her terimin açıklaması.
 9. **Doğrulanamayanlar:** liste ve her biri için ikinci deneme planı.

@@ -20,7 +20,7 @@ Yeniden kullanılan bir üründe `Başlangıç sürümü: <kimlik>` da yazılır
 
 ## 2. Kullanıcının bir sonraki itirazı
 
-Bütün liste her işte sorulmaz; dokunulan akışa uyan sorular sorulur. Her soru sağlıklı davranışı sorar: cevap "hayır" ya da "bilmiyorum" ise kabul testi ve özellik satırı olur. Kişisel tercih herkes için kusur sayılmaz; tasarım ve kapsam kararı kullanıcınındır.
+Bütün liste her işte sorulmaz; dokunulan akışa uyan sorular sorulur. Her soru sağlıklı davranışı sorar: cevap "hayır" ya da "bilmiyorum" ise kabul testi ve özellik satırı olur. Kişisel tercih herkes için kusur sayılmaz; tasarım ve kapsam kararı kullanıcınındır. Ürün oyunsa ya da kullanıcı süre içinde seçim yapıyorsa `oyun.md` de okunur.
 
 **Onay ve işlem**
 - Tek kullanıcı kararı tek onayla mı bitiyor? Farklı yetki ya da para hareketi aynı onaya sıkıştırılmadı mı? Cüzdanda gerçekte kaç imza çıkıyor?
@@ -39,12 +39,13 @@ Bütün liste her işte sorulmaz; dokunulan akışa uyan sorular sorulur. Her so
 - Veri değişince hesap ve gösterge güncelleniyor mu? Okunamayan veri açık bir hata olarak mı görünüyor (yanlış bir moda düşmeden)?
 
 **Ekran**
-- Kullanıcıya gösterilmeden önce dört masaüstü genişliğinde (1280, 1440, 1920, 2560) ve telefonda (390) ekran görüntüsü alınıp bakıldı mı: taşma, çakışma, ortalama, kesik görsel?
-- Oyun, karakter ve vuruş hissi gibi görsel parçalar kodla çizilmek yerine görsel üretim aracıyla mı yapıldı? Ekran düz bir siteden ayrışıyor mu?
+- Gösterilmeden önce masaüstünde (1366×650, 1440, 1920, 2560) ve telefonda (390) ekran görüntüsüne bakıldı mı: ilk ekranda ana eylem, taşma, çakışma, ortalama, kesik görsel? Çekip ölçen betik: `node "${CLAUDE_PLUGIN_ROOT}/skills/arayuz/ekran.mjs" <adres> <klasör> [1440x900 …]`.
+- Kullanıcının bir yerde gösterdiği kusur bütün yüzeylerde arandı mı (ekranlar, video, kapak, README, paylaşım görseli)?
 - Zevk isteyen yerde kullanıcıya tek sonuç değil, ikisi de temiz iki seçenek mi geliyor?
 - Uzun ad ya da metinde ana eylem görünür ve taşmasız kalıyor mu?
 - Yan yana seçenekler (örneğin iki cüzdan) bakınca ayırt ediliyor mu?
 - Ses ve animasyon yalnız istenince mi başlıyor; göstergeler dolu mu?
+- Çizim, karakter ve efekt görsel araçla üretildi ya da hazır kaynaktan alındı mı (oyunda can çubuğu, levha ve vuruş yazısı da)? Kod yalnız yerleştirir ve zamanlar.
 
 **Teslim**
 - Teslim adresi beklenen uygulamayı ve sürümü açıyor mu?
@@ -68,7 +69,7 @@ Yapan kendi işini onaylayamaz. Denetçi işi yazmamış, taze bağlamlı ayrı 
 
 Yalnız hizalama işi yalnız ekran bakışı ister. Kapsam sonradan daraltılarak açık iş gizlenmez.
 
-- Denetçi ürünü gerçekten açar ve kendi senaryosunu çalıştırır; dosya okumak ya da derlemenin geçmesi bunun yerine geçmez. Açılamayan ya da denenemeyen bakış `denenmedi` olur, geçti sayılmaz.
+- Denetçi ürünü gerçekten açar ve kendi senaryosunu çalıştırır; dosya okumak ya da derlemenin geçmesi bunun yerine geçmez. Açılamayan, denenemeyen ya da denetçinin yapmayı reddettiği bakış `denenmedi` olur, geçti sayılmaz; rapor neyin denendiğini ve neyin denenmediğini yazarak başlar.
 - Gizli tasarım kuralları denetçiye verilmez.
 - Ekran bakışını, ekran görüntülerini kendisi açıp bakan ve işi yazmamış bir alt ajan yapar; öbür model şart değildir.
 - Ekran bakışında Gemini hazırsa ekran görüntülerine o bakar (`${CLAUDE_PLUGIN_ROOT}/skills/surec/ikinci-model.md` bölüm 4); bulduğunu Nakkaş düzeltir, kullanıcı ancak düzeltilmiş ekranı görür.
