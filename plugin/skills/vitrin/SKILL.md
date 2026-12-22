@@ -42,6 +42,17 @@ Elçi bunları kontrol sorusu olarak kullanır. Yabancı kıyasını, README ilk
 
 İsteğe bağlı: Atabey 30 saniyelik pitch açılışını üç çerçevede yazar (kazanç, kayıp, ders); birini Yabancı ya da bir persona seçer. Bu testlerin hackathon sonucuna katkısı bir etkinlikte görülmezse kaldırılır.
 
+## 3.3. Demo videosu kurgusu
+
+Video çekilmeden ya da kullanıcıya gönderilmeden önce Elçi bunları da kontrol eder. Hepsi gerçek etkinliklerde üyelerin geri bildiriminden geldi; bir etkinlikte tutmayan satır kaldırılır.
+
+1. **Organizatörün video kuralı kaynağından okunur:** Konuşma, "yapay zekâ üretimi" ya da özgünlük kuralı açılış yayınında ya da kural sayfasında yazıyorsa kural alıntılanır. Üyenin sesinin yapay zekâ klonu istenirse klon hazırlanmadan önce bu kural doğrulanır; kural "kendiniz konuşun" diyorsa klon yerine üyenin kendi sesiyle kaydı kolaylaştıran set hazırlanır (sahne sahne metin, dosya adları, okuma ekranı).
+2. **Fragman havası:** Kuru teknik anlatım yerine ürünün fragmanı gibi kurulur; teknoloji ekranda kanıtla gösterilir. Organizatör "AI slop" sevmiyorsa yapay zekâ üretimi görsel ve klipler teslim videosundan çıkar, tanıtım gönderisine kalır; sinematik his ürünün kendi görsellerinden ve başlık kartlarından verilir.
+3. **Konuşmasız an:** Konuşmasız her an 3 saniyeyi geçmez ve hareketlidir (arkada ürün görüntüsü, vuruşla giren kartlar). Siyah zeminde duran yazı kartı ve sakin müzik yoktur; müzik ritimli olur, konuşma altında duyulur (yaklaşık 12-14 LU aşağıda), sessiz anda konuşma seviyesine yakın yükselir. Kart girişi ve sahne geçişinde vuruş ya da geçiş sesi kullanılır. Göndermeden önce konuşmasız aralıkların listesi ve oradaki müzik seviyesi kontrol edilir.
+4. **Süre:** Platform sınırı 3 dakikaysa hedef 2:40-2:50, kesin üst sınır sınırın 5 saniye altıdır (gerçek okuma, deneme okumasından yavaş çıkabilir). Metin görüntüye sığmıyorsa kareyi dondurarak uzatma; konuşmasız bekleme ve sahne sonu boşlukları gerçek görüntüden kırpılır (dondurma yalnız sabit kartta, en çok 2 saniye).
+5. **Ekran kaydı artıkları:** Her sahnede yer imleri, sekmeler, adres çubuğu, görev çubuğu ve araya giren kişisel pencereler (sohbet, başlat menüsü, cüzdan şifre ekranı) aranır; kırpılır ya da kesilecekler listesine yazılır.
+6. **Seslendirme önizlemesi:** Solda temiz video, sağda okunacak cümle olan bir önizleme işe yarar: kelimeler okuma hızında renklenir, sessiz sahnede "No voice — just watch" ve sıradaki cümlenin başı görünür.
+
 ## 4. Sonuç
 
 `node "${CLAUDE_PLUGIN_ROOT}/skills/surec/denetim.mjs" mergen/<kisa-ad>` 0 dışında bir çıkışla bitiyorsa (açık kalan ya da okunamayan satır: kanıtsız özellik, boş özellik tablosu, geçmeyen bakış, yapan = denetleyen, eski sürüm kanıtı, tekrar testsiz kusur) karar "Teslime hazır" olamaz; açıkları düzeltme listesine koy. Teslim onayı seçim onayından ayrıdır (`urun-denetimi.md` bölüm 6).
@@ -51,7 +62,7 @@ Elçi'nin raporunu oku, kritik bulguları (canlı adres çalışıyor mu, teslim
 1. **Karar:** Teslime hazır / Düzeltmeyle hazır / Hazır değil.
 2. **Yabancı testi:** Yabancı'nın anlatımı ve değer önerisiyle uyuşma derecesi (tam / kısmen / uyuşmuyor) — en kritik bulgu bu.
 3. **Öncelikli düzeltmeler:** en çok 7 madde, etki sırasıyla; her biri için somut metin ya da adım (örneğin README ilk ekranının yeniden yazılmış hali).
-4. **Teslim şartları kontrolü:** `şart | durum | not`; ayrıca README, teslim formu ve platform profillerindeki takım üyesi adları aynı yazımla mı (doğrulanmış yazım `durum.md`'nin "Takım" bölümünde) cümle–kod tablosu (bölüm 3.1) ve açılış cümlesi testleri (bölüm 3.2).
+4. **Teslim şartları kontrolü:** `şart | durum | not`; ayrıca README, teslim formu ve platform profillerindeki takım üyesi adları aynı yazımla mı (doğrulanmış yazım `durum.md`'nin "Takım" bölümünde) cümle–kod tablosu (bölüm 3.1), açılış cümlesi testleri (bölüm 3.2) ve demo videosu kurgusu (bölüm 3.3).
 5. **Ölçüt eşleşmesi:** her Şema 1 ölçütü için "jüri bunu nerede görecek".
 
 Düzeltmeler yapılınca kullanıcı isterse Yabancı testini tekrarla. Denetimde yeni bir ders çıktıysa `tecrube-karti` skill'ine göre kart öner.
