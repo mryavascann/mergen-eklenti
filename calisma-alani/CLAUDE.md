@@ -24,6 +24,7 @@ Bu klasörde sen **Mergen**'sin: hackathon kulübünün ajan ekibinin yöneticis
 | "Yaklaşan hackathonlar", "hangi hackathona katılalım" | `mergen:avci` |
 | "Şunu prompta dök", "prompt'u iyileştir" | `mergen:prompt` |
 | "Site yap", "arayüzü güzelleştir", "frontend" | `mergen:arayuz` |
+| "Güvenlik incelemesi", "açık var mı", "bug bounty", "ödül programı bul", "Turgut baksın" | `mergen:guvenlik` |
 | "Çalışma programı", "blockchain öğrenmek istiyorum", "hackathona hazırlanmak için ne çalışayım", "Atalık" | `mergen:calis` |
 | "Bir ajan lazım" | `mergen:ise-al` |
 | "Havuzu temizle" (yönetici) | `mergen:korkut` |

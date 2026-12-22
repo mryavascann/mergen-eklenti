@@ -65,6 +65,7 @@ Yapan kendi işini onaylayamaz. Denetçi işi yazmamış, taze bağlamlı ayrı 
 | ilk kullanıcı | kullanım akışı değişince | yalnız hedef ve başlangıç ekranıyla ilk işi yapmaya çalışır |
 | geri dönen | akış ya da oturum değişince | seçimi değiştirir, yeniler, kapatıp döner |
 | işlem | para, imza, zincir işlemi | aşamaları ölçer; hata, iptal, gecikme, tekrar |
+| güvenlik | gerçek para, anahtar ya da başkasının verisi taşıyan sürüm yayımlanmadan önce | `guvenlik` (Turgut, `urun` kipi): kuralları yerelde bozmayı dener, düzeltileni ikinci oturum yeniden dener |
 | jüri | teslimde | `vitrin` (Yabancı ve Elçi) ve teknoloji faydası sorusu |
 
 Yalnız hizalama işi yalnız ekran bakışı ister. Kapsam sonradan daraltılarak açık iş gizlenmez.

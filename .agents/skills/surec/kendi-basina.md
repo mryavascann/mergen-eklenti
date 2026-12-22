@@ -6,7 +6,7 @@ Yalnız kullanıcı bir etkinlik için açıkça isterse ("fikri ben seçeyim, g
 
 Fikir seçilince kullanıcıya bir kez, tek listede:
 
-- **Yalnız senin yapabileceklerin**, hepsi ilk gün: kayıt, hesap, şifre ve anahtarı yerine koyma, cüzdan imzası, test ağı izni ve bakiyesi, ödeme. Bunlar gelene kadar ilerlenebilen her iş sürer.
+- **Yalnız senin yapabileceklerin**, hepsi ilk gün: kayıt, hesap, şifre ve anahtarı yerine koyma, cüzdan imzası, test ağı izni ve bakiyesi, ödeme, güvenlik incelemesinin kapsam onayı. Bunlar gelene kadar ilerlenebilen her iş sürer.
 - **Sınırlar:** en çok harcama (varsayılan sıfır), yalnız test ağı mı, hangi depo ve alan adı, hangi gün ve saatte duracağı. Kullanıcı başka bir şey demediyse para harcanmaz ve ana ağa çıkılmaz.
 
 ## Yürüyüş

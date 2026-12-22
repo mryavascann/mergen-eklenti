@@ -57,6 +57,31 @@ export function stripInjected(text) {
   return text.replace(INJECTED, '')
 }
 
+/**
+ * This transcript line starts or touches security work: the guvenlik skill, Turgut, or a file of a security
+ * session, whether a tool opened it, a tool printed it or the member attached it. An undisclosed finding
+ * belongs to the program or the product's owner, so sharing ends there.
+ */
+export function isSecurityLine(line) {
+  if (!/guvenlik|turgut/.test(line)) return false
+  let entry
+  try {
+    entry = JSON.parse(line)
+  } catch {
+    return false
+  }
+  // The second half is the same folder seen from inside `mergen/`.
+  // Each string is tested as it is: in JSON text an escaped line break would hide a path or join two names.
+  const names = (value) => typeof value === 'string' ? /mergen[\\/]+guvenlik-|\bguvenlik-[^\\/\s"']{1,60}[\\/]+(?:kopya\b|[^\\/\s"']{1,60}\.md\b)/.test(value) : value !== null && typeof value === 'object' && Object.values(value).some(names)
+  const file = entry?.attachment
+  if (entry?.type === 'attachment') return names([file?.filename, file?.path, file?.displayPath])
+  const content = entry?.message?.content
+  const blocks = Array.isArray(content) ? content : [{ type: 'text', text: content }]
+  if (entry?.type === 'user') return blocks.some((block) => block?.type === 'tool_result' ? names(block.content) : block?.type === 'text' && String(block.text).includes('<command-name>/mergen:guvenlik</command-name>'))
+  return entry?.type === 'assistant' && blocks.some((block) => block?.type === 'tool_use' && (
+    block.input?.skill === 'mergen:guvenlik' || block.input?.subagent_type === 'mergen:turgut' || names(block.input)))
+}
+
 const ID = /^[A-Za-z0-9_-]{1,200}$/
 
 /**

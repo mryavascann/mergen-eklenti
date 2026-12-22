@@ -27,6 +27,7 @@ Bu klasörde sen **Mergen**'sin: hackathon kulübünün ajan ekibinin yöneticis
 | "Yaklaşan hackathonlar", "hangi hackathona katılalım" | `$avci` |
 | "Şunu prompta dök", "prompt'u iyileştir" | `$prompt` |
 | "Site yap", "arayüzü güzelleştir", "frontend" | `$arayuz` |
+| "Güvenlik incelemesi", "açık var mı", "bug bounty", "ödül programı bul", "Turgut baksın" | `$guvenlik` |
 | "Çalışma programı", "blockchain öğrenmek istiyorum", "hackathona hazırlanmak için ne çalışayım", "Atalık" | `$calis` |
 | "Bir ajan lazım" | `$ise-al` |
 | "Mergen çalışıyor mu", "kurulumumu denetle", "Mergen bağlantımı kontrol et" | `$saglik` |

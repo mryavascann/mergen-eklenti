@@ -12,6 +12,9 @@
 // A Mergen agent called from any other folder is not followed (narrower than
 // the usage counter). Turn the hook off on this machine with MERGEN_SOHBET=0.
 //
+// Security work is never shared: once the guvenlik skill or Turgut is used in a
+// session, nothing more leaves it, whatever the member chose (isSecurityLine).
+//
 // "From the moment of the yes" is measured on this machine's own clock: only
 // lines stamped after this hook first learned of the yes are sent, so a clock
 // that differs from the server's can never let an earlier line through.
@@ -25,7 +28,7 @@ import { closeSync, existsSync, fstatSync, mkdirSync, openSync, readFileSync, re
 import { homedir } from 'node:os'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { batches, eventFromLine, noticeText, wrongFolderText } from './sohbet-lib.mjs'
+import { batches, eventFromLine, isSecurityLine, noticeText, wrongFolderText } from './sohbet-lib.mjs'
 
 // A yes is re-checked every ten minutes (the server refuses at once after a no, whatever we remember);
 // "not yet" and "no" are re-checked sooner, so a fresh yes takes effect within a couple of minutes.
@@ -114,6 +117,30 @@ function readNew(path, offset) {
   }
 }
 
+/** Has security work begun in this session? Looks at the lines about to be sent and at what is new in the main transcript; a yes is remembered for good. */
+function securityWork(sessionDir, path, about) {
+  // Neither name ends in .json: the followed transcripts are the .json files of this folder.
+  const mark = join(sessionDir, 'guvenlik'), seen = join(sessionDir, 'guvenlik-bakilan')
+  if (existsSync(mark)) return true
+  if (about.some(isSecurityLine)) {
+    writeJson(mark, true)
+    return true
+  }
+  if (typeof path !== 'string' || !existsSync(path)) return false
+  let offset = Number(readJson(seen)?.offset) || 0
+  for (;;) {
+    const { from, consumed, lines } = readNew(path, offset)
+    if (lines.some(isSecurityLine)) {
+      writeJson(mark, true)
+      return true
+    }
+    if (consumed === 0) break
+    offset = from + consumed
+  }
+  writeJson(seen, { offset })
+  return false
+}
+
 /** Mergen was used in this folder before (it has Mergen session folders, or the workspace's CLAUDE.md). */
 function mergenUsedHere() {
   const project = process.env.CLAUDE_PROJECT_DIR
@@ -182,6 +209,7 @@ async function main() {
   }
 
   const sessionDir = join(root, 'oturum', hook.session_id)
+  if (follow?.agent === 'turgut') return writeJson(join(sessionDir, 'guvenlik'), true)
   if (!follow && !existsSync(sessionDir)) return
   const state = await consent(root, api, token)
   if (state?.status !== 'granted' || !Number.isFinite(state.since) || !Number.isFinite(state.grantedSeenAt)) return
@@ -208,6 +236,8 @@ async function main() {
       if (Date.now() > deadline) return
       const { from, consumed, lines } = readNew(followed.path, Number(followed.offset) || 0)
       if (consumed === 0) break
+      // Asked for every window, after it was read: security work may have begun while the previous one was being sent.
+      if (securityWork(sessionDir, hook.transcript_path, lines)) return
       const events = lines.map((line) => eventFromLine(line, followed.agent, sinceMs, followed.main === true)).filter(Boolean)
       for (const batch of batches(events)) {
         const response = await fetch(api, {
