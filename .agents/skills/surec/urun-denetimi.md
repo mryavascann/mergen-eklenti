@@ -41,6 +41,9 @@ Bütün liste her işte sorulmaz; dokunulan akışa uyan sorular sorulur. Her so
 **Ekran**
 - Gösterilmeden önce masaüstünde (1366×650, 1440, 1920, 2560) ve telefonda (390) ekran görüntüsüne bakıldı mı: ilk ekranda ana eylem, taşma, çakışma, ortalama, kesik görsel? Çekip ölçen betik: `node ".agents/skills/arayuz/ekran.mjs" <adres> <klasör> [1440x900 …]`.
 - İlk ekranda kaç sözcük var? Hızlı kaydırınca da her sahne okunuyor mu, atlanan var mı?
+- Bağlamı bilmeyen biri yalnız ilk ekrana bakıp ürünün kime ne yaptığını ve onu kullanmak için elinde önceden ne olması gerektiğini söyleyebiliyor mu? Yalnız denemek için konan bir adım (örneğin "telefonu uçak moduna al") ürünün şartı sanılıyor mu? Demo bitince asıl uygulamanın başladığı anlaşılıyor, demoyu atlama yolu görünüyor mu?
+- Her basıştan sonra sonuç görünen alanda mı kalıyor (özellikle telefon boyunda; satırdaki bir düğme sonucu ekranın dışında göstermemeli)? Her ekranın görüntüsüne iki boyda (dizüstü 1536×730 ve telefon) tek tek gözle bakıldı mı: taşma, üst üste binme, kenara yapışma, vurgunun yan kelimeye değmesi? Otomatik taşma ölçümü ve "düğme çalışıyor mu" denemesi tek başına yetmez.
+- Durmadan kaydıran, hiç tıklamayan ve demoyu atlamak isteyen kişi sona varabiliyor mu? Hızlı kaydırmayı tek adım saymak için konan süzgeç aralıksız kaydıranı durdurmuyor mu (deneme yalnız aralıklı kaydırmayla yapılmadı mı)?
 - Kullanıcının bir yerde gösterdiği kusur bütün yüzeylerde arandı mı (ekranlar, video, kapak, README, paylaşım görseli)?
 - Zevk isteyen yerde kullanıcıya tek sonuç değil, ikisi de temiz iki seçenek mi geliyor?
 - Uzun ad ya da metinde ana eylem görünür ve taşmasız kalıyor mu?
@@ -78,6 +81,7 @@ Yalnız hizalama işi yalnız ekran bakışı ister. Kapsam sonradan daraltılar
 - Her denetim bir satırdır: `| tarih | bakış | sürüm | yapan | denetleyen | sonuç | kanıt |`. `sonuç`: `geçti`, `kusur` ya da `denenmedi`. Yapan ve denetleyen kısa takma adla yazılır (`nakkas-1`, `ekran-2`).
 - Kusur ayrı tabloda izlenir: `| kusur | bakış | bulunan sürüm | kabul testi | düzelten | tekrar eden | tekrar sürümü | durum |`. `durum`: `açık` ya da `kapandı`. Kusur ancak düzeltme ve başka bir oturumun yeni sürümde yaptığı tekrar testiyle kapanır.
 - Seçilen fikrin jüri denemesinde söylenen açık da izlenir (Kurultay'ın "yükseltecek tek değişiklik"i ve ortak itirazı, Yabancı'nın anlamadığı yer): `| jüri açığı | kim söyledi | durum | kanıt |`. `durum`: `açık`, `yapıldı` (kanıtıyla) ya da `yapılamadı` (nedeni `kanıt` sütununa; teslimden önce kullanıcıya söylenir). Plan yazmak kapatmaz: Long Tail'de "takım dışından kullanan yok" açığı plan yazılınca kapandı sayıldı ve ürün o açıkla teslim edildi; aynı eksik Dev3pack'te de vardı.
+- **Aynı aileden ikinci kusur gelirse örnek düzeltme durur.** Kusur raporda yazan örnekle kapatılmaz: kuralın yapısı değişir; düzelten taraf ailenin tamamını (cümle kalıbı × bütün değerler) kendisi tarar ve eski sürümle yan yana koşar, sonra denetçiye gönderir. Tekrar denetçisi eski örnekleri değil, kodu okumadan önce yazdığı yeni örnek listesini koşar. Bir ürünün metin kuralında aynı aile dört turda dört kez geri geldi; yapı değişince (iki karşıt işaret ayrı arandı, çelişince ya da ikisi de yokken hüküm verilmedi) bitti. Ekranı etkilemeyen kural düzeltmesi, ekrana bağlı dış işi (onay yazısı, görüntü) bekletmez.
 - Ödeme, gönderim, yayın ve teslim her zaman kullanıcının kararıdır. Denetim ücretli ya da sürekli çalışan iş başlatmaz.
 - Açık denetim varken iş "hazır" ilan edilmez.
 

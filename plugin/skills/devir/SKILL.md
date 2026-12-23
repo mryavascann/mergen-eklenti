@@ -33,6 +33,10 @@ Prompt şunları içerir:
 
 Kalemşor'un komut aracı yoktur: önceki ürün derslerini Mergen `node "${CLAUDE_PLUGIN_ROOT}/skills/surec/denetim.mjs" mergen/<kisa-ad> --plan --deftersiz` ile çıkarır, elle okunacak dosyaları da açar ve Kalemşor'un brifingine yalnız uyan dersleri koyar. Taşınan dersler defteri ve dosya yolları kişiseldir, prompt'a girmez.
 
+**Sıra.** Önce yeni bir site ya da uygulama ekranının iki farklı, temiz, bitmiş tasarım görüntüsü kullanıcıya gösterilir; kullanıcı seçer; sonra kod yazılır; demo filmi en son çekilir. Kullanıcı görüp beğenmeden yeni ekran yayına çıkmaz ve film çekilmez. Kullanıcı yoksa iş durmaz: görüntüler hazır bekletilir, çekim yalnız taslak sayılır, ajan ekrana bağlı olmayan başka parçaya geçer. Bu durak kullanıcı "artık gerek yok" diyene kadar geçerlidir. Ön yüz istemeyen, yalnız mühendisliğe bakan bir etkinlikte organizatörün neyi puanladığı, videoyla birlikte kullanıcıya tek cümleyle yazılır.
+
+**Depo.** Ürün deposu ilk günden gizli açılır ve her yeşil adım aynı gün itilir; teslim günü geçmişiyle birlikte herkese açılır (jüri ilerlemeyi görür, "yalnız yarışma süresinde yapılan iş" şartı GitHub'ın kendi kayıtlarıyla desteklenir, bilgisayar bozulursa iş kaybolmaz). Açmadan önce geçmişte anahtar ve kişisel bilgi taranır; commit yazarı GitHub'ın gizli e-posta adresidir. Geçmiş sonradan süslenmez, tarih oynanmaz.
+
 Kullanıcı bu etkinlikte gerisini Mergen'in yürütmesini istediyse `${CLAUDE_PLUGIN_ROOT}/skills/surec/kendi-basina.md` uygulanır.
 
 Prompt'la birlikte kurulum kiti (`kurulum.md`) ve canlı deneme kiti hazırlanır: `${CLAUDE_PLUGIN_ROOT}/skills/surec/kitler.md` bölüm 1–2. Kullanıcıya kalan işler ilk gün, tek listede verilir.
