@@ -49,6 +49,7 @@ Bütün liste her işte sorulmaz; dokunulan akışa uyan sorular sorulur. Her so
 
 **Teslim**
 - Teslim adresi beklenen uygulamayı ve sürümü açıyor mu?
+- Asıl kullanıcı siteye girince ilk işini kaç saniyede ve kaç basışta yapıyor? İlk ekranda tek belirgin yol ("Open the app" gibi) ve basılacak yeri gösteren işaret var mı; tanıtım sitesi kullanılan ürünün yerine geçmez.
 - Denge ya da ayar kararı yeterli ve çeşitli örnekle mi verildi (uç değer, dağılım; uygunsa on varlık)? Birkaç benzer denemeyle karar verilmez.
 - README'deki iddia, hata ekranındaki açıklama ve gerçek ücret aynı şeyi mi söylüyor?
 - Seçilen teknolojinin kullanıcıya faydası üründe hangi anda görülüyor? O teknoloji olmasa ne bozulurdu?
