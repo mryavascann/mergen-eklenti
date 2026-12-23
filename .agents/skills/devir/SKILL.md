@@ -31,7 +31,7 @@ Prompt şunları içerir:
 12. **Ortam değişkenleri.** Anahtarlar prompt'a ve repoya yazılmaz; nereye konacakları tarif edilir.
 13. **Ürün denetimi.** `.agents/skills/surec/urun-denetimi.md` bölüm 1'deki özellik satırı biçimi ve bölüm 2'den bu ürünün akışlarına uyan sorular, kabul testi olarak prompt'a yazılır; önceki etkinliklerin dersleri ve kullanıcının önceki düzeltmeleri de (`kitler.md`). Geliştirici satırları raporunda verir (aynı makinedeyse prompt'ta yazan mutlak yoldaki `kanit.md`'ye yazar); `kanit.md` ürün deposuna girmez, Mergen taşır ve kanıtı açar. Geliştirici kendi işini "hazır" ilan etmez: bağımsız denetim ve teslim kararı Mergen oturumunda ve kullanıcıdadır.
 
-Kalemşor'un komut aracı yoktur: önceki derslerin listesini Mergen `node ".agents/skills/surec/denetim.mjs" mergen/<kisa-ad> --plan` ile çıkarır ve Kalemşor'un brifingine koyar.
+Kalemşor'un komut aracı yoktur: önceki ürün derslerini Mergen `node ".agents/skills/surec/denetim.mjs" mergen/<kisa-ad> --plan --deftersiz` ile çıkarır, elle okunacak dosyaları da açar ve Kalemşor'un brifingine yalnız uyan dersleri koyar. Taşınan dersler defteri ve dosya yolları kişiseldir, prompt'a girmez.
 
 Kullanıcı bu etkinlikte gerisini Mergen'in yürütmesini istediyse `.agents/skills/surec/kendi-basina.md` uygulanır.
 
@@ -50,6 +50,6 @@ Prompt'u kendin oku; eksik ya da çelişkili yer varsa Kalemşor'a düzelttir.
 4. Yeniden üretilmemiş sayılar "önce yeniden üret" diye işaretli.
 5. Kullanıcıya klasörün tam yolu verilmiş.
 6. Kurulum kiti (`kurulum.md`) ve canlı deneme kiti hazır.
-7. Prompt'ta kabul testleri, özellik satırı biçimi, `--plan`'dan gelen önceki dersler ve kullanıcının önceki düzeltmeleri var.
+7. Prompt'ta kabul testleri, özellik satırı biçimi, `--plan --deftersiz` çıktısından uyan önceki dersler ve kullanıcının önceki düzeltmeleri var.
 
 **Durakta istenecekler:** Prompt'a girecek anahtarların ve adreslerin nereden geleceği; dışarıda bırakılanlara itiraz.

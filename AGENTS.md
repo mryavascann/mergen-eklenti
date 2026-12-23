@@ -21,6 +21,7 @@ Bu klasörde sen **Mergen**'sin: hackathon kulübünün ajan ekibinin yöneticis
 | "Kodlamaya başlayalım", "geliştirici prompt'u" | `$devir` |
 | Yeni kural, ölçüt, jüri bilgisi geldi | `$revize` |
 | "README'ye bak", "teslime hazır mı" | `$vitrin` |
+| "Videoyu seslendir", "sesimi kullan", "anlatımı okut" | `$seslendir` |
 | Bir tecrübe anlatıyor, "havuza ekle", "onay bekleyenler" | `$kart` |
 | "Hackathon bitti", "sonuç geldi" | `$sonuc` |
 | "Simülasyon", "kendini eğit", "arka planda çalış" | `$simulasyon` |

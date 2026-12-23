@@ -14,6 +14,7 @@ Bir üyenin beş hackathonluk ölçümünde en çok vakit fikirde değil burada 
 - Dış servisler: ücretsiz sınırı, sınır dolunca ne olacağı ve yedeği. Tek RPC'ye ya da tek ücretsiz servise bağlı canlı demo bırakma.
 - Yeni alan adında cüzdanların göstereceği uyarı ve başvurusu: bekleme süresi olduğu için ilk gün.
 - Gerçek cüzdan (imza ya da ödeme varsa): ilk gün kullanıcı beş dakika ayırır; kendi cüzdanıyla test ağında bağlanır, en küçük işlemi onaylar, birini iptal eder. Dönen imzalı test ağı işlemi test verisi olur, işlem biçimi değişince deneme tekrarlanır. Ana ağ imzası saklanmaz, depoya girmez. Ajanın test cüzdanı bunun yerine geçmez: gerçek cüzdan işlemi değiştirebilir.
+- Organizatör kendi ürünü hakkında geri bildirim istiyorsa not dosyası ilk gün açılır: `nerede | ne bekledik | ne oldu | öneri`.
 - Hesap ve izin gerektiren her şeyin listesi (test ağı denemesi ve bakiyesi dahil) tek seferde, ilk gün çıkar; kullanıcı parça parça çağrılmaz.
 
 Her satır denenmiş sayılmak için çalıştırılır: canlı adres açılır, uç nokta cevap verir, doğru sürüm görünür.
@@ -32,4 +33,5 @@ Teslim tarihinden önce, ürün donunca hepsi birlikte hazırlanır ve tek mesaj
 - README ve anlatım, fikir kadar önemlidir. Kullanıcıya soru listesi gönderilmez: Mergen, araştırmadan ve onun önceki düzeltmelerinden yola çıkıp README'nin ilk ekranını iki ayrı açıyla (aynı gerçekler, farklı giriş cümlesi) hazır yazar. Kullanıcı birini seçer, karıştırır ya da neyin olmadığını söyler. Kalan bölümler, sayılar ve kurulum adımları Mergen'indir. Yalnız düzen istendiyse yazı değişmez; iki dosya satır satır karşılaştırılır.
 - README (ilk ekranı `vitrin` ölçüleriyle; bağlantı satırı ilk ekranda görünür, büyük görsel onu aşağı itmez), form alanları (karakter sınırı sayılmış), kapak görseli, video başlığı ve açıklaması, altyazı (`.srt` ve görüntüye gömülü), duyuru gönderileri (karakteri sayılmış, görseli kesilmeden görünen), bağlantıların hepsi açılmış.
 - Videoda anlatımı kullanıcı seslendiriyorsa metin, süreleriyle ve sahnesiyle gelir; cümle–kod tablosu (`vitrin` 3.1) bitmeden kayda verilmez. Davranış sonradan değişirse README, video metni ve form aynı sözcükle taranır. Seslendirme, son ton ve pazarlama çerçevesi kullanıcıdadır; ona iki temiz seçenek getir.
+- Organizatör ürünü hakkında geri bildirim istiyorsa ayrı bir rapor olur, formdaki iki cümle değil: ilk günden tutulan notlardan (bölüm 1), her satırı yeniden denenmiş. İstemiyorsa yazılmaz.
 - Elçi denetler (`vitrin`). Gönderme kullanıcınındır.

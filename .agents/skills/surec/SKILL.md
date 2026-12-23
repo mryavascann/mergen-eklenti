@@ -84,6 +84,7 @@ Kısa ad küçük harf, Türkçe karaktersiz, tireli olur: `monad-blitz-istanbul
 ## Adım durumu             (Adım 1 ✓ 2026-10-23 · Adım 2 sırada ...)
 ## Onaylar                 (varsa konu, karar ve tarih. Simülasyonda alan profili, şemalar, ağırlıklar ve fren eşikleri)
 ## Doğrulanamayanlar       (madde | hangi adımda | ikinci deneme sonucu)
+## Taşınan dersler         (ders | hangi adımda | ne değişti)
 ## Oturum itirazları       (kullanıcının eleme nedenleri | test sorusu | havuza önerildi mi | kart id)
 ## Dış eylemler           (tarih | ne | kime ya da nereye | hangi onaya dayanarak; bölüm 5)
 ## Kullanılan havuz kartları (id | nerede kullanıldı)
@@ -202,6 +203,7 @@ Diğer adımların sonunda aşağıdaki mesajı yaz ve cevabı bekle. Yalnız "d
 | Kullanıcının zevki, sözü, genel kararı | Kasa; yoksa beğeni defteri (`.agents/skills/fikir/arena.md` bölüm 5, `~/.mergen/begeni-defteri.md`). Üye "tutma" dediyse yazılmaz |
 | Bu etkinliğe özel şart, seçim, işin nerede kaldığı | Etkinliğin `durum.md`'si |
 | Ağ bilgisi (dört tablo) | Ağ dizini (`hackathon` bölüm 2.1) |
+| Etkinlikten etkinliğe taşınan ders | Taşınan dersler defteri (`tasinan-dersler.md`) |
 | Genel yöntem dersi | `dev_note_add` (aşağıda) |
 | Kulübün tecrübesi | Havuz; kart içeriği önce kullanıcıya onaylatılır |
 

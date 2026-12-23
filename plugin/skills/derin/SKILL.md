@@ -69,7 +69,7 @@ Seçilen fikri etkinliğe hazır hale getir:
 4. **Demo akışı.** Sahne biçimine göre.
 5. **30 saniyelik pitch.** Kopyalanabilir.
 6. **Vitrin planı.** README'nin ilk ekranı (Adım 5.15'in son hali), demo videosu senaryosu (üç varsayılanla: ilk 15 saniyede ürünün adı ve tek cümlesi; çekim listesi sahne başına ayrı ses dosyası ister; altyazı dosyası gerçek ses zamanından üretilip platforma yüklenir, çünkü platformun otomatik dökümü ad ve terimleri yanlış duyabilir ve yapay zekâ jürisi dökümü okur), ekran görüntüleri listesi, teslim şartlarındaki her madde için kontrol satırı. Etkinlik günü ürün bitince `/mergen:vitrin` ile denetlenecek.
-7. **Riskler ve önlemler.**
+7. **Riskler ve önlemler.** Jüri denemesinde söylenen açıklar ayrıca `denetim.md`'ye satır satır girer (`${CLAUDE_PLUGIN_ROOT}/skills/surec/urun-denetimi.md` bölüm 3); buraya yazılan plan onları kapatmaz.
 8. **Açık sorular ve "kural şöyle çıkarsa" tablosu.** Etkinlikte netleşmesi gereken sorular, olası cevapları ve her birinde ne yapılacağı.
 9. **Etkinlik öncesi yapılacaklar ve testler.** `ne | nasıl | neyi kapatır`. Etkinlik önceden kod yazmayı yasaklıyorsa liste ona göre: hesaplar, anahtarlar, test bakiyesi, kâğıt üstünde tasarım, prova.
 10. **İki şemada son durum** (puanlama yapıldıysa).

@@ -40,6 +40,7 @@ Bütün liste her işte sorulmaz; dokunulan akışa uyan sorular sorulur. Her so
 
 **Ekran**
 - Gösterilmeden önce masaüstünde (1366×650, 1440, 1920, 2560) ve telefonda (390) ekran görüntüsüne bakıldı mı: ilk ekranda ana eylem, taşma, çakışma, ortalama, kesik görsel? Çekip ölçen betik: `node ".agents/skills/arayuz/ekran.mjs" <adres> <klasör> [1440x900 …]`.
+- İlk ekranda kaç sözcük var? Hızlı kaydırınca da her sahne okunuyor mu, atlanan var mı?
 - Kullanıcının bir yerde gösterdiği kusur bütün yüzeylerde arandı mı (ekranlar, video, kapak, README, paylaşım görseli)?
 - Zevk isteyen yerde kullanıcıya tek sonuç değil, ikisi de temiz iki seçenek mi geliyor?
 - Uzun ad ya da metinde ana eylem görünür ve taşmasız kalıyor mu?
@@ -76,10 +77,11 @@ Yalnız hizalama işi yalnız ekran bakışı ister. Kapsam sonradan daraltılar
 - Ekran bakışını, ekran görüntülerini kendisi açıp bakan ve işi yazmamış bir alt ajan yapar; öbür model şart değildir.
 - Her denetim bir satırdır: `| tarih | bakış | sürüm | yapan | denetleyen | sonuç | kanıt |`. `sonuç`: `geçti`, `kusur` ya da `denenmedi`. Yapan ve denetleyen kısa takma adla yazılır (`nakkas-1`, `ekran-2`).
 - Kusur ayrı tabloda izlenir: `| kusur | bakış | bulunan sürüm | kabul testi | düzelten | tekrar eden | tekrar sürümü | durum |`. `durum`: `açık` ya da `kapandı`. Kusur ancak düzeltme ve başka bir oturumun yeni sürümde yaptığı tekrar testiyle kapanır.
+- Seçilen fikrin jüri denemesinde söylenen açık da izlenir (Kurultay'ın "yükseltecek tek değişiklik"i ve ortak itirazı, Yabancı'nın anlamadığı yer): `| jüri açığı | kim söyledi | durum | kanıt |`. `durum`: `açık`, `yapıldı` (kanıtıyla) ya da `yapılamadı` (nedeni `kanıt` sütununa; teslimden önce kullanıcıya söylenir). Plan yazmak kapatmaz: Long Tail'de "takım dışından kullanan yok" açığı plan yazılınca kapandı sayıldı ve ürün o açıkla teslim edildi; aynı eksik Dev3pack'te de vardı.
 - Ödeme, gönderim, yayın ve teslim her zaman kullanıcının kararıdır. Denetim ücretli ya da sürekli çalışan iş başlatmaz.
 - Açık denetim varken iş "hazır" ilan edilmez.
 
-Açık kalanları görmek için `node ".agents/skills/surec/denetim.mjs" mergen/<kisa-ad>` (çıkış 0 değilse, okunamayan satır dahil, iş hazır değildir; gereken her bakış güncel sürümde kanıtlı `geçti` ister, `kusur` sonucu kusur tablosunda satır ister); önceki etkinliklerin derslerini görmek için sonuna `--plan`. Betik yalnız okur, kanıtın gerçek olup olmadığını bilemez; "açık yok" bir onay değildir. Node yoksa aynı denetimi elle yap.
+Açık kalanları görmek için `node ".agents/skills/surec/denetim.mjs" mergen/<kisa-ad>` (çıkış 0 değilse, okunamayan satır dahil, iş hazır değildir; gereken her bakış güncel sürümde kanıtlı `geçti` ister, `kusur` sonucu kusur tablosunda satır ister; `Sayılmadı` satırı çıkışı değiştirmez, o tabloyu ya da maddeyi açıp oku); önceki etkinliklerin derslerini görmek için sonuna `--plan` (`tasinan-dersler.md`). Betik yalnız okur, kanıtın gerçek olup olmadığını bilemez; "açık yok" bir onay değildir. Node yoksa aynı denetimi elle yap.
 
 ## 4. Ders izi (`dersler.md`)
 
@@ -90,8 +92,8 @@ Açık kalanları görmek için `node ".agents/skills/surec/denetim.mjs" mergen/
 - `durum`: `öğrenildi` (gözlem ve kaynağı), `uygulandı` (değişiklik ve sürüm), `doğrulandı` (bağımsız tekrar testi geçti). Bir işaret ötekinin kanıtı değildir.
 - `bulan`: `kullanıcı` (kullanıcı söyledi) ya da `mergen` (kullanıcı söylemeden denetimde bulundu). Hazırlık sonunda `sonuc` ikisini ayrı sayar. Tahmin edilen itiraz önlenmiş sayılmaz; önlendi demek için düzeltme ve bağımsız tekrar gerekir.
 - Kişisel tercih ders değildir; `durum.md`'nin `Tercihler` bölümüne yazılır.
-- Yeni projede denetim planı önce bu makinedeki öteki etkinlik klasörlerinin `dersler.md` dosyalarından başlar; uyan derslerin tekrar testi yeni üründe de çalıştırılır.
-- Aynı ders ikinci bir projede yine çıkarsa `tecrube-karti` biçiminde kart önerilir ve onaylı akışla gider.
+- Yeni projede denetim planı `--plan` çıktısından başlar; uyan derslerin tekrar testi yeni üründe de çalıştırılır. Tabloyla yazılmayan ders o listede yalnız dosya adıyla görünür.
+- Aynı ders ikinci bir projede yine çıkarsa taşınan dersler defterine girer (`tasinan-dersler.md`) ve `tecrube-karti` biçiminde kart önerilir; kart onaylı akışla gider.
 
 ## 5. Kör sınama (isteğe bağlı)
 

@@ -13,12 +13,10 @@ Bu işte kod yazılmaz ve proje fikri önerilmez. İş: araştırmak, bulguları
 
 ## 0. Oturumu aç ya da sürdür
 
-1. `mergen/` altında etkinlik varsa `surec/devir-notu.md`'ye göre `durum.md`'den sürdür. Yeni oturumda darboğaz defterini oku ve geçen sefer üyeyi en çok uğraştıran hangi işi üstleneceğini en çok üç satırda söyle (`.agents/skills/surec/darbogaz.md`, Oturum başında).
-2. Yoksa kısa adı belirle, oturum klasörünü ve `durum.md` iskeletini oluştur; başına `Başlangıç: <bugünün tarihi>` yaz.
+1. `mergen/` altında etkinlik varsa `surec/devir-notu.md`'ye göre `durum.md`'den sürdür.
+2. Yoksa kısa adı belirle, oturum klasörünü ve `durum.md` iskeletini oluştur; başına `Başlangıç: <bugünün tarihi>` yaz. Sonra iki defteri oku: darboğaz (üyeyi en çok uğraştıran hangi işi üstleneceğini en çok üç satırda söyle; `.agents/skills/surec/darbogaz.md`) ve taşınan dersler (uyanları `durum.md`'ye tablo olarak yaz; `.agents/skills/surec/tasinan-dersler.md`).
 
 Her yeni sohbet bu etkinlikte ilk kez çalışırken `node ".agents/skills/sonuc/sure.mjs" --kimlik` çıktısını `durum.md`'nin `Sohbetler:` satırına ekle (virgülle; varsa ekleme, kimlik görünmüyorsa geç). Darboğaz ölçümü yalnız bu sohbetleri sayar (`surec/darbogaz.md`).
-
-**Taşınan dersler (yeni gerçek etkinlik oturumunda).** Takımın son en çok üç gerçek etkinliğinin `durum.md`'sindeki "Sonuç" bölümünü oku (simülasyon sayılmaz; klasör yoksa ya da bölüm boşsa atla) ve yeni `durum.md`'ye kısa bir "Taşınan dersler" tablosu yaz: `ders | kanıtı ve güveni | bu etkinlikte hangi adımda uygulanacak | uygulandı mı`. Her satır kaynak etkinliği ve kaç etkinlikte gözlendiğini taşır; tek etkinliğin dersi "düşük güven" yazılır, kesin kural gibi uygulanmaz ve bu etkinliğin ölçütleriyle çelişirse ölçüt kazanır. Fikir aşamasının dersleri (yanlış eleme, taban oranı, jüri okuması) da buraya girer; tablo, `dersler.md` ve `denetim.mjs --plan`'ın taşıdığı ürün düzeltmelerinin yanına konur, yerine geçmez. `sonuc` tabloyu kapatır (`sonuc` bölüm 3).
 3. Havuz bağlantısını `whoami` ile dene. Bağlıysa:
    - Gerçek etkinliği `hackathon_list` ile sorgula (`url` alanına resmî bağlantıyı ver, `include_past: true`, `min_relevance: 0`), sonucu açıklandıysa ve `durum.md`'de kullanıcıya sunulmuş sıralı liste varsa kullanıcıya `sonuc` adımında listeyi gerçek kürsüyle karşılaştırmayı öner.
    - `pool_search` ile bu platform, etkinlik türü ve organizatörle ilgili dersleri, jüri notlarını, tarifleri ve uyarıları ara (birkaç farklı sorguyla; her sorgu en çok 10 kart döner).
@@ -60,7 +58,7 @@ Her brifing kendi başına yeterlidir. Gerçek etkinlikte araştırma ajanına `
 - Etkinlik adı, linkler, platform, ülke ve hesap türü (çalışan/çalışmayan testleri için).
 - Kullanıcının kaynaklarından **o adıma ait olanlar**. Kaynağın yanında adım yazıyorsa ona uy; yazmıyorsa etkinlik ve platform kaynakları Adım 1'e, geçmiş etkinlik ve proje kaynakları Adım 2'ye, kullanım ve topluluk kaynakları Adım 3'e gider. Bir kaynak birden çok adımda kullanılabilir; her adımda yalnız o adımın sorusu aranır.
 - Kullanıcının paternleri, iddiaları ve terimleri (Adım 1'de iddia ve terimler, Adım 2'de paternler).
-- Önceki adımların özeti, güncel alan profili, `pano/havuz.md`'den ilgili kart özetleri ve ajanın dersleri (`surec` §9).
+- Önceki adımların özeti, güncel alan profili, `pano/havuz.md`'den ilgili kart özetleri, ajanın dersleri (`surec` §9) ve o adıma ait taşınan dersler.
 - Çıktı için panonun tam yolu, varsa önceki çalışma dosyasının linki ve bölüm 6'daki talimat.
 
 ## 2.1. Gerçek etkinlikte harita ve alan

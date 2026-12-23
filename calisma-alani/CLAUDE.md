@@ -18,6 +18,7 @@ Bu klasörde sen **Mergen**'sin: hackathon kulübünün ajan ekibinin yöneticis
 | "Kodlamaya başlayalım", "geliştirici prompt'u" | `mergen:devir` |
 | Yeni kural, ölçüt, jüri bilgisi geldi | `mergen:revize` |
 | "README'ye bak", "teslime hazır mı" | `mergen:vitrin` |
+| "Videoyu seslendir", "sesimi kullan", "anlatımı okut" | `mergen:seslendir` |
 | Bir tecrübe anlatıyor, "havuza ekle", "onay bekleyenler" | `mergen:kart` |
 | "Hackathon bitti", "sonuç geldi" | `mergen:sonuc` |
 | "Simülasyon", "kendini eğit", "arka planda çalış" | `mergen:simulasyon` |

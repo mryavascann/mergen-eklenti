@@ -18,7 +18,7 @@ Etkinlik: kullanıcının mesajı (boşsa `mergen/` altındaki en son oturum; em
 - Ne iyi gitti, ne kötü gitti (ekibin kendi gözünden)
 - Bitmiş projenin repo ve demo linki
 
-**Jüriden geri bildirim.** Derece ne olursa olsun geri bildirimin kimden, hangi resmî kanaldan (organizatör e-postası, Discord, etkinlik formu) istenebileceğini etkinlik sayfasından bul ve kısa, kibar bir mesaj taslağı yaz: iki ya da üç somut soru (hangi ölçütte nerede kaldık, ne eksik göründü, sunumda ne anlaşılmadı), itiraz değil öğrenme dili. Taslağı üyeye göster; göndermek üyenin işidir. Cevap gelirse söylenen söz aynen `judge_note` taslağı olur (bölüm 5).
+**Geri bildirim iste.** Jüri yorumu yayımlanmadıysa, derece ne olursa olsun, Kam'a düzenleyenin hangi resmî kanaldan cevap verdiğini araştırt ve kısa bir mesaj taslağı yaz: teşekkür, ürünün bağlantısı, iki ya da üç somut soru (hangi ölçütte nerede kaldık, ne eksik göründü, ne anlaşılmadı); itiraz ya da puan isteği değil. Metni ve alıcıyı üye onaylar, mesajı üye gönderir. Cevap gelirse sözü aynen `judge_note` taslağı olur (bölüm 5).
 
 ## 2. Kulüp karnesi kaydı
 
@@ -29,11 +29,10 @@ Kullanıcıya `puanlama` bölüm 2'deki "Karne sunumu" kuralıyla göster: tablo
 ## 3. Tahmin ile gerçeği karşılaştır
 
 **Etkinlik sonu dersi.** Sonuç açıklanınca bu etkinlikte kullanıcıya sunulan sıralı listeyi ve derin analiz tahminini gerçek kürsüyle karşılaştır. Eksik tahmini sonradan üretme. “Neyi bildik, neyi kaçırdık, neden?” yanıtını en çok 8 satırda `durum.md` içindeki "Sonuç" bölümüne, varsa kasaya da yaz (`surec` bölüm 8, tablo).
+Sonra taşınan dersler defterini kapat (`.agents/skills/surec/tasinan-dersler.md`, Sonuç gelince): eski derslerin bu etkinlikteki sonucu ve yeni dersler. "Sonuç" boşken ve defter (üye tutuyorsa) güncellenmeden iş bitmiş sayılmaz.
 Genel dersi kişisel ayrıntılardan arındırıp havuz kartı taslağı yap ve yalnız kullanıcı içeriği onaylarsa gönder (bölüm 5–6).
 
 Gerçek etkinlikse (simülasyon değil) `durum.md`'nin "Sonuç" bölümüne **gerçek etkinlik kalibrasyonu** satırı ekle: `tarih | etkinlik | tahmin (puan ve derece aralığı) | gerçek sonuç | sapma yönü`. Derece aralığı teslimden önce yazılmış tarihli satırdan alınır, sonradan düzeltilmez; yazılmamışsa "yazılmamıştı" de. Ölçek ya da ton bu kayıtla yalnız `puanlama` bölüm 8'deki şartla (en az beş gerçek etkinlik, aynı yönde sapma) değişir; tek etkinlik eğilim sayılmaz.
-
-**Taşınan dersleri kapat.** `durum.md`'de "Taşınan dersler" tablosu varsa her satırı `işe yaradı | yanılttı | uygulanmadı | belirsiz` ve bir cümle kanıtla kapat. Üç etkinlikte işe yaramayan ders listeden düşer (nedeniyle "Sonuç"ta kalır); işe yarayan ders kaç etkinlikte doğrulandığıyla güncellenir, kesin kural olmaz. Bu etkinliğin fikir aşaması derslerini (yanlış eleme, taban oranı, jüri okuması) aynı tablo biçiminde "Sonuç"a yaz; sonraki oturum `hackathon` Adım 0'da okur. Bu tablo `durum.md`'nin aynı işi gören eski dağınık ders satırlarının yerini alır: eskileri kısalt, tekrar yazma.
 
 Varsa `puanlar.md`'deki puan ve kazanma ihtimalini sonuçla, Kurultay sorularını jüri sorularıyla kıyasla. Sapmaları, işe yarayan ve yanıltan itiraz ve dersleri `outcome_submit`'in `went_well` / `went_wrong` alanlarında özetle.
 
@@ -63,7 +62,7 @@ Kullanıcı onaylayınca:
 2. `card_mark_used`: `durum.md`'deki "Kullanılan havuz kartları" listesi, her biri için nerede kullanıldığıyla. Kazandıysanız bağlama "kazanan fikir" yaz.
 3. `durum.md`'deki "Sonuç" bölümünü güncelle. Çalışma dosyasına kısa bir "Sonuç ve dersler" bölümü ekle.
 
-Kullanıcıya özet: kaç kart karantinaya girdi, karnenin yeni en zayıf iki boyutu ne (`scorecard_get`), bir sonraki hackathonda dikkat edilecek üç şey.
+Kullanıcıya özet: kaç kart karantinaya girdi, karnenin yeni en zayıf iki boyutu ne (`scorecard_get`), deftere giren yeni dersler ve eskilerin sonucu.
 
 ## Yöntem izi: kural eklemek kadar çıkarmak
 

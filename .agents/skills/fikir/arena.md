@@ -49,7 +49,7 @@ Aynı düzenleyicinin ve benzer konudaki baskıların ödüllülerini tarihli ö
 
 İlk turda en az 12 farklı fikir; tek model varsa Kayra iki kez, taze çağrılır. **Brifing ortaktır, başlangıç yolu ayrıdır.** Biri **kullanılmayan yetenek × gerçek kullanıcı** birleşiminden, biri bugün o işi yapan gerçek gruptan ya da haritadaki boş hücreden, varsa üçüncüsü en cesur birleşimden başlar. Birine "beğeni defteri sana verilmedi, arama" yaz. Aynı modelin ikinci çağrısı ilkini bekler, tek cümlelik listesini "aynı kullanıcıya aynı işi yazma" notuyla alır; yoksa yarısı aynı çıkıyor.
 
-**Brifing.** Değerlendirme biçimi, ölçütler, harita, kalabalık yönler, `pano/dort-tablo.md` (`hackathon` bölüm 2.1), takımın şartları ve artıları, beğeni defteri (biri hariç) ve tur dersleri. Tepkiyi fikriyle aynen aktar, yorumu ayır. Yalnız açıkça reddedilen tür kapanır. Ölçü türü daraltıyorsa brifinge yaz ve takıma söyle. Her turda en az üç ayrı ürün türü olsun, dağılımı brifinge yaz.
+**Brifing.** Değerlendirme biçimi, ölçütler, harita, kalabalık yönler, `pano/dort-tablo.md` (`hackathon` bölüm 2.1), takımın şartları ve artıları, beğeni defteri (biri hariç), taşınan dersler (`durum.md`) ve tur dersleri. Tepkiyi fikriyle aynen aktar, yorumu ayır. Yalnız açıkça reddedilen tür kapanır. Ölçü türü daraltıyorsa yaz ve takıma söyle. Her turda en az üç ayrı ürün türü olsun, dağılımı yaz.
 
 **Kart.** Kim kullanır, ne yapar, ne kazanır? Tek sahneyi, "Ürün türü" ve "Kim ister" satırlarını (`kartlar.md`), ilk gün gereken kişi sayısını, MVP'yi, yol haritasını, fikri taşıyan sayıyı, en büyük açığı ve önerilen takımı yaz.
 - Bugün kim, nasıl yapıyor, bedeli ne? Gerçek grubu adıyla ve kaynağıyla yaz. En güçlü rakip zincirde veya zincirsiz ne kaybolur (açık konuda en iyi çözümde ne eksik)?
