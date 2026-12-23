@@ -18,6 +18,8 @@ Bu işte kod yazılmaz ve proje fikri önerilmez. İş: araştırmak, bulguları
 2. Yoksa kısa adı belirle, oturum klasörünü ve `durum.md` iskeletini oluştur; başına `Başlangıç: <bugünün tarihi>` yaz.
 
 Her yeni sohbet bu etkinlikte ilk kez çalışırken `node "${CLAUDE_PLUGIN_ROOT}/skills/sonuc/sure.mjs" --kimlik` çıktısını `durum.md`'nin `Sohbetler:` satırına ekle (virgülle; varsa ekleme, kimlik görünmüyorsa geç). Darboğaz ölçümü yalnız bu sohbetleri sayar (`surec/darbogaz.md`).
+
+**Taşınan dersler (yeni gerçek etkinlik oturumunda).** Takımın son en çok üç gerçek etkinliğinin `durum.md`'sindeki "Sonuç" bölümünü oku (simülasyon sayılmaz; klasör yoksa ya da bölüm boşsa atla) ve yeni `durum.md`'ye kısa bir "Taşınan dersler" tablosu yaz: `ders | kanıtı ve güveni | bu etkinlikte hangi adımda uygulanacak | uygulandı mı`. Her satır kaynak etkinliği ve kaç etkinlikte gözlendiğini taşır; tek etkinliğin dersi "düşük güven" yazılır, kesin kural gibi uygulanmaz ve bu etkinliğin ölçütleriyle çelişirse ölçüt kazanır. Fikir aşamasının dersleri (yanlış eleme, taban oranı, jüri okuması) da buraya girer; tablo, `dersler.md` ve `denetim.mjs --plan`'ın taşıdığı ürün düzeltmelerinin yanına konur, yerine geçmez. `sonuc` tabloyu kapatır (`sonuc` bölüm 3).
 3. Havuz bağlantısını `whoami` ile dene. Bağlıysa:
    - Gerçek etkinliği `hackathon_list` ile sorgula (`url` alanına resmî bağlantıyı ver, `include_past: true`, `min_relevance: 0`), sonucu açıklandıysa ve `durum.md`'de kullanıcıya sunulmuş sıralı liste varsa kullanıcıya `sonuc` adımında listeyi gerçek kürsüyle karşılaştırmayı öner.
    - `pool_search` ile bu platform, etkinlik türü ve organizatörle ilgili dersleri, jüri notlarını, tarifleri ve uyarıları ara (birkaç farklı sorguyla; her sorgu en çok 10 kart döner).

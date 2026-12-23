@@ -19,6 +19,8 @@ Etkinlik: $ARGUMENTS (boşsa `mergen/` altındaki en son oturum; emin değilsen 
 - Ne iyi gitti, ne kötü gitti (ekibin kendi gözünden)
 - Bitmiş projenin repo ve demo linki
 
+**Jüriden geri bildirim.** Derece ne olursa olsun geri bildirimin kimden, hangi resmî kanaldan (organizatör e-postası, Discord, etkinlik formu) istenebileceğini etkinlik sayfasından bul ve kısa, kibar bir mesaj taslağı yaz: iki ya da üç somut soru (hangi ölçütte nerede kaldık, ne eksik göründü, sunumda ne anlaşılmadı), itiraz değil öğrenme dili. Taslağı üyeye göster; göndermek üyenin işidir. Cevap gelirse söylenen söz aynen `judge_note` taslağı olur (bölüm 5).
+
 ## 2. Kulüp karnesi kaydı
 
 Bitmiş projeyi sekiz boyutta değerlendir: **Töre**'yi (`mergen:tore`) karne modunda çağır; brifinge repo/README/demo linklerini, jüri yorumlarını, dereceyi, Mergen'in etkinlik öncesi tahmin ettiği puanları ve karnenin önceki kayıtlarını (`scorecard_get`) ver. Töre bitmiş proje için `Boyut | Puan | Tek cümlelik gerekçe` tablosu çıkarır; ton `puanlama` skill'indeki ilk karne kaydıyla aynı.
@@ -31,6 +33,8 @@ Kullanıcıya `puanlama` bölüm 2'deki "Karne sunumu" kuralıyla göster: tablo
 Genel dersi kişisel ayrıntılardan arındırıp havuz kartı taslağı yap ve yalnız kullanıcı içeriği onaylarsa gönder (bölüm 5–6).
 
 Gerçek etkinlikse (simülasyon değil) `durum.md`'nin "Sonuç" bölümüne **gerçek etkinlik kalibrasyonu** satırı ekle: `tarih | etkinlik | tahmin (puan ve derece aralığı) | gerçek sonuç | sapma yönü`. Derece aralığı teslimden önce yazılmış tarihli satırdan alınır, sonradan düzeltilmez; yazılmamışsa "yazılmamıştı" de. Ölçek ya da ton bu kayıtla yalnız `puanlama` bölüm 8'deki şartla (en az beş gerçek etkinlik, aynı yönde sapma) değişir; tek etkinlik eğilim sayılmaz.
+
+**Taşınan dersleri kapat.** `durum.md`'de "Taşınan dersler" tablosu varsa her satırı `işe yaradı | yanılttı | uygulanmadı | belirsiz` ve bir cümle kanıtla kapat. Üç etkinlikte işe yaramayan ders listeden düşer (nedeniyle "Sonuç"ta kalır); işe yarayan ders kaç etkinlikte doğrulandığıyla güncellenir, kesin kural olmaz. Bu etkinliğin fikir aşaması derslerini (yanlış eleme, taban oranı, jüri okuması) aynı tablo biçiminde "Sonuç"a yaz; sonraki oturum `hackathon` Adım 0'da okur. Bu tablo `durum.md`'nin aynı işi gören eski dağınık ders satırlarının yerini alır: eskileri kısalt, tekrar yazma.
 
 Varsa `puanlar.md`'deki puan ve kazanma ihtimalini sonuçla, Kurultay sorularını jüri sorularıyla kıyasla. Sapmaları, işe yarayan ve yanıltan itiraz ve dersleri `outcome_submit`'in `went_well` / `went_wrong` alanlarında özetle.
 
