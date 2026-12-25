@@ -60,7 +60,7 @@ Brifingde fikirler grup halinde gelmişse sona ekle: `**Bu dört fikirden finald
 **Gerçek etkinlikte** her fikri `juri` bölüm 3'teki numaralı sorularla incele, dört satır yaz.
 
 - **En önemli açık** — varsa tek cümle.
-- **Ürüne etkisi** — `bozar` (ana vaat, kural ya da takımın şartı) ya da `sırayı düşürür` (kanıt, gelir, benzer ürün); neden, tek cümle.
+- **Ürüne etkisi** — `bozar` (ana vaadi bozan **ve** karar verenin kendi incelemesinde göreceği açık; ya da etkinlik kuralı veya takım şartı ihlali) ya da `sırayı düşürür` (görüleceği belirsiz olan, kanıt, gelir, benzer ürün); neden, tek cümle.
 - **En küçük onarım** — açığı kapatan değişiklik.
 - **Gerçek dünya bağı** — kurum, kural, lisans ya da kullanıcı yolu; tek cümle, elemez.
 

@@ -38,7 +38,7 @@ Aynı düzenleyicinin ve benzer konudaki baskıların ödüllülerini tarihli ö
 
 ### Güncel etkinlik taraması
 
-Üretimden önce bu baskının teslimlerini, açık depoları, duyuruları ve düzenleyicinin etkinlik ve açılış gönderilerinin yanıt dizilerini tara. Kalabalık yönleri, her demo videosunu ve bağlantısını `pano/rakipler-guncel.md`'ye yaz. Açık depo resmî teslim sayılmaz. Okunamayan kaynağı belirt.
+Üretimden önce bu baskının teslimlerini, açık depoları, duyuruları ve düzenleyicinin etkinlik ve açılış gönderilerinin yanıt dizilerini tara. Kalabalık yönleri, her demo videosunu ve bağlantısını `pano/rakipler-guncel.md`'ye yaz. Açık depo resmî teslim sayılmaz.
 
 ### Etkinliğin ölçütleri
 
@@ -47,7 +47,7 @@ Aynı düzenleyicinin ve benzer konudaki baskıların ödüllülerini tarihli ö
 ## 4. Üretim
 
 
-İlk turda en az 12 farklı fikir; tek model varsa Kayra iki kez, taze çağrılır. **Brifing ortaktır, başlangıç yolu ayrıdır.** Biri **kullanılmayan yetenek × gerçek kullanıcı** birleşiminden, biri bugün o işi yapan gerçek gruptan ya da haritadaki boş hücreden, varsa üçüncüsü en cesur birleşimden başlar. Birine "beğeni defteri sana verilmedi, arama" yaz. Aynı modelin ikinci çağrısı ilkini bekler, tek cümlelik listesini "aynı kullanıcıya aynı işi yazma" notuyla alır; yoksa yarısı aynı çıkıyor.
+İlk turda en az 12 farklı fikir; tek model varsa Kayra iki kez, taze çağrılır. **Brifing ortaktır, başlangıç yolu ayrıdır.** Biri **kullanılmayan yetenek × gerçek kullanıcı** birleşiminden, biri bugün o işi yapan gerçek gruptan ya da haritadaki boş hücreden, varsa üçüncüsü en cesur birleşimden başlar. Birine "beğeni defteri sana verilmedi, arama" yaz. Aynı modelin ikinci çağrısı ilkini bekler, tek cümlelik listesini "aynı kullanıcıya aynı işi yazma" notuyla alır.
 
 **Brifing.** Değerlendirme biçimi, ölçütler, harita, kalabalık yönler, `pano/dort-tablo.md` (`hackathon` bölüm 2.1), takımın şartları ve artıları, beğeni defteri (biri hariç), taşınan dersler (`durum.md`) ve tur dersleri. Tepkiyi fikriyle aynen aktar, yorumu ayır. Yalnız açıkça reddedilen tür kapanır. Ölçü türü daraltıyorsa yaz ve takıma söyle. Her turda en az üç ayrı ürün türü olsun, dağılımı yaz.
 
@@ -83,7 +83,7 @@ Tek bir yetenekle kurulan bağ yeterli olabilir. Belirli bir yeteneğin eksikli�
 ## 6. İtiraz, onarım ve birinci sıra
 
 1. **İtiraz.** Fikri yazmamış taze bir okur, `juri` bölüm 3'teki sorularla her fikrin en önemli açığını ve en küçük onarımını yazar.
-2. **Önce onar, sonra ele.** Protokol `juri` bölüm 3'tedir; yalnız ürünü bozan açık onarım ister (kayıtta `acik: true`), sırayı düşüren açık karta yazılır. İyi mekanizmanın sayısı tutmuyorsa mekanizma değil sayı değiştirilir.
+2. **Önce onar, sonra ele.** Protokol ve `bozar` tanımı `juri` bölüm 3'tedir; yalnız `bozar` onarım ister (kayıtta `acik: true`), ötekiler karta yazılır. Onarım fikri uzattıysa Yabancı'ya ilk tek cümlelik hâlini de okut; daha iyi anladıysa onarımı sadeleştir. İyi mekanizmanın sayısı tutmuyorsa mekanizma değil sayı değiştirilir.
 3. **Yabancı.** Fikri bilmeyen okur tek cümle, tek sahne ve bir kullanım turunu okur. "Anlamadığım" ve "metinde yok" satırları listeden önce kartta cevaplanır; cevabı olmayan, kartta açık soru diye kalır. "İstemem" de "denerim" de ne eler ne sıralar.
 4. **Benzer.** Yankı son 12 ayda aynı kullanıcıya aynı işi yapan ürünleri adıyla arar. Öne çıkan adaylar aynı derinlikte taranır ve seçimden hemen önce tazelenir (`pano/rakipler-tazeleme.md`).
    - "Başka zincirde ya da başka varlıkta var, bu varlık ya da bu ağ için yok" durumunu "aynısı var" etiketinden ayır. Kartta `artı` say, sırayı düşürme.
@@ -113,4 +113,4 @@ Hareketi veya oyunu üç dört karede çiz. İşaretli oyunda bir oturumu adım 
 
 ## 8. Dosyalar
 
-`pano/`: `dort-tablo.md`, `olcutler.md`, `kaldirac.md`, `rakipler-guncel.md`, `rakipler-tazeleme.md`, `kapilar.md`, `aileler.md`, `ders-defteri.md`, `model-izi.md`, `tur<N>.json`; kökte `fikirler.md`, `sunum.md`, `durum.md`. Tur kaydının örneği ve alanları `kapi.mjs` başındadır. Her aşama sonunda `durum.md`'yi güncelle.
+`pano/`: `dort-tablo.md`, `olcutler.md`, `kaldirac.md`, `rakipler-guncel.md`, `rakipler-tazeleme.md`, `kapilar.md`, `aileler.md`, `ders-defteri.md`, `model-izi.md`, `tur<N>.json`; kökte `fikirler.md`, `sunum.md`, `durum.md`. Tur kaydının örneği ve alanları `kapi.mjs` başındadır.
